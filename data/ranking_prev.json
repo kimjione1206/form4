@@ -10,11 +10,6 @@
     "ticker": "MTDR"
   },
   {
-    "issuer_cik": "39368",
-    "name": "FULLER H B CO",
-    "ticker": "FUL"
-  },
-  {
     "issuer_cik": "46619",
     "name": "HEICO CORP",
     "ticker": "HEI, HEI.A"
@@ -78,6 +73,11 @@
     "issuer_cik": "1696556",
     "name": "Once Upon a Farm, PBC",
     "ticker": "OFRM"
+  },
+  {
+    "issuer_cik": "39368",
+    "name": "FULLER H B CO",
+    "ticker": "FUL"
   },
   {
     "issuer_cik": "1337298",
@@ -465,11 +465,6 @@
     "ticker": "IMSR"
   },
   {
-    "issuer_cik": "813623",
-    "name": "Total Return Securities Fund",
-    "ticker": "SWZ"
-  },
-  {
     "issuer_cik": "1339688",
     "name": "Lion Copper Corp.",
     "ticker": "LCU"
@@ -480,11 +475,6 @@
     "ticker": "ANIX"
   },
   {
-    "issuer_cik": "1533040",
-    "name": "Phio Pharmaceuticals Corp.",
-    "ticker": "PHIO"
-  },
-  {
     "issuer_cik": "1918102",
     "name": "DEEP FISSION, INC.",
     "ticker": "FISN"
@@ -493,5 +483,10 @@
     "issuer_cik": "1837607",
     "name": "AEON Biopharma, Inc.",
     "ticker": "AEON"
+  },
+  {
+    "issuer_cik": "1533040",
+    "name": "Phio Pharmaceuticals Corp.",
+    "ticker": "PHIO"
   }
 ]

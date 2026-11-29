@@ -21,12 +21,87 @@
       "sic_description": ""
     },
     {
-      "cik": "813623",
-      "name": "Total Return Securities Fund",
-      "sic_description": ""
+      "cik": "896159",
+      "name": "Chubb Ltd",
+      "sic_description": "Fire, Marine & Casualty Insurance"
+    },
+    {
+      "cik": "1289945",
+      "name": "Spok Holdings, Inc",
+      "sic_description": "Radiotelephone Communications"
     }
   ],
-  "industries": [],
-  "names": [],
-  "titles": []
+  "industries": [
+    "Radiotelephone Communications"
+  ],
+  "names": [
+    {
+      "n": "KIMBERLY CLARK CORP",
+      "t": "KMB"
+    },
+    {
+      "n": "JD.com, Inc.",
+      "t": "JD"
+    },
+    {
+      "n": "WeRide Inc.",
+      "t": "WRD"
+    },
+    {
+      "n": "ENTERGY CORP /DE/",
+      "t": "ETR"
+    },
+    {
+      "n": "Post Holdings, Inc.",
+      "t": "POST"
+    },
+    {
+      "n": "GLOBUS MARITIME LTD",
+      "t": "GLBS"
+    },
+    {
+      "n": "ManpowerGroup Inc.",
+      "t": "MAN"
+    },
+    {
+      "n": "PRF Technologies Ltd.",
+      "t": "PRFX"
+    },
+    {
+      "n": "Opportunity Bancorp, Inc.",
+      "t": "OBMT"
+    },
+    {
+      "n": "BV Financial, Inc.",
+      "t": "BVFL"
+    },
+    {
+      "n": "GEOSPACE TECHNOLOGIES CORP",
+      "t": "GEOS"
+    },
+    {
+      "n": "Turbogen Ltd.",
+      "t": "TRBG"
+    },
+    {
+      "n": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+      "t": "PESI"
+    },
+    {
+      "n": "Syra Health Corp",
+      "t": "SYRA"
+    }
+  ],
+  "titles": [
+    "CFO, CAO & Executive VP",
+    "EVP-Corp Rel & Sustainability",
+    "Interim CEO",
+    "PRES & CEO",
+    "President and Vant Chair",
+    "SVP NORTHEAST STORE OPS &SALES",
+    "SVP OF LEGAL & GENERAL COUNSEL",
+    "SVP Operations - East",
+    "SVP, GENERAL COUNSEL & SEC",
+    "VP Sales, Marketing&Logistics"
+  ]
 }

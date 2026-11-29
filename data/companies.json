@@ -784,6 +784,11 @@
     "sic_description": "Retail-Eating  Places",
     "summary": "스테이크 레스토랑 체인"
   },
+  "1289945": {
+    "name": "Spok Holdings, Inc",
+    "sic_description": "Radiotelephone Communications",
+    "summary": null
+  },
   "12927": {
     "name": "BOEING CO",
     "sic_description": "Aircraft",
@@ -4687,6 +4692,11 @@
   "894405": {
     "name": "ARCBEST CORP /TX/",
     "sic_description": "Trucking (No Local)",
+    "summary": null
+  },
+  "896159": {
+    "name": "Chubb Ltd",
+    "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": null
   },
   "896493": {
