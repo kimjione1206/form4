@@ -75,11 +75,6 @@
     "ticker": "OFRM"
   },
   {
-    "issuer_cik": "39368",
-    "name": "FULLER H B CO",
-    "ticker": "FUL"
-  },
-  {
     "issuer_cik": "1337298",
     "name": "FutureFuel Corp.",
     "ticker": "FF"
@@ -240,11 +235,6 @@
     "ticker": "WVVI"
   },
   {
-    "issuer_cik": "1428205",
-    "name": "Armour Residential REIT, Inc.",
-    "ticker": "ARR"
-  },
-  {
     "issuer_cik": "726854",
     "name": "CITY HOLDING CO",
     "ticker": "CHCO"
@@ -260,14 +250,14 @@
     "ticker": "COHR"
   },
   {
-    "issuer_cik": "1551047",
-    "name": "Bluerock Private Real Estate Fund",
-    "ticker": "BPRE"
-  },
-  {
     "issuer_cik": "1999001",
     "name": "Six Flags Entertainment Corporation/NEW",
     "ticker": "FUN"
+  },
+  {
+    "issuer_cik": "1551047",
+    "name": "Bluerock Private Real Estate Fund",
+    "ticker": "BPRE"
   },
   {
     "issuer_cik": "1465128",
@@ -370,6 +360,11 @@
     "ticker": "PICS"
   },
   {
+    "issuer_cik": "39368",
+    "name": "FULLER H B CO",
+    "ticker": "FUL"
+  },
+  {
     "issuer_cik": "1506488",
     "name": "NXG NextGen Infrastructure Income Fund",
     "ticker": "NXG"
@@ -463,6 +458,11 @@
     "issuer_cik": "2019804",
     "name": "Terrestrial Energy Inc. /DE/",
     "ticker": "IMSR"
+  },
+  {
+    "issuer_cik": "1428205",
+    "name": "Armour Residential REIT, Inc.",
+    "ticker": "ARR"
   },
   {
     "issuer_cik": "1339688",

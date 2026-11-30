@@ -240,14 +240,14 @@
     "ticker": "NBIS"
   },
   {
-    "issuer_cik": "1807794",
-    "name": "Credo Technology Group Holding Ltd",
-    "ticker": "CRDO"
-  },
-  {
     "issuer_cik": "1048286",
     "name": "MARRIOTT INTERNATIONAL INC /MD/",
     "ticker": "MAR"
+  },
+  {
+    "issuer_cik": "1807794",
+    "name": "Credo Technology Group Holding Ltd",
+    "ticker": "CRDO"
   },
   {
     "issuer_cik": "1717115",
@@ -400,11 +400,6 @@
     "ticker": "IOT"
   },
   {
-    "issuer_cik": "2021728",
-    "name": "Cerebras Systems Inc.",
-    "ticker": "CBRS"
-  },
-  {
     "issuer_cik": "1192448",
     "name": "GLAUKOS Corp",
     "ticker": "GKOS"
@@ -473,11 +468,6 @@
     "issuer_cik": "1468174",
     "name": "Hyatt Hotels Corp",
     "ticker": "H"
-  },
-  {
-    "issuer_cik": "1002047",
-    "name": "NetApp, Inc.",
-    "ticker": "NTAP"
   },
   {
     "issuer_cik": "6281",
@@ -575,11 +565,6 @@
     "ticker": "NFLX"
   },
   {
-    "issuer_cik": "909832",
-    "name": "COSTCO WHOLESALE CORP /NEW",
-    "ticker": "COST"
-  },
-  {
     "issuer_cik": "920148",
     "name": "LABCORP HOLDINGS INC.",
     "ticker": "LH"
@@ -588,6 +573,11 @@
     "issuer_cik": "2071778",
     "name": "Fermi Inc.",
     "ticker": "FRMI"
+  },
+  {
+    "issuer_cik": "1002047",
+    "name": "NetApp, Inc.",
+    "ticker": "NTAP"
   },
   {
     "issuer_cik": "1855612",
@@ -660,11 +650,6 @@
     "ticker": "HSTM"
   },
   {
-    "issuer_cik": "1422143",
-    "name": "Kura Oncology, Inc.",
-    "ticker": "KURA"
-  },
-  {
     "issuer_cik": "1494259",
     "name": "CarGurus, Inc.",
     "ticker": "CARG"
@@ -673,6 +658,11 @@
     "issuer_cik": "1531177",
     "name": "Sight Sciences, Inc.",
     "ticker": "SGHT"
+  },
+  {
+    "issuer_cik": "1422143",
+    "name": "Kura Oncology, Inc.",
+    "ticker": "KURA"
   },
   {
     "issuer_cik": "1393434",
@@ -785,14 +775,14 @@
     "ticker": "INCY"
   },
   {
-    "issuer_cik": "1633978",
-    "name": "Lumentum Holdings Inc.",
-    "ticker": "LITE"
-  },
-  {
     "issuer_cik": "1591698",
     "name": "Paylocity Holding Corp",
     "ticker": "PCTY"
+  },
+  {
+    "issuer_cik": "1633978",
+    "name": "Lumentum Holdings Inc.",
+    "ticker": "LITE"
   },
   {
     "issuer_cik": "874716",
@@ -840,6 +830,11 @@
     "ticker": "DHR"
   },
   {
+    "issuer_cik": "2021728",
+    "name": "Cerebras Systems Inc.",
+    "ticker": "CBRS"
+  },
+  {
     "issuer_cik": "875320",
     "name": "VERTEX PHARMACEUTICALS INC / MA",
     "ticker": "VRTX"
@@ -848,11 +843,6 @@
     "issuer_cik": "1538379",
     "name": "Ibotta, Inc.",
     "ticker": "IBTA"
-  },
-  {
-    "issuer_cik": "1628171",
-    "name": "Revolution Medicines, Inc.",
-    "ticker": "RVMD"
   },
   {
     "issuer_cik": "1334036",
@@ -930,11 +920,6 @@
     "ticker": "PCVX"
   },
   {
-    "issuer_cik": "1517413",
-    "name": "Fastly, Inc.",
-    "ticker": "FSLY"
-  },
-  {
     "issuer_cik": "1217234",
     "name": "CareDx, Inc.",
     "ticker": "CDNA"
@@ -953,6 +938,11 @@
     "issuer_cik": "783325",
     "name": "WEC ENERGY GROUP, INC.",
     "ticker": "WEC"
+  },
+  {
+    "issuer_cik": "1517413",
+    "name": "Fastly, Inc.",
+    "ticker": "FSLY"
   },
   {
     "issuer_cik": "876437",
@@ -1055,11 +1045,6 @@
     "ticker": "RDWR"
   },
   {
-    "issuer_cik": "76282",
-    "name": "PARK OHIO HOLDINGS CORP",
-    "ticker": "PKOH"
-  },
-  {
     "issuer_cik": "1327811",
     "name": "Workday, Inc.",
     "ticker": "WDAY"
@@ -1088,6 +1073,11 @@
     "issuer_cik": "1540171",
     "name": "Avalyn Pharma Inc.",
     "ticker": "AVLN"
+  },
+  {
+    "issuer_cik": "76282",
+    "name": "PARK OHIO HOLDINGS CORP",
+    "ticker": "PKOH"
   },
   {
     "issuer_cik": "1179929",
@@ -1140,14 +1130,14 @@
     "ticker": "SMTC"
   },
   {
-    "issuer_cik": "1023024",
-    "name": "ANI PHARMACEUTICALS INC",
-    "ticker": "ANIP"
-  },
-  {
     "issuer_cik": "1384905",
     "name": "RingCentral, Inc.",
     "ticker": "RNG"
+  },
+  {
+    "issuer_cik": "1023024",
+    "name": "ANI PHARMACEUTICALS INC",
+    "ticker": "ANIP"
   },
   {
     "issuer_cik": "1698991",
@@ -1225,11 +1215,6 @@
     "ticker": "ASMB"
   },
   {
-    "issuer_cik": "318306",
-    "name": "ABEONA THERAPEUTICS INC.",
-    "ticker": "ABEO"
-  },
-  {
     "issuer_cik": "1625641",
     "name": "CS Disco, Inc.",
     "ticker": "LAW"
@@ -1305,11 +1290,6 @@
     "ticker": "ONC"
   },
   {
-    "issuer_cik": "1958140",
-    "name": "Atlanta Braves Holdings, Inc.",
-    "ticker": "BATRK"
-  },
-  {
     "issuer_cik": "1622536",
     "name": "Talen Energy Corp",
     "ticker": "TLN"
@@ -1330,11 +1310,6 @@
     "ticker": "FTNT"
   },
   {
-    "issuer_cik": "1713445",
-    "name": "Reddit, Inc.",
-    "ticker": "RDDT"
-  },
-  {
     "issuer_cik": "1327567",
     "name": "Palo Alto Networks Inc",
     "ticker": "PANW"
@@ -1343,6 +1318,11 @@
     "issuer_cik": "1232524",
     "name": "Jazz Pharmaceuticals plc",
     "ticker": "JAZZ"
+  },
+  {
+    "issuer_cik": "1713445",
+    "name": "Reddit, Inc.",
+    "ticker": "RDDT"
   },
   {
     "issuer_cik": "860730",
@@ -1420,14 +1400,14 @@
     "ticker": "HD"
   },
   {
+    "issuer_cik": "1628171",
+    "name": "Revolution Medicines, Inc.",
+    "ticker": "RVMD"
+  },
+  {
     "issuer_cik": "1703399",
     "name": "Sea Ltd",
     "ticker": "SE"
-  },
-  {
-    "issuer_cik": "1014473",
-    "name": "VERISIGN INC/CA",
-    "ticker": "VRSN"
   },
   {
     "issuer_cik": "33185",
@@ -1438,6 +1418,11 @@
     "issuer_cik": "1464521",
     "name": "Heartflow, Inc.",
     "ticker": "HTFL"
+  },
+  {
+    "issuer_cik": "1014473",
+    "name": "VERISIGN INC/CA",
+    "ticker": "VRSN"
   },
   {
     "issuer_cik": "719955",
@@ -1625,9 +1610,9 @@
     "ticker": "CSTL"
   },
   {
-    "issuer_cik": "1842295",
-    "name": "Maze Therapeutics, Inc.",
-    "ticker": "MAZE"
+    "issuer_cik": "909832",
+    "name": "COSTCO WHOLESALE CORP /NEW",
+    "ticker": "COST"
   },
   {
     "issuer_cik": "1442145",
@@ -1638,6 +1623,11 @@
     "issuer_cik": "1286681",
     "name": "DOMINOS PIZZA INC",
     "ticker": "DPZ"
+  },
+  {
+    "issuer_cik": "1842295",
+    "name": "Maze Therapeutics, Inc.",
+    "ticker": "MAZE"
   },
   {
     "issuer_cik": "1368514",
@@ -1663,11 +1653,6 @@
     "issuer_cik": "278166",
     "name": "CAVCO INDUSTRIES, INC.",
     "ticker": "CVCO"
-  },
-  {
-    "issuer_cik": "946581",
-    "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
-    "ticker": "TTWO"
   },
   {
     "issuer_cik": "1341317",
