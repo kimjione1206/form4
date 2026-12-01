@@ -15,6 +15,16 @@
     "ticker": "HEI, HEI.A"
   },
   {
+    "issuer_cik": "1884516",
+    "name": "Drilling Tools International Corp",
+    "ticker": "DTI"
+  },
+  {
+    "issuer_cik": "1526113",
+    "name": "Global Net Lease, Inc.",
+    "ticker": "GNL"
+  },
+  {
     "issuer_cik": "2012593",
     "name": "Rapport Therapeutics, Inc.",
     "ticker": "RAPP"
@@ -30,19 +40,9 @@
     "ticker": "TSM"
   },
   {
-    "issuer_cik": "1884516",
-    "name": "Drilling Tools International Corp",
-    "ticker": "DTI"
-  },
-  {
     "issuer_cik": "1062579",
     "name": "AMDOCS LTD",
     "ticker": "DOX"
-  },
-  {
-    "issuer_cik": "1526113",
-    "name": "Global Net Lease, Inc.",
-    "ticker": "GNL"
   },
   {
     "issuer_cik": "1374690",
@@ -73,6 +73,11 @@
     "issuer_cik": "1696556",
     "name": "Once Upon a Farm, PBC",
     "ticker": "OFRM"
+  },
+  {
+    "issuer_cik": "1697500",
+    "name": "Solaris Energy Infrastructure, Inc.",
+    "ticker": "SEI"
   },
   {
     "issuer_cik": "1337298",
@@ -108,11 +113,6 @@
     "issuer_cik": "1639877",
     "name": "Ferroglobe PLC",
     "ticker": "GSM"
-  },
-  {
-    "issuer_cik": "1502292",
-    "name": "Presurance Holdings, Inc.",
-    "ticker": "PRHI"
   },
   {
     "issuer_cik": "1766478",
@@ -180,9 +180,9 @@
     "ticker": "KGS"
   },
   {
-    "issuer_cik": "1697500",
-    "name": "Solaris Energy Infrastructure, Inc.",
-    "ticker": "SEI"
+    "issuer_cik": "1551182",
+    "name": "Eaton Corp plc",
+    "ticker": "ETN"
   },
   {
     "issuer_cik": "1630472",
@@ -230,6 +230,11 @@
     "ticker": "UMH"
   },
   {
+    "issuer_cik": "1533998",
+    "name": "DarioHealth Corp.",
+    "ticker": "DRIO"
+  },
+  {
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
@@ -240,14 +245,14 @@
     "ticker": "CHCO"
   },
   {
-    "issuer_cik": "2044950",
-    "name": "Bambusa Therapeutics, Inc.",
-    "ticker": "BBTX"
-  },
-  {
     "issuer_cik": "820318",
     "name": "COHERENT CORP.",
     "ticker": "COHR"
+  },
+  {
+    "issuer_cik": "2044950",
+    "name": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX"
   },
   {
     "issuer_cik": "1999001",
@@ -273,6 +278,11 @@
     "issuer_cik": "1801368",
     "name": "MP Materials Corp. / DE",
     "ticker": "MP"
+  },
+  {
+    "issuer_cik": "1980088",
+    "name": "MACH NATURAL RESOURCES LP",
+    "ticker": "MNR"
   },
   {
     "issuer_cik": "1116942",
@@ -350,6 +360,11 @@
     "ticker": "TH"
   },
   {
+    "issuer_cik": "18926",
+    "name": "Lumen Technologies, Inc.",
+    "ticker": "LUMN"
+  },
+  {
     "issuer_cik": "1830033",
     "name": "PureCycle Technologies, Inc.",
     "ticker": "PCT"
@@ -358,11 +373,6 @@
     "issuer_cik": "1841644",
     "name": "PicS N.V.",
     "ticker": "PICS"
-  },
-  {
-    "issuer_cik": "39368",
-    "name": "FULLER H B CO",
-    "ticker": "FUL"
   },
   {
     "issuer_cik": "1506488",
@@ -405,11 +415,6 @@
     "ticker": "KMT"
   },
   {
-    "issuer_cik": "1551182",
-    "name": "Eaton Corp plc",
-    "ticker": "ETN"
-  },
-  {
     "issuer_cik": "1420800",
     "name": "Enovis CORP",
     "ticker": "ENOV"
@@ -445,6 +450,11 @@
     "ticker": "SYNX"
   },
   {
+    "issuer_cik": "1801834",
+    "name": "PRF Technologies Ltd.",
+    "ticker": "PRFX"
+  },
+  {
     "issuer_cik": "1812477",
     "name": "Keel Infrastructure Corp.",
     "ticker": "KEEL"
@@ -460,19 +470,14 @@
     "ticker": "IMSR"
   },
   {
+    "issuer_cik": "1339688",
+    "name": "Lion Copper Corp.",
+    "ticker": "LCGMD"
+  },
+  {
     "issuer_cik": "1428205",
     "name": "Armour Residential REIT, Inc.",
     "ticker": "ARR"
-  },
-  {
-    "issuer_cik": "1339688",
-    "name": "Lion Copper Corp.",
-    "ticker": "LCU"
-  },
-  {
-    "issuer_cik": "715446",
-    "name": "Anixa Biosciences Inc",
-    "ticker": "ANIX"
   },
   {
     "issuer_cik": "1918102",

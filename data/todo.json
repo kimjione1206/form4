@@ -1,14 +1,19 @@
 {
   "companies": [
     {
+      "cik": "1533998",
+      "name": "DarioHealth Corp.",
+      "sic_description": "Surgical & Medical Instruments & Apparatus"
+    },
+    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
     },
     {
-      "cik": "1876431",
-      "name": "Prenetics Global Ltd",
-      "sic_description": "Pharmaceutical Preparations"
+      "cik": "1980088",
+      "name": "MACH NATURAL RESOURCES LP",
+      "sic_description": "Crude Petroleum & Natural Gas"
     },
     {
       "cik": "1293613",
@@ -16,12 +21,151 @@
       "sic_description": ""
     },
     {
+      "cik": "18926",
+      "name": "Lumen Technologies, Inc.",
+      "sic_description": "Telephone Communications (No Radiotelephone)"
+    },
+    {
       "cik": "1506488",
       "name": "NXG NextGen Infrastructure Income Fund",
       "sic_description": ""
+    },
+    {
+      "cik": "1801834",
+      "name": "PRF Technologies Ltd.",
+      "sic_description": "Pharmaceutical Preparations"
+    },
+    {
+      "cik": "1743881",
+      "name": "BridgeBio Pharma, Inc.",
+      "sic_description": "Pharmaceutical Preparations"
+    },
+    {
+      "cik": "1037038",
+      "name": "RALPH LAUREN CORP",
+      "sic_description": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+    },
+    {
+      "cik": "1547903",
+      "name": "NMI Holdings, Inc.",
+      "sic_description": "Surety Insurance"
+    },
+    {
+      "cik": "1111711",
+      "name": "NISOURCE INC.",
+      "sic_description": "Electric & Other Services Combined"
+    },
+    {
+      "cik": "19584",
+      "name": "CHEMED CORP",
+      "sic_description": "Services-Home Health Care Services"
     }
   ],
-  "industries": [],
-  "names": [],
-  "titles": []
+  "industries": [
+    "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+  ],
+  "names": [
+    {
+      "n": "Medline Inc.",
+      "t": "MDLN"
+    },
+    {
+      "n": "TEREX CORP",
+      "t": "TEX"
+    },
+    {
+      "n": "FEDERAL SIGNAL CORP /DE/",
+      "t": "FSS"
+    },
+    {
+      "n": "Tempest Therapeutics, Inc.",
+      "t": "TPST"
+    },
+    {
+      "n": "LINCOLN EDUCATIONAL SERVICES CORP",
+      "t": "LINC"
+    },
+    {
+      "n": "QUAKER CHEMICAL CORP",
+      "t": "KWR"
+    },
+    {
+      "n": "PennantPark Floating Rate Capital Ltd.",
+      "t": "PFLT"
+    },
+    {
+      "n": "PENNANTPARK INVESTMENT CORP",
+      "t": "PNNT"
+    },
+    {
+      "n": "Lion Copper Corp.",
+      "t": "LCGMD"
+    },
+    {
+      "n": "agilon health, inc.",
+      "t": "AGL"
+    },
+    {
+      "n": "CytoMed Therapeutics Ltd",
+      "t": "GDTC"
+    },
+    {
+      "n": "Polyrizon Ltd.",
+      "t": "PLRZ"
+    },
+    {
+      "n": "MAUI LAND & PINEAPPLE CO INC",
+      "t": "MLP"
+    },
+    {
+      "n": "Ideal Power Inc.",
+      "t": "IPWR"
+    },
+    {
+      "n": "AUNA S.A.",
+      "t": "AUNA"
+    },
+    {
+      "n": "FEMASYS INC",
+      "t": "FEMY"
+    },
+    {
+      "n": "DocGo Inc.",
+      "t": "DCGO"
+    },
+    {
+      "n": "374Water Inc.",
+      "t": "SCWO"
+    },
+    {
+      "n": "KYNTRA BIO, INC.",
+      "t": "KYNB"
+    },
+    {
+      "n": "LFTD PARTNERS INC.",
+      "t": "LIFD"
+    }
+  ],
+  "titles": [
+    "*See remarks",
+    "Chief Executive Officer, Bank",
+    "Chief Legal and Risk Officer",
+    "EVP, North Am & Vet Strategy",
+    "EVP, President, CDG",
+    "EVP;Chief Digital&Tech Officer",
+    "Exec Chairman of the Board",
+    "GVP, CONTROLLER & CAO",
+    "GVP, Corporate Controller",
+    "Pres., Environmental Solutions",
+    "President, HES Division",
+    "SVP & GENERAL COUNSEL",
+    "SVP CENTRAL STORE OPS & SALES",
+    "SVP OF HR AND TRAINING",
+    "SVP Operations and  CCO",
+    "SVP, ACCOUNTING & CONTROLLER",
+    "SVP, Clinical Solutions",
+    "Sr. EVP & Chief People Officer",
+    "Sr. V.P. CFO",
+    "VP, Corp Sec & Chief of Staff"
+  ]
 }

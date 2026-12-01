@@ -144,6 +144,11 @@
     "sic_description": "Electrical Work",
     "summary": "냉난방·전기 시공 회사"
   },
+  "1037038": {
+    "name": "RALPH LAUREN CORP",
+    "sic_description": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+    "summary": null
+  },
   "1040470": {
     "name": "AEHR TEST SYSTEMS",
     "sic_description": "Instruments For Meas & Testing of  Electricity & Elec Signals",
@@ -518,6 +523,11 @@
     "name": "RxSight, Inc.",
     "sic_description": "Ophthalmic Goods",
     "summary": "백내장 수술 후 시력 교정용 인공수정체 회사"
+  },
+  "1111711": {
+    "name": "NISOURCE INC.",
+    "sic_description": "Electric & Other Services Combined",
+    "summary": null
   },
   "1114995": {
     "name": "IMPINJ INC",
@@ -1699,6 +1709,11 @@
     "sic_description": "Real Estate Investment Trusts",
     "summary": "의료시설 임대 부동산투자 회사"
   },
+  "1533998": {
+    "name": "DarioHealth Corp.",
+    "sic_description": "Surgical & Medical Instruments & Apparatus",
+    "summary": null
+  },
   "1534120": {
     "name": "Avalo Therapeutics, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -1743,6 +1758,11 @@
     "name": "Lument Finance Trust, Inc.",
     "sic_description": "Real Estate Investment Trusts",
     "summary": "상업용 부동산 대출 투자 회사"
+  },
+  "1547903": {
+    "name": "NMI Holdings, Inc.",
+    "sic_description": "Surety Insurance",
+    "summary": null
   },
   "1549595": {
     "name": "Nurix Therapeutics, Inc.",
@@ -2684,6 +2704,11 @@
     "sic_description": "Services-Prepackaged Software",
     "summary": "기업용 AI·소프트웨어 개발 서비스 회사"
   },
+  "1743881": {
+    "name": "BridgeBio Pharma, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1744489": {
     "name": "Walt Disney Co",
     "sic_description": "Services-Miscellaneous Amusement & Recreation",
@@ -2893,6 +2918,11 @@
     "name": "MP Materials Corp. / DE",
     "sic_description": "Metal Mining",
     "summary": "희토류를 채굴·가공하는 회사"
+  },
+  "1801834": {
+    "name": "PRF Technologies Ltd.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "1802369": {
     "name": "ADARx Pharmaceuticals, Inc.",
@@ -3444,6 +3474,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 개발하는 바이오 회사"
   },
+  "18926": {
+    "name": "Lumen Technologies, Inc.",
+    "sic_description": "Telephone Communications (No Radiotelephone)",
+    "summary": null
+  },
   "1898718": {
     "name": "GMR Solutions Inc.",
     "sic_description": "Transportation Services",
@@ -3544,6 +3579,11 @@
     "sic_description": "Services-Amusement & Recreation Services",
     "summary": "프로야구 구단과 부대사업 회사"
   },
+  "19584": {
+    "name": "CHEMED CORP",
+    "sic_description": "Services-Home Health Care Services",
+    "summary": null
+  },
   "1963088": {
     "name": "AtlasClear Holdings, Inc.",
     "sic_description": "Finance Services",
@@ -3583,6 +3623,11 @@
     "name": "Silynxcom Ltd.",
     "sic_description": "Household Audio & Video Equipment",
     "summary": "음향·영상 기기를 만드는 회사"
+  },
+  "1980088": {
+    "name": "MACH NATURAL RESOURCES LP",
+    "sic_description": "Crude Petroleum & Natural Gas",
+    "summary": null
   },
   "1981599": {
     "name": "Centuri Holdings, Inc.",
