@@ -130,14 +130,14 @@
     "ticker": "HAWK"
   },
   {
-    "issuer_cik": "1326190",
-    "name": "Altimmune, Inc.",
-    "ticker": "ALT"
-  },
-  {
     "issuer_cik": "1537435",
     "name": "TECOGEN INC.",
     "ticker": "TGEN"
+  },
+  {
+    "issuer_cik": "1326190",
+    "name": "Altimmune, Inc.",
+    "ticker": "ALT"
   },
   {
     "issuer_cik": "1469395",
@@ -153,6 +153,11 @@
     "issuer_cik": "1468327",
     "name": "Rent the Runway, Inc.",
     "ticker": "RENT"
+  },
+  {
+    "issuer_cik": "2048951",
+    "name": "Teamshares Inc",
+    "ticker": "TMS"
   },
   {
     "issuer_cik": "1336706",
@@ -275,6 +280,11 @@
     "ticker": "GLXY"
   },
   {
+    "issuer_cik": "1144879",
+    "name": "Applied Digital Corp.",
+    "ticker": "APLD"
+  },
+  {
     "issuer_cik": "1801368",
     "name": "MP Materials Corp. / DE",
     "ticker": "MP"
@@ -315,11 +325,6 @@
     "ticker": "PRE"
   },
   {
-    "issuer_cik": "2048951",
-    "name": "Teamshares Inc",
-    "ticker": "TMS"
-  },
-  {
     "issuer_cik": "1509470",
     "name": "Neostellar Capital Corp.",
     "ticker": "NSLR"
@@ -333,6 +338,11 @@
     "issuer_cik": "1482512",
     "name": "Hudson Pacific Properties, Inc.",
     "ticker": "HPP"
+  },
+  {
+    "issuer_cik": "1332349",
+    "name": "Brookdale Senior Living Inc.",
+    "ticker": "BKD"
   },
   {
     "issuer_cik": "1350653",
@@ -410,6 +420,11 @@
     "ticker": "OBK"
   },
   {
+    "issuer_cik": "1574085",
+    "name": "Braemar Hotels & Resorts Inc.",
+    "ticker": "BHR"
+  },
+  {
     "issuer_cik": "55242",
     "name": "KENNAMETAL INC",
     "ticker": "KMT"
@@ -445,6 +460,11 @@
     "ticker": "STRZ"
   },
   {
+    "issuer_cik": "1779128",
+    "name": "Strata Critical Medical, Inc.",
+    "ticker": "SRTA"
+  },
+  {
     "issuer_cik": "1976443",
     "name": "Silynxcom Ltd.",
     "ticker": "SYNX"
@@ -460,6 +480,16 @@
     "ticker": "KEEL"
   },
   {
+    "issuer_cik": "1339688",
+    "name": "Lion Copper Corp.",
+    "ticker": "LCGMD"
+  },
+  {
+    "issuer_cik": "1828536",
+    "name": "Energy Vault Holdings, Inc.",
+    "ticker": "NRGV"
+  },
+  {
     "issuer_cik": "1289340",
     "name": "Stereotaxis, Inc.",
     "ticker": "STXS"
@@ -468,11 +498,6 @@
     "issuer_cik": "2019804",
     "name": "Terrestrial Energy Inc. /DE/",
     "ticker": "IMSR"
-  },
-  {
-    "issuer_cik": "1339688",
-    "name": "Lion Copper Corp.",
-    "ticker": "LCGMD"
   },
   {
     "issuer_cik": "1428205",

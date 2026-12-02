@@ -604,6 +604,11 @@
     "sic_description": "Electric Lighting & Wiring Equipment",
     "summary": "조명과 건물 관리 제품을 만드는 회사"
   },
+  "1144879": {
+    "name": "Applied Digital Corp.",
+    "sic_description": "Services-Computer Processing & Data Preparation",
+    "summary": null
+  },
   "1145255": {
     "name": "HENNESSY ADVISORS INC",
     "sic_description": "Investment Advice",
@@ -913,6 +918,11 @@
     "name": "DHT Holdings, Inc.",
     "sic_description": "Deep Sea Foreign Transportation of  Freight",
     "summary": "원유 등 화물을 바다로 운송하는 회사"
+  },
+  "1332349": {
+    "name": "Brookdale Senior Living Inc.",
+    "sic_description": "Services-Nursing & Personal Care Facilities",
+    "summary": null
   },
   "1333986": {
     "name": "Equitable Holdings, Inc.",
@@ -1228,6 +1238,11 @@
     "name": "PubMatic, Inc.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
     "summary": "온라인 광고 기술 회사"
+  },
+  "1425450": {
+    "name": "ORTHOPEDIATRICS CORP",
+    "sic_description": "Surgical & Medical Instruments & Apparatus",
+    "summary": null
   },
   "1426800": {
     "name": "ASSEMBLY BIOSCIENCES, INC.",
@@ -1869,6 +1884,11 @@
     "sic_description": "Retail-Miscellaneous Retail",
     "summary": "명품 중고 거래 온라인 장터 운영 회사"
   },
+  "1574085": {
+    "name": "Braemar Hotels & Resorts Inc.",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
+  },
   "1575515": {
     "name": "Sprouts Farmers Market, Inc.",
     "sic_description": "Retail-Grocery Stores",
@@ -2163,6 +2183,11 @@
     "name": "Wave Life Sciences, Inc.",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "RNA 의약품을 개발하는 회사"
+  },
+  "1632790": {
+    "name": "ENERGIZER HOLDINGS, INC.",
+    "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "summary": null
   },
   "1633336": {
     "name": "Crescent Capital BDC, Inc.",
@@ -2809,6 +2834,11 @@
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
     "summary": "전기차 충전 설비·솔루션 회사"
   },
+  "1779128": {
+    "name": "Strata Critical Medical, Inc.",
+    "sic_description": "Transportation Services",
+    "summary": null
+  },
   "1782170": {
     "name": "Remitly Global, Inc.",
     "sic_description": "Services-Business Services, NEC",
@@ -3123,6 +3153,16 @@
     "name": "Hippo Holdings Inc.",
     "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": "주택 보험을 제공하는 보험 회사"
+  },
+  "1828536": {
+    "name": "Energy Vault Holdings, Inc.",
+    "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "summary": null
+  },
+  "1828962": {
+    "name": "Cricut, Inc.",
+    "sic_description": "Special Industry Machinery, NEC",
+    "summary": null
   },
   "1830033": {
     "name": "PureCycle Technologies, Inc.",
@@ -3869,6 +3909,11 @@
     "sic_description": "Blank Checks",
     "summary": null
   },
+  "2130357": {
+    "name": "Anthropic, PBC",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "2131524": {
     "name": "Braveheart Bio, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -3963,6 +4008,11 @@
     "name": "SASOL LTD",
     "sic_description": "Crude Petroleum & Natural Gas",
     "summary": "원유와 천연가스를 다루는 회사"
+  },
+  "314808": {
+    "name": "Valaris Ltd",
+    "sic_description": "Drilling Oil & Gas Wells",
+    "summary": null
   },
   "316709": {
     "name": "SCHWAB CHARLES CORP",

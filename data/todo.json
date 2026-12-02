@@ -1,19 +1,14 @@
 {
   "companies": [
     {
-      "cik": "1533998",
-      "name": "DarioHealth Corp.",
-      "sic_description": "Surgical & Medical Instruments & Apparatus"
-    },
-    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
     },
     {
-      "cik": "1980088",
-      "name": "MACH NATURAL RESOURCES LP",
-      "sic_description": "Crude Petroleum & Natural Gas"
+      "cik": "1144879",
+      "name": "Applied Digital Corp.",
+      "sic_description": "Services-Computer Processing & Data Preparation"
     },
     {
       "cik": "1293613",
@@ -21,9 +16,9 @@
       "sic_description": ""
     },
     {
-      "cik": "18926",
-      "name": "Lumen Technologies, Inc.",
-      "sic_description": "Telephone Communications (No Radiotelephone)"
+      "cik": "1332349",
+      "name": "Brookdale Senior Living Inc.",
+      "sic_description": "Services-Nursing & Personal Care Facilities"
     },
     {
       "cik": "1506488",
@@ -31,141 +26,147 @@
       "sic_description": ""
     },
     {
-      "cik": "1801834",
-      "name": "PRF Technologies Ltd.",
-      "sic_description": "Pharmaceutical Preparations"
+      "cik": "1574085",
+      "name": "Braemar Hotels & Resorts Inc.",
+      "sic_description": "Real Estate Investment Trusts"
     },
     {
-      "cik": "1743881",
-      "name": "BridgeBio Pharma, Inc.",
-      "sic_description": "Pharmaceutical Preparations"
+      "cik": "1779128",
+      "name": "Strata Critical Medical, Inc.",
+      "sic_description": "Transportation Services"
     },
     {
-      "cik": "1037038",
-      "name": "RALPH LAUREN CORP",
-      "sic_description": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+      "cik": "1828536",
+      "name": "Energy Vault Holdings, Inc.",
+      "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies"
     },
     {
-      "cik": "1547903",
-      "name": "NMI Holdings, Inc.",
-      "sic_description": "Surety Insurance"
+      "cik": "314808",
+      "name": "Valaris Ltd",
+      "sic_description": "Drilling Oil & Gas Wells"
     },
     {
-      "cik": "1111711",
-      "name": "NISOURCE INC.",
-      "sic_description": "Electric & Other Services Combined"
+      "cik": "2130357",
+      "name": "Anthropic, PBC",
+      "sic_description": "Services-Prepackaged Software"
     },
     {
-      "cik": "19584",
-      "name": "CHEMED CORP",
-      "sic_description": "Services-Home Health Care Services"
+      "cik": "1828962",
+      "name": "Cricut, Inc.",
+      "sic_description": "Special Industry Machinery, NEC"
+    },
+    {
+      "cik": "1632790",
+      "name": "ENERGIZER HOLDINGS, INC.",
+      "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies"
+    },
+    {
+      "cik": "1425450",
+      "name": "ORTHOPEDIATRICS CORP",
+      "sic_description": "Surgical & Medical Instruments & Apparatus"
     }
   ],
   "industries": [
-    "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments"
+    "Services-Nursing & Personal Care Facilities"
   ],
   "names": [
     {
-      "n": "Medline Inc.",
-      "t": "MDLN"
+      "n": "Valaris Ltd",
+      "t": "VAL"
     },
     {
-      "n": "TEREX CORP",
-      "t": "TEX"
+      "n": "LEIFRAS Co., Ltd.",
+      "t": "LFS"
     },
     {
-      "n": "FEDERAL SIGNAL CORP /DE/",
-      "t": "FSS"
+      "n": "Skyward Specialty Insurance Group, Inc.",
+      "t": "SKWD"
     },
     {
-      "n": "Tempest Therapeutics, Inc.",
-      "t": "TPST"
+      "n": "NORDIC AMERICAN TANKERS Ltd",
+      "t": "NAT"
     },
     {
-      "n": "LINCOLN EDUCATIONAL SERVICES CORP",
-      "t": "LINC"
+      "n": "ChronoScale Holdings Corp",
+      "t": "CHRN"
     },
     {
-      "n": "QUAKER CHEMICAL CORP",
-      "t": "KWR"
+      "n": "FuboTV Inc.",
+      "t": "FUBO"
     },
     {
-      "n": "PennantPark Floating Rate Capital Ltd.",
-      "t": "PFLT"
+      "n": "Braemar Hotels & Resorts Inc.",
+      "t": "BHR"
     },
     {
-      "n": "PENNANTPARK INVESTMENT CORP",
-      "t": "PNNT"
+      "n": "ESSENTIAL PROPERTIES REALTY TRUST, INC.",
+      "t": "EPRT"
     },
     {
-      "n": "Lion Copper Corp.",
-      "t": "LCGMD"
+      "n": "POOL CORP",
+      "t": "POOL"
     },
     {
-      "n": "agilon health, inc.",
-      "t": "AGL"
+      "n": "Essential Utilities, Inc.",
+      "t": "WTRG"
     },
     {
-      "n": "CytoMed Therapeutics Ltd",
-      "t": "GDTC"
+      "n": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+      "t": "BMNR"
     },
     {
-      "n": "Polyrizon Ltd.",
-      "t": "PLRZ"
+      "n": "EON Resources Inc.",
+      "t": "EONR"
     },
     {
-      "n": "MAUI LAND & PINEAPPLE CO INC",
-      "t": "MLP"
+      "n": "Yatsen Holding Ltd",
+      "t": "YSG"
     },
     {
-      "n": "Ideal Power Inc.",
-      "t": "IPWR"
+      "n": "Whitehawk Therapeutics, Inc.",
+      "t": "WHWK"
     },
     {
-      "n": "AUNA S.A.",
-      "t": "AUNA"
+      "n": "LendingTree, Inc.",
+      "t": "TREE"
     },
     {
-      "n": "FEMASYS INC",
-      "t": "FEMY"
+      "n": "aTYR PHARMA INC",
+      "t": "ATYR"
     },
     {
-      "n": "DocGo Inc.",
-      "t": "DCGO"
+      "n": "CaliberCos Inc.",
+      "t": "CWD"
     },
     {
-      "n": "374Water Inc.",
-      "t": "SCWO"
+      "n": "Fatpipe Inc/UT",
+      "t": "FATN"
     },
     {
-      "n": "KYNTRA BIO, INC.",
-      "t": "KYNB"
-    },
-    {
-      "n": "LFTD PARTNERS INC.",
-      "t": "LIFD"
+      "n": "ELUTIA INC.",
+      "t": "ELUT"
     }
   ],
   "titles": [
-    "*See remarks",
-    "Chief Executive Officer, Bank",
-    "Chief Legal and Risk Officer",
-    "EVP, North Am & Vet Strategy",
-    "EVP, President, CDG",
-    "EVP;Chief Digital&Tech Officer",
-    "Exec Chairman of the Board",
-    "GVP, CONTROLLER & CAO",
-    "GVP, Corporate Controller",
-    "Pres., Environmental Solutions",
-    "President, HES Division",
-    "SVP & GENERAL COUNSEL",
-    "SVP CENTRAL STORE OPS & SALES",
-    "SVP OF HR AND TRAINING",
-    "SVP Operations and  CCO",
-    "SVP, ACCOUNTING & CONTROLLER",
-    "SVP, Clinical Solutions",
-    "Sr. EVP & Chief People Officer",
-    "Sr. V.P. CFO",
-    "VP, Corp Sec & Chief of Staff"
+    "CBO",
+    "CFO - Skyward Group",
+    "Cheif Executive Officer",
+    "Co-CEO and CFO",
+    "Co-CEO and General Counsel",
+    "Co-COO - Global Markets",
+    "EVP Strategy & Equity Cap Mkts",
+    "EVP, General Counsel & Secrtry",
+    "EVP, General Counsel, Sec",
+    "Executive Chair & President",
+    "General Counsel & Corp Sec.",
+    "President of Cemex Mexico",
+    "President, US P&C",
+    "SVP - CCO",
+    "SVP - CFO",
+    "SVP, Chief Operations Officer",
+    "SVP, Products and Production",
+    "Senior Vice-President",
+    "Sr VP, Sec & Chief Legal Off",
+    "VP of Recycling"
   ]
 }
