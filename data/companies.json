@@ -607,7 +607,7 @@
   "1144879": {
     "name": "Applied Digital Corp.",
     "sic_description": "Services-Computer Processing & Data Preparation",
-    "summary": null
+    "summary": "AI 연산용 대규모 데이터센터를 짓고 운영하는 회사"
   },
   "1145255": {
     "name": "HENNESSY ADVISORS INC",
@@ -922,7 +922,7 @@
   "1332349": {
     "name": "Brookdale Senior Living Inc.",
     "sic_description": "Services-Nursing & Personal Care Facilities",
-    "summary": null
+    "summary": "노인 주거 시설을 운영하는 회사"
   },
   "1333986": {
     "name": "Equitable Holdings, Inc.",
@@ -1242,7 +1242,7 @@
   "1425450": {
     "name": "ORTHOPEDIATRICS CORP",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
-    "summary": null
+    "summary": "소아 정형외과용 의료기기를 만드는 회사"
   },
   "1426800": {
     "name": "ASSEMBLY BIOSCIENCES, INC.",
@@ -1887,7 +1887,7 @@
   "1574085": {
     "name": "Braemar Hotels & Resorts Inc.",
     "sic_description": "Real Estate Investment Trusts",
-    "summary": null
+    "summary": "고급 호텔·리조트에 투자하는 리츠 회사"
   },
   "1575515": {
     "name": "Sprouts Farmers Market, Inc.",
@@ -2187,7 +2187,7 @@
   "1632790": {
     "name": "ENERGIZER HOLDINGS, INC.",
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-    "summary": null
+    "summary": "건전지·자동차용품을 만드는 회사"
   },
   "1633336": {
     "name": "Crescent Capital BDC, Inc.",
@@ -2837,7 +2837,7 @@
   "1779128": {
     "name": "Strata Critical Medical, Inc.",
     "sic_description": "Transportation Services",
-    "summary": null
+    "summary": "장기 이식용 운송·의료 서비스 회사"
   },
   "1782170": {
     "name": "Remitly Global, Inc.",
@@ -3157,12 +3157,12 @@
   "1828536": {
     "name": "Energy Vault Holdings, Inc.",
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-    "summary": null
+    "summary": "에너지 저장 설루션을 공급하는 회사"
   },
   "1828962": {
     "name": "Cricut, Inc.",
     "sic_description": "Special Industry Machinery, NEC",
-    "summary": null
+    "summary": "DIY 공예용 절단 기기를 만드는 회사"
   },
   "1830033": {
     "name": "PureCycle Technologies, Inc.",
@@ -3912,7 +3912,7 @@
   "2130357": {
     "name": "Anthropic, PBC",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "소프트웨어를 만드는 회사"
   },
   "2131524": {
     "name": "Braveheart Bio, Inc.",
@@ -4012,7 +4012,7 @@
   "314808": {
     "name": "Valaris Ltd",
     "sic_description": "Drilling Oil & Gas Wells",
-    "summary": null
+    "summary": "해상 유전 시추 서비스를 하는 회사"
   },
   "316709": {
     "name": "SCHWAB CHARLES CORP",
