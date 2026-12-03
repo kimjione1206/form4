@@ -140,6 +140,11 @@
     "ticker": "ALT"
   },
   {
+    "issuer_cik": "838875",
+    "name": "WILLAMETTE VALLEY VINEYARDS INC",
+    "ticker": "WVVI"
+  },
+  {
     "issuer_cik": "1469395",
     "name": "Pampa Energy Inc.",
     "ticker": "PAM"
@@ -225,6 +230,11 @@
     "ticker": "CCAP"
   },
   {
+    "issuer_cik": "1289340",
+    "name": "Stereotaxis, Inc.",
+    "ticker": "STXS"
+  },
+  {
     "issuer_cik": "1630805",
     "name": "Babcock & Wilcox Enterprises, Inc.",
     "ticker": "BW"
@@ -238,11 +248,6 @@
     "issuer_cik": "1533998",
     "name": "DarioHealth Corp.",
     "ticker": "DRIO"
-  },
-  {
-    "issuer_cik": "838875",
-    "name": "WILLAMETTE VALLEY VINEYARDS INC",
-    "ticker": "WVVI"
   },
   {
     "issuer_cik": "726854",
@@ -323,6 +328,11 @@
     "issuer_cik": "1876431",
     "name": "Prenetics Global Ltd",
     "ticker": "PRE"
+  },
+  {
+    "issuer_cik": "1048268",
+    "name": "IES Holdings, Inc.",
+    "ticker": "IESC"
   },
   {
     "issuer_cik": "1509470",
@@ -488,11 +498,6 @@
     "issuer_cik": "1828536",
     "name": "Energy Vault Holdings, Inc.",
     "ticker": "NRGV"
-  },
-  {
-    "issuer_cik": "1289340",
-    "name": "Stereotaxis, Inc.",
-    "ticker": "STXS"
   },
   {
     "issuer_cik": "2019804",

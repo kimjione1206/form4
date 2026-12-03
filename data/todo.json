@@ -6,9 +6,9 @@
       "sic_description": ""
     },
     {
-      "cik": "1144879",
-      "name": "Applied Digital Corp.",
-      "sic_description": "Services-Computer Processing & Data Preparation"
+      "cik": "1048268",
+      "name": "IES Holdings, Inc.",
+      "sic_description": "Electrical Work"
     },
     {
       "cik": "1293613",
@@ -16,157 +16,110 @@
       "sic_description": ""
     },
     {
-      "cik": "1332349",
-      "name": "Brookdale Senior Living Inc.",
-      "sic_description": "Services-Nursing & Personal Care Facilities"
-    },
-    {
       "cik": "1506488",
       "name": "NXG NextGen Infrastructure Income Fund",
       "sic_description": ""
     },
     {
-      "cik": "1574085",
-      "name": "Braemar Hotels & Resorts Inc.",
-      "sic_description": "Real Estate Investment Trusts"
-    },
-    {
-      "cik": "1779128",
-      "name": "Strata Critical Medical, Inc.",
-      "sic_description": "Transportation Services"
-    },
-    {
-      "cik": "1828536",
-      "name": "Energy Vault Holdings, Inc.",
-      "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies"
-    },
-    {
-      "cik": "314808",
-      "name": "Valaris Ltd",
-      "sic_description": "Drilling Oil & Gas Wells"
-    },
-    {
-      "cik": "2130357",
-      "name": "Anthropic, PBC",
+      "cik": "1459200",
+      "name": "Alarm.com Holdings, Inc.",
       "sic_description": "Services-Prepackaged Software"
     },
     {
-      "cik": "1828962",
-      "name": "Cricut, Inc.",
-      "sic_description": "Special Industry Machinery, NEC"
+      "cik": "1815442",
+      "name": "Kymera Therapeutics, Inc.",
+      "sic_description": "Biological Products, (No Diagnostic Substances)"
     },
     {
-      "cik": "1632790",
-      "name": "ENERGIZER HOLDINGS, INC.",
-      "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies"
+      "cik": "1519449",
+      "name": "Skyward Specialty Insurance Group, Inc.",
+      "sic_description": "Fire, Marine & Casualty Insurance"
     },
     {
-      "cik": "1425450",
-      "name": "ORTHOPEDIATRICS CORP",
-      "sic_description": "Surgical & Medical Instruments & Apparatus"
+      "cik": "861884",
+      "name": "RELIANCE, INC.",
+      "sic_description": "Wholesale-Metals Service Centers & of fices"
+    },
+    {
+      "cik": "108312",
+      "name": "Woodward, Inc.",
+      "sic_description": "Electrical Industrial Apparatus"
+    },
+    {
+      "cik": "1049502",
+      "name": "MKS INC",
+      "sic_description": "Industrial Instruments For Measurement, Display, and Control"
+    },
+    {
+      "cik": "7536",
+      "name": "ARROW ELECTRONICS, INC.",
+      "sic_description": "Wholesale-Electronic Parts & Equipment, NEC"
+    },
+    {
+      "cik": "936340",
+      "name": "DTE ENERGY CO",
+      "sic_description": "Electric Services"
     }
   ],
   "industries": [
-    "Services-Nursing & Personal Care Facilities"
+    "Wholesale-Metals Service Centers & of fices"
   ],
   "names": [
     {
-      "n": "Valaris Ltd",
-      "t": "VAL"
+      "n": "Alamar Biosciences, Inc.",
+      "t": "ALMR"
     },
     {
-      "n": "LEIFRAS Co., Ltd.",
-      "t": "LFS"
+      "n": "PENTAIR plc",
+      "t": "PNR"
     },
     {
-      "n": "Skyward Specialty Insurance Group, Inc.",
-      "t": "SKWD"
+      "n": "vTv Therapeutics Inc.",
+      "t": "VTVT"
     },
     {
-      "n": "NORDIC AMERICAN TANKERS Ltd",
-      "t": "NAT"
+      "n": "OneWater Marine Inc.",
+      "t": "ONEW"
     },
     {
-      "n": "ChronoScale Holdings Corp",
-      "t": "CHRN"
+      "n": "GXO Logistics, Inc.",
+      "t": "GXO"
     },
     {
-      "n": "FuboTV Inc.",
-      "t": "FUBO"
+      "n": "FLUOR CORP",
+      "t": "FLR"
     },
     {
-      "n": "Braemar Hotels & Resorts Inc.",
-      "t": "BHR"
+      "n": "CHARTER COMMUNICATIONS, INC. /MO/",
+      "t": "CHTR"
     },
     {
-      "n": "ESSENTIAL PROPERTIES REALTY TRUST, INC.",
-      "t": "EPRT"
+      "n": "Green Plains Inc.",
+      "t": "GPRE"
     },
     {
-      "n": "POOL CORP",
-      "t": "POOL"
-    },
-    {
-      "n": "Essential Utilities, Inc.",
-      "t": "WTRG"
-    },
-    {
-      "n": "BITMINE IMMERSION TECHNOLOGIES, INC.",
-      "t": "BMNR"
-    },
-    {
-      "n": "EON Resources Inc.",
-      "t": "EONR"
-    },
-    {
-      "n": "Yatsen Holding Ltd",
-      "t": "YSG"
-    },
-    {
-      "n": "Whitehawk Therapeutics, Inc.",
-      "t": "WHWK"
-    },
-    {
-      "n": "LendingTree, Inc.",
-      "t": "TREE"
-    },
-    {
-      "n": "aTYR PHARMA INC",
-      "t": "ATYR"
-    },
-    {
-      "n": "CaliberCos Inc.",
-      "t": "CWD"
-    },
-    {
-      "n": "Fatpipe Inc/UT",
-      "t": "FATN"
-    },
-    {
-      "n": "ELUTIA INC.",
-      "t": "ELUT"
+      "n": "Rein Therapeutics, Inc.",
+      "t": "RNTX"
     }
   ],
   "titles": [
-    "CBO",
-    "CFO - Skyward Group",
-    "Cheif Executive Officer",
-    "Co-CEO and CFO",
-    "Co-CEO and General Counsel",
-    "Co-COO - Global Markets",
-    "EVP Strategy & Equity Cap Mkts",
-    "EVP, General Counsel & Secrtry",
-    "EVP, General Counsel, Sec",
-    "Executive Chair & President",
-    "General Counsel & Corp Sec.",
-    "President of Cemex Mexico",
-    "President, US P&C",
-    "SVP - CCO",
-    "SVP - CFO",
-    "SVP, Chief Operations Officer",
-    "SVP, Products and Production",
-    "Senior Vice-President",
-    "Sr VP, Sec & Chief Legal Off",
-    "VP of Recycling"
+    "Chief Asset Dev. Officer",
+    "Chief Comptroller",
+    "Chief Engineering",
+    "Chief executive officer",
+    "EVP & Chf. Customer Officer",
+    "EVP Chief Tax and Treasury",
+    "EVP, CTO & COO, Software",
+    "EVP, Chief Legal & PAO & Secy",
+    "EVP, Technology & Operations",
+    "Exec VP, General Counsel, Sec.",
+    "GROUP PRESIDENT",
+    "Interim Global Chief Risk Ofcr",
+    "President, Global Components",
+    "President, Reinsurance",
+    "SVP, EHS",
+    "SVP, General Counsel, Corp Sec",
+    "VP of Finance and Admin",
+    "Vice President, Finance (PAO)"
   ]
 }

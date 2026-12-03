@@ -214,6 +214,11 @@
     "sic_description": "Services-Skilled Nursing Care Facilities",
     "summary": "요양·노인 돌봄 시설을 운영하는 회사"
   },
+  "1048268": {
+    "name": "IES Holdings, Inc.",
+    "sic_description": "Electrical Work",
+    "summary": null
+  },
   "1048286": {
     "name": "MARRIOTT INTERNATIONAL INC /MD/",
     "sic_description": "Hotels & Motels",
@@ -228,6 +233,11 @@
     "name": "FEDEX CORP",
     "sic_description": "Air Courier Services",
     "summary": "택배와 화물 운송 회사"
+  },
+  "1049502": {
+    "name": "MKS INC",
+    "sic_description": "Industrial Instruments For Measurement, Display, and Control",
+    "summary": null
   },
   "1049521": {
     "name": "MERCURY SYSTEMS INC",
@@ -383,6 +393,11 @@
     "name": "UNITED THERAPEUTICS Corp",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "폐동맥 고혈압 등 치료제를 만드는 제약회사"
+  },
+  "108312": {
+    "name": "Woodward, Inc.",
+    "sic_description": "Electrical Industrial Apparatus",
+    "summary": null
   },
   "1083301": {
     "name": "TERAWULF INC.",
@@ -1339,6 +1354,11 @@
     "sic_description": "Semiconductors & Related Devices",
     "summary": "반도체 타이밍 부품을 만드는 회사"
   },
+  "1459200": {
+    "name": "Alarm.com Holdings, Inc.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1459839": {
     "name": "SI-BONE, Inc.",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
@@ -1618,6 +1638,11 @@
     "name": "Regional Management Corp.",
     "sic_description": "Personal Credit Institutions",
     "summary": "소액 할부대출을 해주는 소비자금융 회사"
+  },
+  "1519449": {
+    "name": "Skyward Specialty Insurance Group, Inc.",
+    "sic_description": "Fire, Marine & Casualty Insurance",
+    "summary": null
   },
   "1520006": {
     "name": "Matador Resources Co",
@@ -3034,6 +3059,11 @@
     "sic_description": "Medicinal Chemicals & Botanical Products",
     "summary": "뇌 질환 신약을 개발하는 제약회사"
   },
+  "1815442": {
+    "name": "Kymera Therapeutics, Inc.",
+    "sic_description": "Biological Products, (No Diagnostic Substances)",
+    "summary": null
+  },
   "1816017": {
     "name": "Spire Global, Inc.",
     "sic_description": "Communications Services, NEC",
@@ -4409,6 +4439,11 @@
     "sic_description": "Services-Equipment Rental & Leasing, NEC",
     "summary": "이동식 모듈 건물 등을 빌려주는 회사"
   },
+  "7536": {
+    "name": "ARROW ELECTRONICS, INC.",
+    "sic_description": "Wholesale-Electronic Parts & Equipment, NEC",
+    "summary": null
+  },
   "76282": {
     "name": "PARK OHIO HOLDINGS CORP",
     "sic_description": "Metal Forgings & Stampings",
@@ -4643,6 +4678,11 @@
     "name": "KEMPER Corp",
     "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": "자동차 등 손해보험 회사"
+  },
+  "861884": {
+    "name": "RELIANCE, INC.",
+    "sic_description": "Wholesale-Metals Service Centers & of fices",
+    "summary": null
   },
   "86312": {
     "name": "TRAVELERS COMPANIES, INC.",
@@ -4978,6 +5018,11 @@
     "name": "RCI HOSPITALITY HOLDINGS, INC.",
     "sic_description": "Retail-Eating  Places",
     "summary": "식당·성인 유흥 시설 운영 회사"
+  },
+  "936340": {
+    "name": "DTE ENERGY CO",
+    "sic_description": "Electric Services",
+    "summary": null
   },
   "936395": {
     "name": "CIENA CORP",
