@@ -217,7 +217,7 @@
   "1048268": {
     "name": "IES Holdings, Inc.",
     "sic_description": "Electrical Work",
-    "summary": null
+    "summary": "전기·통신 설비를 설계하고 설치하는 회사"
   },
   "1048286": {
     "name": "MARRIOTT INTERNATIONAL INC /MD/",
@@ -237,7 +237,7 @@
   "1049502": {
     "name": "MKS INC",
     "sic_description": "Industrial Instruments For Measurement, Display, and Control",
-    "summary": null
+    "summary": "반도체 공정용 장비와 계측기를 만드는 회사"
   },
   "1049521": {
     "name": "MERCURY SYSTEMS INC",
@@ -397,7 +397,7 @@
   "108312": {
     "name": "Woodward, Inc.",
     "sic_description": "Electrical Industrial Apparatus",
-    "summary": null
+    "summary": "항공기·산업용 제어 장치를 만드는 회사"
   },
   "1083301": {
     "name": "TERAWULF INC.",
@@ -1357,7 +1357,7 @@
   "1459200": {
     "name": "Alarm.com Holdings, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "주택·건물용 보안·스마트 기기 클라우드 플랫폼 회사"
   },
   "1459839": {
     "name": "SI-BONE, Inc.",
@@ -1642,7 +1642,7 @@
   "1519449": {
     "name": "Skyward Specialty Insurance Group, Inc.",
     "sic_description": "Fire, Marine & Casualty Insurance",
-    "summary": null
+    "summary": "기업용 특수 보험을 파는 보험사"
   },
   "1520006": {
     "name": "Matador Resources Co",
@@ -3062,7 +3062,7 @@
   "1815442": {
     "name": "Kymera Therapeutics, Inc.",
     "sic_description": "Biological Products, (No Diagnostic Substances)",
-    "summary": null
+    "summary": "먹는 신약을 개발하는 바이오 회사"
   },
   "1816017": {
     "name": "Spire Global, Inc.",
@@ -4442,7 +4442,7 @@
   "7536": {
     "name": "ARROW ELECTRONICS, INC.",
     "sic_description": "Wholesale-Electronic Parts & Equipment, NEC",
-    "summary": null
+    "summary": "전자부품과 기업용 컴퓨터 제품을 공급하는 회사"
   },
   "76282": {
     "name": "PARK OHIO HOLDINGS CORP",
@@ -4682,7 +4682,7 @@
   "861884": {
     "name": "RELIANCE, INC.",
     "sic_description": "Wholesale-Metals Service Centers & of fices",
-    "summary": null
+    "summary": "금속을 가공해 공급하는 유통 회사"
   },
   "86312": {
     "name": "TRAVELERS COMPANIES, INC.",
@@ -5022,7 +5022,7 @@
   "936340": {
     "name": "DTE ENERGY CO",
     "sic_description": "Electric Services",
-    "summary": null
+    "summary": "미국 미시간 지역 전기·가스 공급 회사"
   },
   "936395": {
     "name": "CIENA CORP",
