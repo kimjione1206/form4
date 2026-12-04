@@ -60,6 +60,11 @@
     "ticker": "FPS"
   },
   {
+    "issuer_cik": "1309402",
+    "name": "Green Plains Inc.",
+    "ticker": "GPRE"
+  },
+  {
     "issuer_cik": "2110117",
     "name": "ITG, Inc./DE/",
     "ticker": "ITG"
@@ -208,6 +213,11 @@
     "issuer_cik": "2105398",
     "name": "Csquare, Inc.",
     "ticker": "CSQR"
+  },
+  {
+    "issuer_cik": "1574085",
+    "name": "Braemar Hotels & Resorts Inc.",
+    "ticker": "BHR"
   },
   {
     "issuer_cik": "1528287",
@@ -430,9 +440,9 @@
     "ticker": "OBK"
   },
   {
-    "issuer_cik": "1574085",
-    "name": "Braemar Hotels & Resorts Inc.",
-    "ticker": "BHR"
+    "issuer_cik": "1141197",
+    "name": "PEDEVCO CORP",
+    "ticker": "PED"
   },
   {
     "issuer_cik": "55242",

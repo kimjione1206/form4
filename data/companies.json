@@ -604,6 +604,11 @@
     "sic_description": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
     "summary": "의약품 유통 회사"
   },
+  "1141197": {
+    "name": "PEDEVCO CORP",
+    "sic_description": "Crude Petroleum & Natural Gas",
+    "summary": null
+  },
   "1141391": {
     "name": "Mastercard Inc",
     "sic_description": "Services-Business Services, NEC",
@@ -858,6 +863,11 @@
     "name": "WEX Inc.",
     "sic_description": "Services-Business Services, NEC",
     "summary": "기업용 결제 서비스 회사"
+  },
+  "1309402": {
+    "name": "Green Plains Inc.",
+    "sic_description": "Industrial Organic Chemicals",
+    "summary": null
   },
   "1315098": {
     "name": "Roblox Corp",
@@ -1974,6 +1984,11 @@
     "sic_description": "Services-Computer Processing & Data Preparation",
     "summary": "가족 위치 공유 앱 회사"
   },
+  "1582313": {
+    "name": "Xenon Pharmaceuticals Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1582961": {
     "name": "DigitalOcean Holdings, Inc.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
@@ -2529,6 +2544,11 @@
     "sic_description": "Biological Products, (No Diagnostic Substances)",
     "summary": "mRNA 의약품을 개발하는 바이오 회사"
   },
+  "1684693": {
+    "name": "Sol-Gel Technologies Ltd.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1690585": {
     "name": "Dianthus Therapeutics, Inc. /DE/",
     "sic_description": "Pharmaceutical Preparations",
@@ -2764,6 +2784,11 @@
     "sic_description": "Services-Miscellaneous Amusement & Recreation",
     "summary": "영화·방송·스트리밍·테마파크를 운영하는 엔터테인먼트 회사"
   },
+  "1745201": {
+    "name": "Viking Holdings Ltd",
+    "sic_description": "Water Transportation",
+    "summary": null
+  },
   "1750704": {
     "name": "HawkEye 360, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
@@ -2803,6 +2828,16 @@
     "name": "Palomar Holdings, Inc.",
     "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": "재산·상해 전문 보험 회사"
+  },
+  "1761918": {
+    "name": "Erasca, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
+  "1762301": {
+    "name": "Fiverr International Ltd.",
+    "sic_description": "Services-Business Services, NEC",
+    "summary": null
   },
   "1764013": {
     "name": "Immunovant, Inc.",
@@ -3369,6 +3404,11 @@
     "sic_description": "Services-Health Services",
     "summary": "정신건강 진료 서비스 회사"
   },
+  "1845338": {
+    "name": "monday.com Ltd.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1846069": {
     "name": "Nextdoor Holdings, Inc.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
@@ -3397,6 +3437,11 @@
   "1849853": {
     "name": "Stevanato Group S.p.A.",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
+    "summary": null
+  },
+  "1850351": {
+    "name": "Liftoff Mobile, Inc.",
+    "sic_description": "Services-Computer Processing & Data Preparation",
     "summary": null
   },
   "1851112": {
@@ -4389,6 +4434,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 개발하는 회사"
   },
+  "729580": {
+    "name": "BEL FUSE INC /NJ",
+    "sic_description": "Electronic Coils, Transformers & Other Inductors",
+    "summary": null
+  },
   "730464": {
     "name": "Covista Inc.",
     "sic_description": "Services-Educational Services",
@@ -4559,6 +4609,11 @@
     "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": "자동차 보험을 주로 파는 보험회사"
   },
+  "807882": {
+    "name": "JACK IN THE BOX INC",
+    "sic_description": "Retail-Eating  Places",
+    "summary": null
+  },
   "813623": {
     "name": "Total Return Securities Fund",
     "sic_description": "",
@@ -4583,6 +4638,11 @@
     "name": "TEVA PHARMACEUTICAL INDUSTRIES LTD",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "복제약과 전문의약품을 만드는 제약회사"
+  },
+  "820313": {
+    "name": "AMPHENOL CORP /DE/",
+    "sic_description": "Electronic Connectors",
+    "summary": null
   },
   "820318": {
     "name": "COHERENT CORP.",
