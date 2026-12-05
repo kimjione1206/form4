@@ -1,11 +1,6 @@
 {
   "companies": [
     {
-      "cik": "1309402",
-      "name": "Green Plains Inc.",
-      "sic_description": "Industrial Organic Chemicals"
-    },
-    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
@@ -21,39 +16,9 @@
       "sic_description": ""
     },
     {
-      "cik": "1141197",
-      "name": "PEDEVCO CORP",
-      "sic_description": "Crude Petroleum & Natural Gas"
-    },
-    {
-      "cik": "313838",
-      "name": "Sony Group Corp",
-      "sic_description": "Household Audio & Video Equipment"
-    },
-    {
       "cik": "1745201",
       "name": "Viking Holdings Ltd",
       "sic_description": "Water Transportation"
-    },
-    {
-      "cik": "820313",
-      "name": "AMPHENOL CORP /DE/",
-      "sic_description": "Electronic Connectors"
-    },
-    {
-      "cik": "1684693",
-      "name": "Sol-Gel Technologies Ltd.",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "1761918",
-      "name": "Erasca, Inc.",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "807882",
-      "name": "JACK IN THE BOX INC",
-      "sic_description": "Retail-Eating  Places"
     },
     {
       "cik": "1762301",
@@ -64,145 +29,9 @@
       "cik": "1850351",
       "name": "Liftoff Mobile, Inc.",
       "sic_description": "Services-Computer Processing & Data Preparation"
-    },
-    {
-      "cik": "729580",
-      "name": "BEL FUSE INC /NJ",
-      "sic_description": "Electronic Coils, Transformers & Other Inductors"
-    },
-    {
-      "cik": "1845338",
-      "name": "monday.com Ltd.",
-      "sic_description": "Services-Prepackaged Software"
-    },
-    {
-      "cik": "1582313",
-      "name": "Xenon Pharmaceuticals Inc.",
-      "sic_description": "Pharmaceutical Preparations"
     }
   ],
-  "industries": [
-    "Electronic Coils, Transformers & Other Inductors",
-    "Electronic Connectors"
-  ],
-  "names": [
-    {
-      "n": "Erasca, Inc.",
-      "t": "ERAS"
-    },
-    {
-      "n": "NATUZZI S P A",
-      "t": "NTZ"
-    },
-    {
-      "n": "American Bitcoin Corp.",
-      "t": "ABTC"
-    },
-    {
-      "n": "Fervo Energy Co",
-      "t": "FRVO"
-    },
-    {
-      "n": "Sol-Gel Technologies Ltd.",
-      "t": "SLGL"
-    },
-    {
-      "n": "Securitize Corp.",
-      "t": "SECZ"
-    },
-    {
-      "n": "StepStone Group Inc.",
-      "t": "STEP"
-    },
-    {
-      "n": "Liftoff Mobile, Inc.",
-      "t": "LFTO"
-    },
-    {
-      "n": "LB PHARMACEUTICALS INC",
-      "t": "LBRX"
-    },
-    {
-      "n": "DIGI INTERNATIONAL INC",
-      "t": "DGII"
-    },
-    {
-      "n": "HERBALIFE LTD.",
-      "t": "HLF"
-    },
-    {
-      "n": "MALIBU BOATS, INC.",
-      "t": "MBUU"
-    },
-    {
-      "n": "URSB Bancorp, Inc.",
-      "t": "URSB"
-    },
-    {
-      "n": "Adeia Inc.",
-      "t": "ADEA"
-    },
-    {
-      "n": "Cosmos Health Inc.",
-      "t": "COSM"
-    },
-    {
-      "n": "TTEC Holdings, Inc.",
-      "t": "TTEC"
-    },
-    {
-      "n": "OXBRIDGE RE HOLDINGS Ltd",
-      "t": "OXBR"
-    },
-    {
-      "n": "FIRST MID BANCSHARES, INC.",
-      "t": "FMBH"
-    },
-    {
-      "n": "Starco Brands, Inc.",
-      "t": "STCB"
-    },
-    {
-      "n": "ENANTA PHARMACEUTICALS INC",
-      "t": "ENTA"
-    },
-    {
-      "n": "Sky Quarry Inc.",
-      "t": "SKYQ"
-    },
-    {
-      "n": "Amcor plc",
-      "t": "AMCR"
-    }
-  ],
-  "titles": [
-    "CFO & Secretary",
-    "CFO and CBO",
-    "COO, AN Parts & EVP, Bus Dev",
-    "COO, Interim CEO and President",
-    "Chief Digital Officer (CDO)",
-    "Chief Financial Officer (CFO)",
-    "Chief Legal & Risk Officer",
-    "Chief Strategy Officer (CSO)",
-    "Deputy CEO & Sr Exec VP",
-    "EVP, Chief Legal&Admin Officer",
-    "EVP, Global Operations",
-    "EVP, Group Operations",
-    "EVP, Marketing",
-    "General Counsel & EVP",
-    "Interim CEO, Pres",
-    "Managing Director Comm. Bankin",
-    "President, EMEA",
-    "President, ISS Division",
-    "SVP Trading and Commercial Ops",
-    "SVP and Secretary",
-    "SVP, CHF DEVELOPMENT OFFICER",
-    "SVP, CHIEF TECHNOLOGY OFFICER",
-    "SVP, Head of Downstream",
-    "Senior Exec. V.P.",
-    "Sr Advisor, Memorialization",
-    "VP & Corporate Controller",
-    "VP Clinical, Reg & Quality",
-    "VP, CORP. DEV, GC & CORP. SEC."
-  ]
+  "industries": [],
+  "names": [],
+  "titles": []
 }
