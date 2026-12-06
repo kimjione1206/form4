@@ -449,6 +449,11 @@
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
     "summary": "생활용품과 소형 가전을 만드는 회사"
   },
+  "1092699": {
+    "name": "SPS COMMERCE INC",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1093557": {
     "name": "DEXCOM INC",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
@@ -458,6 +463,11 @@
     "name": "PEOPLES BANCORP OF NORTH CAROLINA INC",
     "sic_description": "State Commercial Banks",
     "summary": "지역 은행"
+  },
+  "1094285": {
+    "name": "TELEDYNE TECHNOLOGIES INC",
+    "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+    "summary": null
   },
   "1094366": {
     "name": "RADWARE LTD",
@@ -768,6 +778,11 @@
     "name": "FIRST SOLAR, INC.",
     "sic_description": "Semiconductors & Related Devices",
     "summary": "태양광 패널을 만드는 회사"
+  },
+  "1275168": {
+    "name": "FIVE STAR BANCORP",
+    "sic_description": "State Commercial Banks",
+    "summary": null
   },
   "1276520": {
     "name": "GENWORTH FINANCIAL INC",
@@ -2649,10 +2664,25 @@
     "sic_description": "Bituminous Coal & Lignite Surface Mining",
     "summary": "제철용 석탄을 캐는 회사"
   },
+  "1707502": {
+    "name": "Solid Biosciences Inc.",
+    "sic_description": "Biological Products, (No Diagnostic Substances)",
+    "summary": null
+  },
   "1707753": {
     "name": "Elastic N.V.",
     "sic_description": "Services-Prepackaged Software",
     "summary": "검색 기반 소프트웨어 회사"
+  },
+  "1707925": {
+    "name": "LINDE PLC",
+    "sic_description": "Industrial Inorganic Chemicals",
+    "summary": null
+  },
+  "1708035": {
+    "name": "Ecovyst Inc.",
+    "sic_description": "Chemicals & Allied Products",
+    "summary": null
   },
   "1710072": {
     "name": "Edgewise Therapeutics, Inc.",
@@ -2699,6 +2729,11 @@
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
     "summary": "인공지능 기반 정밀의학 데이터 회사"
   },
+  "1720116": {
+    "name": "Red Violet, Inc.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1720420": {
     "name": "IBEX Ltd",
     "sic_description": "Services-Computer Processing & Data Preparation",
@@ -2707,6 +2742,11 @@
   "1720635": {
     "name": "nVent Electric plc",
     "sic_description": "Special Industry Machinery (No Metalworking Machinery)",
+    "summary": null
+  },
+  "1722684": {
+    "name": "WYNDHAM HOTELS & RESORTS, INC.",
+    "sic_description": "Hotels & Motels",
     "summary": null
   },
   "1723128": {
@@ -3734,6 +3774,11 @@
     "sic_description": "Services-Amusement & Recreation Services",
     "summary": "스포츠·오락 사업 회사"
   },
+  "1973832": {
+    "name": "AngloGold Ashanti PLC",
+    "sic_description": "Gold and Silver Ores",
+    "summary": null
+  },
   "1976443": {
     "name": "Silynxcom Ltd.",
     "sic_description": "Household Audio & Video Equipment",
@@ -4429,6 +4474,11 @@
     "sic_description": "National Commercial Banks",
     "summary": "웨스트버지니아의 지역 은행 지주회사"
   },
+  "72741": {
+    "name": "EVERSOURCE ENERGY",
+    "sic_description": "Electric Services",
+    "summary": null
+  },
   "728387": {
     "name": "Perspective Therapeutics, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -4458,6 +4508,11 @@
     "name": "CNB FINANCIAL CORP/PA",
     "sic_description": "State Commercial Banks",
     "summary": "지역 은행"
+  },
+  "744218": {
+    "name": "Celldex Therapeutics, Inc.",
+    "sic_description": "In Vitro & In Vivo Diagnostic Substances",
+    "summary": null
   },
   "748268": {
     "name": "Red Cat Holdings, Inc.",

@@ -335,6 +335,11 @@
     "ticker": "EQPT"
   },
   {
+    "issuer_cik": "1533615",
+    "name": "Chiron Real Estate Inc.",
+    "ticker": "XRN"
+  },
+  {
     "issuer_cik": "1876431",
     "name": "Prenetics Global Ltd",
     "ticker": "PRE"
@@ -380,11 +385,6 @@
     "ticker": "LBRT"
   },
   {
-    "issuer_cik": "2020932",
-    "name": "AgomAb Therapeutics NV",
-    "ticker": "AGMB"
-  },
-  {
     "issuer_cik": "1712189",
     "name": "Target Hospitality Corp.",
     "ticker": "TH"
@@ -410,6 +410,11 @@
     "ticker": "NXG"
   },
   {
+    "issuer_cik": "2020932",
+    "name": "AgomAb Therapeutics NV",
+    "ticker": "AGMB"
+  },
+  {
     "issuer_cik": "1755672",
     "name": "Corteva, Inc.",
     "ticker": "CTVA"
@@ -433,6 +438,11 @@
     "issuer_cik": "2080921",
     "name": "ARKO Petroleum Corp.",
     "ticker": "APC"
+  },
+  {
+    "issuer_cik": "1708035",
+    "name": "Ecovyst Inc.",
+    "ticker": "ECVT"
   },
   {
     "issuer_cik": "1516912",

@@ -16,9 +16,19 @@
       "sic_description": ""
     },
     {
-      "cik": "1745201",
-      "name": "Viking Holdings Ltd",
-      "sic_description": "Water Transportation"
+      "cik": "1708035",
+      "name": "Ecovyst Inc.",
+      "sic_description": "Chemicals & Allied Products"
+    },
+    {
+      "cik": "1707502",
+      "name": "Solid Biosciences Inc.",
+      "sic_description": "Biological Products, (No Diagnostic Substances)"
+    },
+    {
+      "cik": "1720116",
+      "name": "Red Violet, Inc.",
+      "sic_description": "Services-Prepackaged Software"
     },
     {
       "cik": "1762301",
@@ -26,12 +36,127 @@
       "sic_description": "Services-Business Services, NEC"
     },
     {
-      "cik": "1850351",
-      "name": "Liftoff Mobile, Inc.",
-      "sic_description": "Services-Computer Processing & Data Preparation"
+      "cik": "1707925",
+      "name": "LINDE PLC",
+      "sic_description": "Industrial Inorganic Chemicals"
+    },
+    {
+      "cik": "1094285",
+      "name": "TELEDYNE TECHNOLOGIES INC",
+      "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys"
+    },
+    {
+      "cik": "1722684",
+      "name": "WYNDHAM HOTELS & RESORTS, INC.",
+      "sic_description": "Hotels & Motels"
+    },
+    {
+      "cik": "1092699",
+      "name": "SPS COMMERCE INC",
+      "sic_description": "Services-Prepackaged Software"
+    },
+    {
+      "cik": "744218",
+      "name": "Celldex Therapeutics, Inc.",
+      "sic_description": "In Vitro & In Vivo Diagnostic Substances"
+    },
+    {
+      "cik": "1164727",
+      "name": "NEWMONT Corp /DE/",
+      "sic_description": "Gold and Silver Ores"
+    },
+    {
+      "cik": "1973832",
+      "name": "AngloGold Ashanti PLC",
+      "sic_description": "Gold and Silver Ores"
+    },
+    {
+      "cik": "72741",
+      "name": "EVERSOURCE ENERGY",
+      "sic_description": "Electric Services"
+    },
+    {
+      "cik": "1275168",
+      "name": "FIVE STAR BANCORP",
+      "sic_description": "State Commercial Banks"
     }
   ],
   "industries": [],
-  "names": [],
-  "titles": []
+  "names": [
+    {
+      "n": "Li Auto Inc.",
+      "t": "LI"
+    },
+    {
+      "n": "Ares Management Corp",
+      "t": "ARES"
+    },
+    {
+      "n": "Fang Holdings Ltd",
+      "t": "SFUNY"
+    },
+    {
+      "n": "HENRY SCHEIN INC",
+      "t": "HSIC"
+    },
+    {
+      "n": "SPIRE INC",
+      "t": "SR"
+    },
+    {
+      "n": "JLL Income Property Trust, Inc.",
+      "t": "1314152"
+    },
+    {
+      "n": "Clywedog Therapeutics Holdings, Inc.",
+      "t": "CLYD"
+    },
+    {
+      "n": "Trilogy Metals Inc.",
+      "t": "TMQ"
+    },
+    {
+      "n": "Winchester Bancorp, Inc./MD/",
+      "t": "WSBK"
+    },
+    {
+      "n": "N-able, Inc.",
+      "t": "NABL"
+    },
+    {
+      "n": "MNTN, Inc.",
+      "t": "MNTN"
+    },
+    {
+      "n": "BALCHEM CORP",
+      "t": "BCPC"
+    },
+    {
+      "n": "Mobilicom Ltd",
+      "t": "MOB"
+    },
+    {
+      "n": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+      "t": "LOMA"
+    }
+  ],
+  "titles": [
+    "Chief Corporate Officer",
+    "Chief Risk and Compliance",
+    "EVP of Subsidiary",
+    "EVP, Gen. Counsel & Sec.",
+    "EVP, GenCounsel, CCO & Sec.",
+    "Exec. Vice President & CHRO",
+    "PRESIDENT, CMO DD'S DISCOUNTS",
+    "Pres. & COO-DTE Electric Co.",
+    "Pres., Payment Serv. & Crypto",
+    "SR. VP & CBO",
+    "SVP & Corp. Controller",
+    "SVP and GM, Specialty Products",
+    "SVP, CCIO",
+    "Senior Vice President, EMEA",
+    "VP Research & Dev.",
+    "VP, Deputy General Counsel",
+    "VP, Finance & Controllership"
+  ]
 }
