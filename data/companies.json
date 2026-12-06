@@ -452,7 +452,7 @@
   "1092699": {
     "name": "SPS COMMERCE INC",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "공급망 클라우드 소프트웨어 회사"
   },
   "1093557": {
     "name": "DEXCOM INC",
@@ -467,7 +467,7 @@
   "1094285": {
     "name": "TELEDYNE TECHNOLOGIES INC",
     "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
-    "summary": null
+    "summary": "감지·영상 기술 제품을 만드는 회사"
   },
   "1094366": {
     "name": "RADWARE LTD",
@@ -677,7 +677,7 @@
   "1164727": {
     "name": "NEWMONT Corp /DE/",
     "sic_description": "Gold and Silver Ores",
-    "summary": null
+    "summary": "금을 채굴하는 회사"
   },
   "1166003": {
     "name": "XPO, Inc.",
@@ -782,7 +782,7 @@
   "1275168": {
     "name": "FIVE STAR BANCORP",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "지역 은행"
   },
   "1276520": {
     "name": "GENWORTH FINANCIAL INC",
@@ -2667,7 +2667,7 @@
   "1707502": {
     "name": "Solid Biosciences Inc.",
     "sic_description": "Biological Products, (No Diagnostic Substances)",
-    "summary": null
+    "summary": "바이오 의약품을 개발하는 회사"
   },
   "1707753": {
     "name": "Elastic N.V.",
@@ -2677,12 +2677,12 @@
   "1707925": {
     "name": "LINDE PLC",
     "sic_description": "Industrial Inorganic Chemicals",
-    "summary": null
+    "summary": "산업용 가스를 만드는 회사"
   },
   "1708035": {
     "name": "Ecovyst Inc.",
     "sic_description": "Chemicals & Allied Products",
-    "summary": null
+    "summary": "황산 등 산업용 화학제품을 만드는 회사"
   },
   "1710072": {
     "name": "Edgewise Therapeutics, Inc.",
@@ -2732,7 +2732,7 @@
   "1720116": {
     "name": "Red Violet, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "소프트웨어 서비스 회사"
   },
   "1720420": {
     "name": "IBEX Ltd",
@@ -2747,7 +2747,7 @@
   "1722684": {
     "name": "WYNDHAM HOTELS & RESORTS, INC.",
     "sic_description": "Hotels & Motels",
-    "summary": null
+    "summary": "호텔 프랜차이즈 회사"
   },
   "1723128": {
     "name": "Amneal Pharmaceuticals, Inc.",
@@ -2877,7 +2877,7 @@
   "1762301": {
     "name": "Fiverr International Ltd.",
     "sic_description": "Services-Business Services, NEC",
-    "summary": null
+    "summary": "비즈니스 서비스 회사"
   },
   "1764013": {
     "name": "Immunovant, Inc.",
@@ -3777,7 +3777,7 @@
   "1973832": {
     "name": "AngloGold Ashanti PLC",
     "sic_description": "Gold and Silver Ores",
-    "summary": null
+    "summary": "금·은을 채굴하는 회사"
   },
   "1976443": {
     "name": "Silynxcom Ltd.",
@@ -4477,7 +4477,7 @@
   "72741": {
     "name": "EVERSOURCE ENERGY",
     "sic_description": "Electric Services",
-    "summary": null
+    "summary": "전기·가스를 공급하는 공익 기업"
   },
   "728387": {
     "name": "Perspective Therapeutics, Inc.",
@@ -4512,7 +4512,7 @@
   "744218": {
     "name": "Celldex Therapeutics, Inc.",
     "sic_description": "In Vitro & In Vivo Diagnostic Substances",
-    "summary": null
+    "summary": "항체 치료제를 개발하는 회사"
   },
   "748268": {
     "name": "Red Cat Holdings, Inc.",
