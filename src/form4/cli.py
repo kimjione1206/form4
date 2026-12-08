@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
-from form4 import config, store
+from form4 import config, past, store
 from form4.briefing import briefing, snapshot
 from form4.fx import current_rate
 from form4.index import parse_master_index
@@ -118,10 +118,13 @@ def run(dates, as_of, now_utc, client, fx_client, data_dir: Path, dist_dir: Path
         "fx_rate": fx["rate"], "fx_date": fx["date"], "new_filings": total,
         "beacon_token": os.environ.get("FORM4_BEACON_TOKEN", ""),  # 쿠키 없는 방문 통계(비우면 안 넣음)
     }
-    render_site(all_profiles, brief, meta, companies, dist_dir, names, industries, sells, sell_brief)
+    past_pages = past.remember(load_json(data_dir / "past_pages.json", {}), all_profiles)
+    render_site(all_profiles, brief, meta, companies, dist_dir, names, industries, sells, sell_brief,
+                past.gone(past_pages, all_profiles))
 
     store.save(data_dir / "transactions.jsonl", records)
     save_json(data_dir / "companies.json", companies)
+    save_json(data_dir / "past_pages.json", past_pages)
     save_json(data_dir / "todo.json", build_todo(listed, companies, titles, all_profiles, names,
                                                             industries))
     save_json(data_dir / "ranking_prev.json", snapshot(results))

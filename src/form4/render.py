@@ -218,14 +218,17 @@ def _env() -> Environment:
     return env
 
 
-def search_index(profiles: list[dict], knames: dict) -> list[dict]:
-    return sorted(({"t": c["ticker"], "n": c["name"], "k": knames[c["issuer_cik"]], "s": c["slug"],
-                    "q": c["qualified"], "qs": c["sell_qualified"]} for c in profiles),
+def search_index(profiles: list[dict], knames: dict, gone: list[dict] = (), gone_knames: dict | None = None) -> list[dict]:
+    return sorted([*({"t": c["ticker"], "n": c["name"], "k": knames[c["issuer_cik"]], "s": c["slug"],
+                      "q": c["qualified"], "qs": c["sell_qualified"]} for c in profiles),
+                   *({"t": g["t"], "n": g["n"], "k": (gone_knames or {})[g["slug"]], "s": g["slug"],
+                      "q": False, "qs": False} for g in gone)],
                   key=lambda e: (e["t"], e["s"]))
 
 
-def sitemap(profiles: list[dict], as_of: str) -> str:
-    paths = ["/", "/sell/", "/criteria/", "/privacy/"] + [f"/c/{c['slug']}/" for c in profiles]
+def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = ()) -> str:
+    paths = (["/", "/sell/", "/criteria/", "/privacy/"] + [f"/c/{c['slug']}/" for c in profiles]
+             + [f"/c/{g['slug']}/" for g in gone])
     urls = "".join(f"<url><loc>{config.SITE_URL}{p}</loc><lastmod>{as_of}</lastmod></url>\n" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
@@ -233,11 +236,13 @@ def sitemap(profiles: list[dict], as_of: str) -> str:
 
 def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, out_dir: Path,
                 names: dict | None = None, industries: dict | None = None,
-                sells: list[dict] | None = None, sell_brief: dict | None = None) -> None:
+                sells: list[dict] | None = None, sell_brief: dict | None = None,
+                gone: list[dict] | None = None) -> None:
     """profiles: 회사 페이지를 만들 모든 회사. 그중 qualified 인 것이 첫 화면 목록(순서 그대로).
     names: 종목 코드 → 한국어 회사 이름 표(data/korean_names.json).
     industries: SEC 영어 업종 → 한국어 업종 표(data/industries.json).
-    sells: 매도 목록(rank.sell_list 순서 그대로), sell_brief: 매도 목록의 '오늘의 정리'."""
+    sells: 매도 목록(rank.sell_list 순서 그대로), sell_brief: 매도 목록의 '오늘의 정리'.
+    gone: 전에 페이지가 있었지만 지금 60일 안에 거래가 없는 회사(past.gone). 주소를 지우지 않고 '거래 없음' 페이지로 남긴다."""
     env = _env()
     results = [c for c in profiles if c["qualified"]]
     sells = sells or []
@@ -263,6 +268,12 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
             summary=summary, timeline=timeline(c["rows"], c["sale_rows"], date.fromisoformat(meta["as_of"])),
             description=page_description(company_description(c, knames[c["issuer_cik"]], meta["fx_rate"])),
             og_image=f"{config.SITE_URL}/og/c/{c['slug']}.png" if c["slug"] in carded else None)
+    gone = gone or []
+    gone_knames = {g["slug"]: korean_name(g["t"], names or {}) for g in gone}
+    for g in gone:
+        checked[f"c/{g['slug']}/index.html"] = env.get_template("gone.html").render(
+            meta=meta, path=f"/c/{g['slug']}/", g=g, k=gone_knames[g["slug"]],
+            line=company_line(g["cik"], companies, industries))
     for name, html in checked.items():
         bad = find_forbidden(html)
         if bad:
@@ -279,8 +290,8 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
     (out_dir / "search.json").write_text(
-        json.dumps(search_index(profiles, knames), ensure_ascii=False, separators=(",", ":")))
-    (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"]))
+        json.dumps(search_index(profiles, knames, gone, gone_knames), ensure_ascii=False, separators=(",", ":")))
+    (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"], gone))
     (out_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {config.SITE_URL}/sitemap.xml\n")
     static = files("form4") / "static"
     for name in ("style.css", "typing.js", "search.js", "share.js", "sort.js"):

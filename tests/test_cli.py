@@ -265,3 +265,18 @@ def test_daily_sell_list_info_todo_and_prev_snapshot(tmp_path):
     (data / "ranking_prev_sell.json").write_text("[]")
     cli.run([day], day, NOW, FakeSec(pages), fx(), data, dist, log=lambda m: None)
     assert "EXAMPLE CORP — 임원·이사 3명 장내 매도 (거래 9/30~9/30)" in (dist / "sell" / "index.html").read_text()
+
+
+def test_company_page_kept_after_trades_leave_the_window(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    cli.run([date(2026, 10, 2)], date(2026, 10, 2), NOW, FakeSec(site_pages()), fx(), data, dist, log=lambda m: None)
+    assert json.loads((data / "past_pages.json").read_text()) == {
+        "EXM": {"t": "EXM", "n": "EXAMPLE CORP", "cik": "900", "last": "2026-09-30"}}
+    # 60일이 지나 거래 줄이 다 빠져도 회사 페이지 주소는 '거래 없음' 페이지로 남는다
+    cli.run([], date(2026, 12, 31), NOW, FakeSec({}), fx(), data, dist, log=lambda m: None)
+    assert (data / "transactions.jsonl").read_text() == ""
+    page = (dist / "c" / "EXM" / "index.html").read_text()
+    assert "장내 매수·매도 신고가 없어요" in page and "2026년 9월 30일" in page
+    assert "/c/EXM/" in (dist / "sitemap.xml").read_text()
+    assert json.loads((data / "past_pages.json").read_text())["EXM"]["last"] == "2026-09-30"

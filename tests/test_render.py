@@ -1313,3 +1313,42 @@ def test_criteria_methods_document(tmp_path):
     assert "sticky" not in css[:css.index("@media (min-width: 1024px)")]
     sell = (tmp_path / "sell" / "index.html").read_text()
     assert 'href="/criteria/#sell-rules"' in sell and 'href="/criteria/#sell"' not in sell
+
+
+GEO_GONE = {"slug": "GEO", "t": "GEO", "n": "GEO GROUP INC", "cik": "923796", "last": "2026-09-11"}
+
+
+def test_page_kept_for_company_without_trades_in_window(tmp_path):
+    listed = result()
+    render_site([listed], {"count": 1, "new": [], "dropped": [], "top": listed}, META, {}, tmp_path,
+                {"GEO": "지오 그룹"}, gone=[GEO_GONE])
+    page = (tmp_path / "c" / "GEO" / "index.html").read_text()
+    assert "<title>지오 그룹(GEO) 임원 매수·매도 기록 · " in page
+    assert f'<link rel="canonical" href="{SITE}/c/GEO/">' in page
+    text = plain(page)
+    assert "지오 그룹 GEO GROUP INC · GEO" in text
+    assert "최근 60일 동안 이 회사 임원·이사의 장내 매수·매도 신고가 없어요." in text
+    assert "이 사이트가 마지막으로 정리한 거래일은 2026년 9월 11일이에요." in text
+    assert "새 신고가 들어오면 다음 날 아침 이 페이지에 기록이 다시 나타나요." in text
+    assert ('href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=923796&amp;type=4'
+            '&amp;owner=include&amp;count=40"') in page
+    assert re.findall(r'<form role="search"', page) and '<script src="/search.js" defer></script>' in page
+    assert "trow" not in page
+    xml = (tmp_path / "sitemap.xml").read_text()
+    assert f"<loc>{SITE}/c/GEO/</loc>" in xml and f"<loc>{SITE}/c/EXM/</loc>" in xml
+    entries = json.loads((tmp_path / "search.json").read_text())
+    assert {"t": "GEO", "n": "GEO GROUP INC", "k": "지오 그룹", "s": "GEO", "q": False, "qs": False} in entries
+
+
+def test_kept_page_without_korean_name_or_date(tmp_path):
+    render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path,
+                gone=[{**GEO_GONE, "last": None}])
+    page = (tmp_path / "c" / "GEO" / "index.html").read_text()
+    assert "<title>GEO GROUP INC(GEO) 임원 매수·매도 기록 · " in page
+    assert "마지막으로 정리한 거래일" not in page
+
+
+def test_forbidden_word_checked_on_kept_pages(tmp_path):
+    with pytest.raises(ValueError, match="금지어"):
+        render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path,
+                    gone=[{**GEO_GONE, "n": "ROCKET 급등 CORP"}])
