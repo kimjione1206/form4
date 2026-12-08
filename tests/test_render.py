@@ -397,8 +397,8 @@ def test_share_meta_tags(tmp_path):
     assert props["twitter:card"] == "summary_large_image"
 
     title, props, canonical = head_meta((tmp_path / "c" / "EXM" / "index.html").read_text())
-    desc = ("EXAMPLE CORP(EXM) 임원·이사 거래, SEC 공시 기준 최근 60일: 매수 5명·34억 원, 매도 0명·없음. "
-            "매일 아침 한국어로 정리 · 무료 · 광고 없음")
+    desc = ("EXAMPLE CORP(EXM) 임원·이사 거래, SEC 공시 기준 최근 60일: 매수 5명·34억 원, 가장 큰 매수는 "
+            "대표이사(CEO). 매도 없음. 매일 아침 한국어로 정리 · 무료 · 광고 없음")
     assert canonical == SITE + "/c/EXM/" and props["og:url"] == canonical
     assert props["description"] == desc and props["og:description"] == desc
     assert props["og:title"] == title == "EXAMPLE CORP(EXM) 임원 매수·매도 기록 · 미국 임원 거래 정리"
@@ -657,13 +657,15 @@ def test_company_description_snippet(tmp_path):
     render_site([nv, seller, long], {"count": 1, "new": [], "dropped": [], "top": nv}, META, {}, tmp_path,
                 {"NVDA": "엔비디아"})
     _, props, _ = head_meta((tmp_path / "c" / "NVDA" / "index.html").read_text())
+    # 검색어에 직함이 자주 들어가서(예: '엔비디아 부사장 매도') 가장 큰 매수·매도의 직함을 설명에 넣는다
     assert props["description"] == ("엔비디아(NVDA) 임원·이사 거래, SEC 공시 기준 최근 60일: 매수 5명·34억 원, "
-                                    "매도 3명·1.4조 원. 매일 아침 한국어로 정리 · 무료 · 광고 없음")
+                                    "가장 큰 매수는 대표이사(CEO). 매도 3명·1.4조 원, 가장 큰 매도는 재무이사(CFO). "
+                                    "매일 아침 한국어로 정리 · 무료 · 광고 없음")
     assert props["og:description"] == props["description"]
     _, props, _ = head_meta((tmp_path / "c" / "SEL" / "index.html").read_text())
-    assert "매수 0명·없음, 매도 2명·2,800만 원." in props["description"]
+    assert "최근 60일: 매수 없음. 매도 2명·2,800만 원, 가장 큰 매도는 재무이사(CFO)." in props["description"]
     _, props, _ = head_meta((tmp_path / "c" / "LONG" / "index.html").read_text())
-    assert len(props["description"]) <= 150 and props["description"].endswith("매도 0명·없음.")
+    assert len(props["description"]) <= 150 and props["description"].endswith("가장 큰 매수는 대표이사(CEO).")
 
 
 # ---- 묶음 B (2026-10-05) ----

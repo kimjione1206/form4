@@ -126,10 +126,14 @@ def _planned_sale_sentence(c: dict) -> str:
 
 def company_description(c: dict, k: str, rate: float) -> str:
     """회사 페이지 검색·공유 미리보기 설명(자르기 전)."""
-    buy = f"{fmt_krw_short(c['total_usd'], rate)} 원" if c["total_usd"] > 0 else "없음"
-    sale = f"{fmt_krw_short(c['sale_usd'], rate)} 원" if c["sale_usd"] > 0 else "없음"
+    buy = (f"매수 {c['people']}명·{fmt_krw_short(c['total_usd'], rate)} 원, 가장 큰 매수는 {c['top']['who']}"
+           if c["top"] else "매수 없음")
+    top_sale = max(c["sale_rows"], key=lambda r: r["value"], default=None)
+    sale = (f"매도 {c['sale_people']}명·{fmt_krw_short(c['sale_usd'], rate)} 원, 가장 큰 매도는 {top_sale['who']}"
+            if top_sale and c["sale_usd"] > 0 else "매도 없음")
+    # 검색어에 직함이 자주 들어가서(예: '엔비디아 부사장 매도') 가장 큰 매수·매도의 직함을 넣는다
     return (f"{k or c['name']}({c['ticker']}) 임원·이사 거래, SEC 공시 기준 최근 {config.WINDOW_DAYS}일: "
-            f"매수 {c['people']}명·{buy}, 매도 {c['sale_people']}명·{sale}. 매일 아침 한국어로 정리 · 무료 · 광고 없음")
+            f"{buy}. {sale}. 매일 아침 한국어로 정리 · 무료 · 광고 없음")
 
 
 def page_description(text: str, limit: int = 150) -> str:
