@@ -450,9 +450,9 @@ def test_sitemap_and_robots(tmp_path):
     assert xml.startswith('<?xml version="1.0" encoding="UTF-8"?>')
     assert '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' in xml
     locs = re.findall(r"<url><loc>([^<]+)</loc><lastmod>2026-10-02</lastmod></url>", xml)
-    assert locs == [SITE + "/", SITE + "/sell/", SITE + "/criteria/", SITE + "/privacy/", SITE + "/c/EXM/",
-                    SITE + "/c/TWO/"]
-    assert xml.count("<url>") == 6
+    assert locs == [SITE + "/", SITE + "/sell/", SITE + "/criteria/", SITE + "/privacy/", SITE + "/companies/",
+                    SITE + "/c/EXM/", SITE + "/c/TWO/"]
+    assert xml.count("<url>") == 7
     assert (tmp_path / "robots.txt").read_text() == (
         "User-agent: *\nAllow: /\nSitemap: https://form4.jmheo.com/sitemap.xml\n")
 
@@ -1354,3 +1354,63 @@ def test_forbidden_word_checked_on_kept_pages(tmp_path):
     with pytest.raises(ValueError, match="금지어"):
         render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path,
                     gone=[{**GEO_GONE, "n": "ROCKET 급등 CORP"}])
+
+
+# ---- 길 잇기 (2026-12-09): 외딴 회사 페이지를 없앤다 ----
+
+def test_companies_page_links_every_company_page(tmp_path):
+    a = result(ticker="ZZZ", slug="ZZZ")
+    b = result(issuer_cik="901", name="Apple Inc.", ticker="AAPL", slug="AAPL", qualified=False)
+    num = result(issuer_cik="902", name="ONE TWO CO", ticker="1TW", slug="1TW", qualified=False)
+    render_site([a, b, num], {"count": 1, "new": [], "dropped": [], "top": a}, META, {}, tmp_path,
+                {"AAPL": "애플"}, gone=[GEO_GONE])
+    page = (tmp_path / "companies" / "index.html").read_text()
+    assert "<title>전체 회사 목록 · 미국 임원 거래 정리</title>" in page
+    assert f'<link rel="canonical" href="{SITE}/companies/">' in page
+    hrefs = re.findall(r'<a href="(/c/[^"]+/)"', page)
+    assert hrefs == ["/c/1TW/", "/c/AAPL/", "/c/GEO/", "/c/ZZZ/"]  # 종목 코드 순, 거래 없는 회사 포함
+    text = plain(page)
+    assert "애플 AAPL" in text and "GEO GROUP INC GEO" in text
+    assert "모두 4곳" in text
+    # 글자별 묶음과 바로가기
+    assert re.findall(r'<h2 id="([^"]+)"', page) == ["n0", "A", "G", "Z"]
+    assert '<a href="#A">A</a>' in page and '<a href="#n0">0-9</a>' in page
+    assert f"<loc>{SITE}/companies/</loc>" in (tmp_path / "sitemap.xml").read_text()
+    for f in ["index.html", "sell/index.html", "c/ZZZ/index.html", "c/GEO/index.html", "criteria/index.html",
+              "404.html"]:
+        assert '<a href="/companies/">전체 회사 목록</a>' in (tmp_path / f).read_text(), f
+
+
+def test_related_companies_with_same_last_trade_date(tmp_path):
+    a = result(ticker="AAA", slug="AAA", last_date="2026-09-29")
+    b = result(issuer_cik="901", name="BEE CO", ticker="BBB", slug="BBB", qualified=False, people=2,
+               last_date="2026-09-29")
+    seller = result(issuer_cik="902", name="SEA CO", ticker="CCC", slug="CCC", qualified=False, people=0,
+                    total_usd=0.0, rows=[], top=None, last_date=None, sale_people=1, sale_usd=20_000.0,
+                    sale_rows=[SELL], sell_last_date="2026-09-29")
+    other = result(issuer_cik="903", name="DEE CO", ticker="DDD", slug="DDD", qualified=False,
+                   last_date="2026-09-20")
+    render_site([a, b, seller, other], {"count": 1, "new": [], "dropped": [], "top": a}, META, {}, tmp_path,
+                {"BBB": "비비"})
+    page = (tmp_path / "c" / "AAA" / "index.html").read_text()
+    sec = page[page.index("<h2>같은 날 임원 거래가 있었던 회사</h2>"):page.index("<h2>용어 풀이</h2>")]
+    assert re.findall(r'<a href="(/c/[^"]+/)"', sec) == ["/c/BBB/", "/c/CCC/"]  # 인원 많은 순, 자기 자신 제외
+    assert "9/29 거래" in plain(sec) and "비비 BBB" in plain(sec)
+    assert "같은 날 임원 거래가 있었던 회사" not in (tmp_path / "c" / "DDD" / "index.html").read_text()
+    # 맨 뒤 회사는 처음으로 돌아가 앞 회사들을 가리킨다(상위 회사에만 링크가 몰리지 않게)
+    last = (tmp_path / "c" / "CCC" / "index.html").read_text()
+    assert re.findall(r'<a href="(/c/[^"]+/)"', last[last.index("<h2>같은 날"):last.index("<h2>용어 풀이")]) == [
+        "/c/AAA/", "/c/BBB/"]
+
+
+def test_popular_shortcuts_on_home(tmp_path, monkeypatch):
+    from form4 import config
+    monkeypatch.setattr(config, "POPULAR_TICKERS", ("NVDA", "GEO", "MSFT"))
+    nv = result(**NVDA)
+    render_site([nv], {"count": 1, "new": [], "dropped": [], "top": nv}, META, {}, tmp_path,
+                {"NVDA": "엔비디아"}, gone=[GEO_GONE])
+    home = (tmp_path / "index.html").read_text()
+    nav = home[home.index('<nav class="popular'):home.index("</nav>", home.index('<nav class="popular'))]
+    assert "많이 찾는 종목" in nav
+    assert re.findall(r'<a href="([^"]+)">([^<]+)</a>', nav) == [("/c/NVDA/", "엔비디아"), ("/c/GEO/", "GEO"),
+                                                                ("/companies/", "전체 회사 목록")]

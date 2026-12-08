@@ -30,6 +30,9 @@ CRITERIA_HISTORY = [
                    "주당 2만 달러 초과 가격은 원문 오류로 제외(BRK.A 예외)"),
 ]
 
+# 첫 화면 '많이 찾는 종목' 바로가기(한국 투자자가 많이 가진 미국 종목, 페이지가 있는 것만 보인다)
+POPULAR_TICKERS = ("NVDA", "TSLA", "PLTR", "AAPL", "MSFT", "GOOGL", "AMZN", "META", "AVGO", "IONQ")
+
 REPO_URL = "https://github.com/kimjione1206/form4"
 SITE_URL = "https://form4.jmheo.com"
 

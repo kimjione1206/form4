@@ -230,8 +230,35 @@ def search_index(profiles: list[dict], knames: dict, gone: list[dict] = (), gone
                   key=lambda e: (e["t"], e["s"]))
 
 
+def letter_groups(entries: list[dict]) -> list[tuple[str, str, list[dict]]]:
+    """전체 회사 목록: 종목 코드 첫 글자별 묶음 (앵커 id, 보이는 이름, 회사들). 숫자 등은 맨 앞 '0-9'."""
+    groups: dict[str, list[dict]] = {}
+    for e in entries:
+        first = e["t"][:1].upper()
+        groups.setdefault(first if "A" <= first <= "Z" else "n0", []).append(e)
+    return [(key, "0-9" if key == "n0" else key, groups[key]) for key in sorted(groups, key=lambda k: (k != "n0", k))]
+
+
+def related(profiles: list[dict], limit: int = 5) -> dict[str, list[dict]]:
+    """회사 페이지 끝 '같은 날 임원 거래가 있었던 회사': 마지막 거래일(매수·매도 중 늦은 날)이 같은 회사를
+    인원 많은 순(같으면 금액 큰 순)으로 줄 세우고, 자기 다음 차례부터 최대 limit곳(끝에 닿으면 처음으로).
+    상위 몇 곳에만 링크가 몰리지 않고 같은 날 회사가 모두 서로 이어지게 하려는 것."""
+    by_day: dict[str, list[dict]] = {}
+    for c in profiles:
+        day = max(filter(None, [c["last_date"], c["sell_last_date"]]), default=None)
+        if day:
+            by_day.setdefault(day, []).append(c)
+    for cs in by_day.values():
+        cs.sort(key=lambda c: (-(c["people"] + c["sale_people"]), -(c["total_usd"] + c["sale_usd"]), c["slug"]))
+    out = {}
+    for day, cs in by_day.items():
+        for i, c in enumerate(cs):
+            out[c["slug"]] = {"day": day, "companies": (cs[i + 1:] + cs[:i])[:limit]}
+    return out
+
+
 def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = ()) -> str:
-    paths = (["/", "/sell/", "/criteria/", "/privacy/"] + [f"/c/{c['slug']}/" for c in profiles]
+    paths = (["/", "/sell/", "/criteria/", "/privacy/", "/companies/"] + [f"/c/{c['slug']}/" for c in profiles]
              + [f"/c/{g['slug']}/" for g in gone])
     urls = "".join(f"<url><loc>{config.SITE_URL}{p}</loc><lastmod>{as_of}</lastmod></url>\n" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -257,10 +284,18 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
     recent_buys = [] if brief["new"] else recent(results, date.fromisoformat(meta["as_of"]))
     recent_sells = [] if sell_brief["new"] else recent(sells, date.fromisoformat(meta["as_of"]),
                                                        last="sell_last_date", people="sell_people")
+    gone = gone or []
+    gone_knames = {g["slug"]: korean_name(g["t"], names or {}) for g in gone}
+    index = search_index(profiles, knames, gone, gone_knames)
+    by_ticker = {}
+    for e in index:
+        by_ticker.setdefault(e["t"], e)
+    popular = [by_ticker[t] for t in config.POPULAR_TICKERS if t in by_ticker]
+    near = related(profiles)
     carded = {c["slug"] for c in results + sells}  # 공유 카드를 따로 만드는 회사(두 목록에 있는 회사)
     checked = {"index.html": env.get_template("index.html").render(
         meta=meta, path="/", brief=brief, results=results, lines=lines, knames=knames, new_ciks=new_ciks,
-        recent=recent_buys, sell_count=len(sells), og_image=f"{config.SITE_URL}/og/home.png"),
+        recent=recent_buys, sell_count=len(sells), popular=popular, og_image=f"{config.SITE_URL}/og/home.png"),
         "sell/index.html": env.get_template("sell.html").render(
         meta=meta, path="/sell/", brief=sell_brief, results=sells, lines=lines, knames=knames,
         new_ciks={c["issuer_cik"] for c in sell_brief["new"]}, recent=recent_sells, buy_count=len(results),
@@ -271,9 +306,8 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
             meta=meta, path=f"/c/{c['slug']}/", c=c, k=knames[c["issuer_cik"]], line=lines[c["issuer_cik"]],
             summary=summary, timeline=timeline(c["rows"], c["sale_rows"], date.fromisoformat(meta["as_of"])),
             description=page_description(company_description(c, knames[c["issuer_cik"]], meta["fx_rate"])),
-            og_image=f"{config.SITE_URL}/og/c/{c['slug']}.png" if c["slug"] in carded else None)
-    gone = gone or []
-    gone_knames = {g["slug"]: korean_name(g["t"], names or {}) for g in gone}
+            og_image=f"{config.SITE_URL}/og/c/{c['slug']}.png" if c["slug"] in carded else None,
+            near=near.get(c["slug"]), knames=knames)
     for g in gone:
         checked[f"c/{g['slug']}/index.html"] = env.get_template("gone.html").render(
             meta=meta, path=f"/c/{g['slug']}/", g=g, k=gone_knames[g["slug"]],
@@ -283,6 +317,8 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         if bad:
             raise ValueError(f"{name}: 금지어 {bad}")
     pages = dict(checked)
+    pages["companies/index.html"] = env.get_template("companies.html").render(
+        meta=meta, path="/companies/", groups=letter_groups(index), total=len(index))
     pages["criteria/index.html"] = env.get_template("criteria.html").render(meta=meta, path="/criteria/", cfg=config)
     pages["privacy/index.html"] = env.get_template("privacy.html").render(meta=meta, path="/privacy/")
     pages["404.html"] = env.get_template("404.html").render(meta=meta)
@@ -294,7 +330,7 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
     (out_dir / "search.json").write_text(
-        json.dumps(search_index(profiles, knames, gone, gone_knames), ensure_ascii=False, separators=(",", ":")))
+        json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"], gone))
     (out_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {config.SITE_URL}/sitemap.xml\n")
     static = files("form4") / "static"

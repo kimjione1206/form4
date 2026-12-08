@@ -194,3 +194,10 @@ a { color: var(--accent); } a:hover { color: #142660; }
   .shares { white-space: nowrap; }
   .src { display: inline-flex; align-items: center; justify-content: flex-end; min-height: 44px; }
 }
+
+/* 첫 화면 '많이 찾는 종목'·전체 회사 목록·같은 날 거래 회사 (외딴 회사 페이지를 잇는 링크) */
+.popular { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; }
+.popular a, .letters a, .company-list a { display: inline-flex; align-items: center; min-height: 44px; }
+.letters { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.company-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
+.company-list a { gap: 6px; }

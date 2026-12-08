@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_search.html" import search_form %}
+{% from "_parts.html" import brand %}
+{% block title %}전체 회사 목록 · {{ site_name }}{% endblock %}
+{% block description %}이 사이트에 임원·이사 거래 기록 페이지가 있는 미국 상장사 전체 목록이에요. 종목 코드 순으로 모두 {{ total }}곳.{% endblock %}
+{% block body %}
+<header class="band"><div class="band-in"><div class="band-top"><span class="band-nav">{{ brand() }}<a class="back" href="/">← 오늘의 정리</a></span></div>
+<h1>전체 회사 목록</h1><p class="sub">임원·이사 거래 기록 페이지가 있는 회사 모두 {{ total }}곳 · 종목 코드 순</p></div></header>
+<div class="cols cols-one">
+<div class="pad-x">{{ search_form("q-all", compact=True) }}</div>
+<p class="pad-x letters">{% for key, label, _ in groups %}<a href="#{{ key }}">{{ label }}</a> {% endfor %}</p>
+{% for key, label, entries in groups %}
+<section class="card">
+  <h2 id="{{ key }}">{{ label }}</h2>
+  <ul class="company-list">{% for e in entries %}<li><a href="/c/{{ e.s }}/">{{ e.k or e.n }} <span class="mono small dim">{{ e.t }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endfor %}
+</div>
+<script src="/search.js" defer></script>
+{% endblock %}

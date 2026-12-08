@@ -136,6 +136,14 @@
 <p class="note"><strong>참고</strong> · 같은 기간 임원·이사가 공모·사모 등 증자에 참여해 받은 매수 {{ c.offering_usd|usd }}는 시장에서 직접 산 게 아니라서 위 인원·금액에 넣지 않았어요.</p>
 {% endif %}
 
+{% if near and near.companies %}
+<section class="card small">
+  <h2>같은 날 임원 거래가 있었던 회사</h2>
+  <p class="dim">{{ near.day|md }} 거래</p>
+  <ul class="company-list">{% for x in near.companies %}<li><a href="/c/{{ x.slug }}/">{{ knames[x.issuer_cik] or x.name }} <span class="mono small dim">{{ x.ticker }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+
 <section class="card small">
   <h2>용어 풀이</h2>
   <p><b>장내 매수</b> 증권시장에서 직접 산 것 (회사가 보상으로 준 주식은 제외)</p>
