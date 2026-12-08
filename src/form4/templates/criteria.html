@@ -13,7 +13,7 @@
 <div class="cols cols-doc">
 <nav class="card toc" aria-label="목차">
   <h2>목차</h2>
-  <ol>{% for id, label in [("buy-rules", "목록에 오르는 조건"), ("sell-rules", "매도 목록 조건"), ("why", "왜 이 기준인가요?"), ("update", "갱신과 출처"), ("ai", "AI 사용 범위"), ("about", "만든 사람"), ("notice", "고지"), ("history", "기준 개정 이력")] %}<li><a href="#{{ id }}">{{ label }}</a></li>{% endfor %}</ol>
+  <ol>{% for id, label in [("buy-rules", "목록에 오르는 조건"), ("sell-rules", "매도 목록 조건"), ("why", "왜 이 기준인가요?"), ("update", "갱신과 출처"), ("ai", "AI 사용 범위"), ("cite", "인용·출처 표기"), ("about", "만든 사람"), ("notice", "고지"), ("history", "기준 개정 이력")] %}<li><a href="#{{ id }}">{{ label }}</a></li>{% endfor %}</ol>
 </nav>
 <div class="col doc">
 <section class="card" id="buy-rules">
@@ -49,6 +49,11 @@
 <section class="card" id="ai">
   <h2>AI 사용 범위</h2>
   <p>금액·인원·날짜·목록·요약 문장은 정해진 규칙으로 만들며 AI를 쓰지 않습니다. 회사 한 줄 소개, 직함·업종 번역, 한국어 회사 이름만 AI(Claude)가 만들고, 숫자나 평가하는 말이 들어가면 쓰지 않습니다.</p>
+</section>
+<section class="card" id="cite">
+  <h2>인용·출처 표기</h2>
+  <p>출처만 밝히면 표·문장·공유 그림을 자유롭게 써도 돼요. 표기 예: {{ cite }}</p>
+  <p>회사 페이지와 첫 화면은 매일 바뀌어요. 바뀌지 않는 주소가 필요하면 주간 정리(/week/) 페이지를 걸어 주세요.</p>
 </section>
 <section class="card" id="about">
   <h2>만든 사람</h2>

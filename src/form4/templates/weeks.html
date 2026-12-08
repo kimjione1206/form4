@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "_parts.html" import brand %}
+{% block title %}주간 정리 목록 · {{ site_name }}{% endblock %}
+{% block description %}미국 상장사 임원·이사 장내 매수·매도를 한 주(월~금 SEC 접수분)씩 정리한 페이지 목록이에요. 한 번 만든 주간 정리는 숫자가 바뀌지 않아요.{% endblock %}
+{% block body %}
+<header class="band"><div class="band-in"><div class="band-top"><span class="band-nav">{{ brand() }}<a class="back" href="/">← 오늘의 정리</a></span></div>
+<h1>주간 정리</h1><p class="sub">한 주(월~금 SEC 접수분)씩 · 만든 뒤 바뀌지 않는 주소</p></div></header>
+<div class="cols cols-one">
+<section class="card">
+{% if items %}<ul class="company-list">{% for slug, label, w in items %}<li><a href="/week/{{ slug }}/">{{ label }}</a><span class="small dim">매수 {{ w.buy_count }}곳 · 매도 {{ w.sell_count }}곳</span></li>{% endfor %}</ul>
+{% else %}<p>아직 만든 주간 정리가 없어요.</p>{% endif %}
+</section>
+<p class="pad-x small dim">새 주간 정리를 자동으로 받아 보려면 알림 주소(RSS)를 쓰세요: <a href="/feed.xml">{{ site }}/feed.xml</a></p>
+</div>
+{% endblock %}

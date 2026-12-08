@@ -280,3 +280,14 @@ def test_company_page_kept_after_trades_leave_the_window(tmp_path):
     assert "장내 매수·매도 신고가 없어요" in page and "2026년 9월 30일" in page
     assert "/c/EXM/" in (dist / "sitemap.xml").read_text()
     assert json.loads((data / "past_pages.json").read_text())["EXM"]["last"] == "2026-09-30"
+
+
+def test_daily_saves_finished_week_and_renders_it(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    # 2026-10-02 는 금요일: 그 주(9/28~10/2)가 끝났으니 주간 정리를 저장한다(신고 접수일 10/2)
+    cli.run([date(2026, 10, 2)], date(2026, 10, 2), NOW, FakeSec(site_pages()), fx(), data, dist, log=lambda m: None)
+    w = json.loads((data / "weeks" / "2026-W40.json").read_text())
+    assert w["buy_count"] == 1 and w["buys"][0]["s"] == "EXM" and w["buys"][0]["people"] == 3
+    assert (dist / "week" / "2026-40" / "index.html").exists()
+    assert "/week/2026-40/" in (dist / "feed.xml").read_text()

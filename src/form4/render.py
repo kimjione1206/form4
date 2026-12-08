@@ -4,13 +4,15 @@ import json
 import re
 import shutil
 from collections import Counter
-from datetime import date, timedelta
+from datetime import date, datetime, time, timedelta
+from email.utils import format_datetime
 from importlib.resources import files
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, PackageLoader, select_autoescape
 
-from form4 import config
+from form4 import config, weekly
 from form4.briefing import recent
 from form4.tables import company_line, korean_name
 
@@ -257,9 +259,29 @@ def related(profiles: list[dict], limit: int = 5) -> dict[str, list[dict]]:
     return out
 
 
-def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = ()) -> str:
-    paths = (["/", "/sell/", "/criteria/", "/privacy/", "/companies/"] + [f"/c/{c['slug']}/" for c in profiles]
-             + [f"/c/{g['slug']}/" for g in gone])
+CITE = f"출처: {config.SITE_NAME}({config.SITE_URL.removeprefix('https://')}), SEC EDGAR 공시"
+
+
+def feed(weeks: list[dict]) -> str:
+    """주간 정리 알림 주소(RSS 2.0). 최신 20주."""
+    items = ""
+    for w in weeks[:20]:
+        url = f"{config.SITE_URL}/week/{weekly.slug(w)}/"
+        end = datetime.combine(date.fromisoformat(w["end"]), time(22), ZoneInfo("America/New_York"))
+        items += (f"<item><title>{weekly.label(w)} 미국 임원 매수·매도 주간 정리</title><link>{url}</link>"
+                  f"<guid>{url}</guid><pubDate>{format_datetime(end)}</pubDate>"
+                  f"<description>장내 매수가 있는 회사 {w['buy_count']}곳, 장내 매도가 있는 회사 {w['sell_count']}곳"
+                  f"</description></item>\n")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f"<title>{config.SITE_NAME} 주간 정리</title><link>{config.SITE_URL}/week/</link>"
+            f"<description>미국 상장사 임원·이사 장내 매수·매도 주간 정리 (SEC EDGAR 공시)</description>"
+            f"<language>ko</language>\n{items}</channel></rss>\n")
+
+
+def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = (), weeks: list[dict] = ()) -> str:
+    paths = (["/", "/sell/", "/criteria/", "/privacy/", "/companies/", "/week/"]
+             + [f"/c/{c['slug']}/" for c in profiles]
+             + [f"/c/{g['slug']}/" for g in gone] + [f"/week/{weekly.slug(w)}/" for w in weeks])
     urls = "".join(f"<url><loc>{config.SITE_URL}{p}</loc><lastmod>{as_of}</lastmod></url>\n" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
@@ -268,12 +290,13 @@ def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = ()) -> str:
 def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, out_dir: Path,
                 names: dict | None = None, industries: dict | None = None,
                 sells: list[dict] | None = None, sell_brief: dict | None = None,
-                gone: list[dict] | None = None) -> None:
+                gone: list[dict] | None = None, weeks: list[dict] | None = None) -> None:
     """profiles: 회사 페이지를 만들 모든 회사. 그중 qualified 인 것이 첫 화면 목록(순서 그대로).
     names: 종목 코드 → 한국어 회사 이름 표(data/korean_names.json).
     industries: SEC 영어 업종 → 한국어 업종 표(data/industries.json).
     sells: 매도 목록(rank.sell_list 순서 그대로), sell_brief: 매도 목록의 '오늘의 정리'.
-    gone: 전에 페이지가 있었지만 지금 60일 안에 거래가 없는 회사(past.gone). 주소를 지우지 않고 '거래 없음' 페이지로 남긴다."""
+    gone: 전에 페이지가 있었지만 지금 60일 안에 거래가 없는 회사(past.gone). 주소를 지우지 않고 '거래 없음' 페이지로 남긴다.
+    weeks: 저장된 주간 정리(weekly.update, 최신 순). 주마다 바뀌지 않는 페이지와 알림 주소(feed.xml)를 만든다."""
     env = _env()
     results = [c for c in profiles if c["qualified"]]
     sells = sells or []
@@ -292,10 +315,12 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         by_ticker.setdefault(e["t"], e)
     popular = [by_ticker[t] for t in config.POPULAR_TICKERS if t in by_ticker]
     near = related(profiles)
+    weeks = weeks or []
     carded = {c["slug"] for c in results + sells}  # 공유 카드를 따로 만드는 회사(두 목록에 있는 회사)
     checked = {"index.html": env.get_template("index.html").render(
         meta=meta, path="/", brief=brief, results=results, lines=lines, knames=knames, new_ciks=new_ciks,
-        recent=recent_buys, sell_count=len(sells), popular=popular, og_image=f"{config.SITE_URL}/og/home.png"),
+        recent=recent_buys, sell_count=len(sells), popular=popular,
+        last_week=weekly.slug(weeks[0]) if weeks else None, og_image=f"{config.SITE_URL}/og/home.png"),
         "sell/index.html": env.get_template("sell.html").render(
         meta=meta, path="/sell/", brief=sell_brief, results=sells, lines=lines, knames=knames,
         new_ciks={c["issuer_cik"] for c in sell_brief["new"]}, recent=recent_sells, buy_count=len(results),
@@ -312,6 +337,11 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         checked[f"c/{g['slug']}/index.html"] = env.get_template("gone.html").render(
             meta=meta, path=f"/c/{g['slug']}/", g=g, k=gone_knames[g["slug"]],
             line=company_line(g["cik"], companies, industries))
+    slugs = [weekly.slug(w) for w in weeks]
+    for i, w in enumerate(weeks):
+        checked[f"week/{slugs[i]}/index.html"] = env.get_template("week.html").render(
+            meta=meta, path=f"/week/{slugs[i]}/", w=w, label=weekly.label(w), names=names or {}, cite=CITE,
+            prev=slugs[i + 1] if i + 1 < len(weeks) else None, next=slugs[i - 1] if i else None)
     for name, html in checked.items():
         bad = find_forbidden(html)
         if bad:
@@ -319,7 +349,10 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
     pages = dict(checked)
     pages["companies/index.html"] = env.get_template("companies.html").render(
         meta=meta, path="/companies/", groups=letter_groups(index), total=len(index))
-    pages["criteria/index.html"] = env.get_template("criteria.html").render(meta=meta, path="/criteria/", cfg=config)
+    pages["week/index.html"] = env.get_template("weeks.html").render(
+        meta=meta, path="/week/", items=[(weekly.slug(w), weekly.label(w), w) for w in weeks])
+    pages["criteria/index.html"] = env.get_template("criteria.html").render(meta=meta, path="/criteria/", cfg=config,
+                                                                            cite=CITE)
     pages["privacy/index.html"] = env.get_template("privacy.html").render(meta=meta, path="/privacy/")
     pages["404.html"] = env.get_template("404.html").render(meta=meta)
 
@@ -331,7 +364,8 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         path.write_text(html)
     (out_dir / "search.json").write_text(
         json.dumps(index, ensure_ascii=False, separators=(",", ":")))
-    (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"], gone))
+    (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"], gone, weeks))
+    (out_dir / "feed.xml").write_text(feed(weeks))
     (out_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {config.SITE_URL}/sitemap.xml\n")
     static = files("form4") / "static"
     for name in ("style.css", "typing.js", "search.js", "share.js", "sort.js"):

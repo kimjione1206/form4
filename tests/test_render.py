@@ -451,8 +451,8 @@ def test_sitemap_and_robots(tmp_path):
     assert '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' in xml
     locs = re.findall(r"<url><loc>([^<]+)</loc><lastmod>2026-10-02</lastmod></url>", xml)
     assert locs == [SITE + "/", SITE + "/sell/", SITE + "/criteria/", SITE + "/privacy/", SITE + "/companies/",
-                    SITE + "/c/EXM/", SITE + "/c/TWO/"]
-    assert xml.count("<url>") == 7
+                    SITE + "/week/", SITE + "/c/EXM/", SITE + "/c/TWO/"]
+    assert xml.count("<url>") == 8
     assert (tmp_path / "robots.txt").read_text() == (
         "User-agent: *\nAllow: /\nSitemap: https://form4.jmheo.com/sitemap.xml\n")
 
@@ -1297,7 +1297,7 @@ def test_criteria_methods_document(tmp_path):
     from form4 import config
     render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path)
     page = (tmp_path / "criteria" / "index.html").read_text()
-    ids = ["buy-rules", "sell-rules", "why", "update", "ai", "about", "notice", "history"]
+    ids = ["buy-rules", "sell-rules", "why", "update", "ai", "cite", "about", "notice", "history"]
     pos = [page.index(f'<section class="card" id="{i}">') for i in ids]
     assert pos == sorted(pos)
     toc = re.search(r'<nav class="card toc" aria-label="목차">(.*?)</nav>', page, re.S).group(1)
@@ -1414,3 +1414,66 @@ def test_popular_shortcuts_on_home(tmp_path, monkeypatch):
     assert "많이 찾는 종목" in nav
     assert re.findall(r'<a href="([^"]+)">([^<]+)</a>', nav) == [("/c/NVDA/", "엔비디아"), ("/c/GEO/", "GEO"),
                                                                 ("/companies/", "전체 회사 목록")]
+
+
+# ---- 주간 정리·알림 주소·출처 표기 (2026-12-09): 블로그·기사가 걸 수 있는 바뀌지 않는 주소 ----
+
+W49 = {"week": "2026-W49", "start": "2026-11-30", "end": "2026-12-04", "fx": 1400.0, "buy_count": 2,
+       "sell_count": 1,
+       "buys": [{"t": "NVDA", "n": "NVIDIA CORP", "s": "NVDA", "people": 3, "usd": 1_000_000.0},
+                {"t": "ZZZ", "n": "ZED CO", "s": "ZZZ", "people": 1, "usd": 20_000.0}],
+       "sells": [{"t": "GEO", "n": "GEO GROUP INC", "s": "GEO", "people": 2, "usd": 500_000.0}]}
+W48 = {**W49, "week": "2026-W48", "start": "2026-11-23", "end": "2026-11-27", "buy_count": 0, "sell_count": 0,
+       "buys": [], "sells": []}
+CITE = "출처: 미국 임원 거래 정리(form4.jmheo.com), SEC EDGAR 공시"
+
+
+def test_weekly_page_is_fixed_and_citable(tmp_path):
+    render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, {**META, "fx_rate": 1300.0}, {}, tmp_path,
+                {"NVDA": "엔비디아"}, weeks=[W49, W48])
+    page = (tmp_path / "week" / "2026-49" / "index.html").read_text()
+    assert "<title>2026년 11월 30일 ~ 12월 4일 미국 임원 매수·매도 주간 정리 · 미국 임원 거래 정리</title>" in page
+    assert f'<link rel="canonical" href="{SITE}/week/2026-49/">' in page
+    text = plain(page)
+    assert "이 기간 SEC에 접수된 신고 기준, 임원·이사 장내 매수가 있는 회사 2곳, 장내 매도가 있는 회사 1곳이에요." in text
+    # 저장할 때의 환율(1400)로 고정, 오늘 환율(1300)이 아님
+    assert "엔비디아 NVDA" in text and "3명" in text and "약 14억 원" in text and "$1.0M" in text
+    assert "환율 1달러 1,400원 기준" in text
+    assert "주가 하락을 뜻하지 않아요" in text
+    assert "이 페이지는 한 주가 끝난 뒤 한 번 만들어지고 숫자가 바뀌지 않아요." in text
+    assert CITE in text
+    assert '<a href="/c/NVDA/">' in page and '<a href="/c/GEO/">' in page
+    assert '<a href="/week/2026-48/">← 이전 주</a>' in page and "다음 주 →" not in page
+    assert "다음 주 →" in (tmp_path / "week" / "2026-48" / "index.html").read_text()
+    empty = plain((tmp_path / "week" / "2026-48" / "index.html").read_text())
+    assert "이 기간 접수된 임원·이사 장내 매수 신고가 없어요." in empty
+
+
+def test_weekly_index_feed_and_links(tmp_path):
+    render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path, weeks=[W49, W48])
+    idx = (tmp_path / "week" / "index.html").read_text()
+    assert re.findall(r'<a href="(/week/[^"]+/)"', idx) == ["/week/2026-49/", "/week/2026-48/"]
+    feed = (tmp_path / "feed.xml").read_text()
+    assert feed.startswith('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">')
+    assert f"<link>{SITE}/week/2026-49/</link>" in feed and f"<guid>{SITE}/week/2026-49/</guid>" in feed
+    assert "<title>2026년 11월 30일 ~ 12월 4일 미국 임원 매수·매도 주간 정리</title>" in feed
+    assert "<pubDate>Fri, 04 Dec 2026 22:00:00 -0500</pubDate>" in feed
+    xml = (tmp_path / "sitemap.xml").read_text()
+    for p in ("/week/", "/week/2026-49/", "/week/2026-48/"):
+        assert f"<loc>{SITE}{p}</loc>" in xml
+    for f in ["index.html", "week/index.html", "week/2026-49/index.html", "criteria/index.html"]:
+        page = (tmp_path / f).read_text()
+        assert '<a href="/week/">주간 정리</a>' in page, f
+        assert f'<link rel="alternate" type="application/rss+xml" title="미국 임원 거래 정리 주간 정리" href="{SITE}/feed.xml">' in page
+    home = (tmp_path / "index.html").read_text()
+    nav = home[home.index('<nav class="popular'):home.index("</nav>", home.index('<nav class="popular'))]
+    assert '<a href="/week/2026-49/">지난주 정리</a>' in nav
+
+
+def test_criteria_explains_how_to_cite(tmp_path):
+    render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path)
+    page = (tmp_path / "criteria" / "index.html").read_text()
+    assert '<a href="#cite">인용·출처 표기</a>' in page
+    text = plain(page[page.index('id="cite"'):])
+    assert "출처만 밝히면 표·문장·공유 그림을 자유롭게 써도 돼요." in text and CITE in text
+    assert "바뀌지 않는 주소가 필요하면 주간 정리(/week/) 페이지를 걸어 주세요." in text

@@ -16,7 +16,7 @@
   </div>
 </header>
 <div class="m-only pad-x">{{ search_form("q-m", compact=True) }}</div>
-<nav class="popular pad-x" aria-label="많이 찾는 종목"><span class="small dim">많이 찾는 종목</span>{% for e in popular %}<a href="/c/{{ e.s }}/">{{ e.k or e.t }}</a>{% endfor %}<a href="/companies/">전체 회사 목록</a></nav>
+<nav class="popular pad-x" aria-label="많이 찾는 종목"><span class="small dim">많이 찾는 종목</span>{% for e in popular %}<a href="/c/{{ e.s }}/">{{ e.k or e.t }}</a>{% endfor %}<a href="/companies/">전체 회사 목록</a>{% if last_week %}<a href="/week/{{ last_week }}/">지난주 정리</a>{% endif %}</nav>
 
 {# 휴대폰에서는 상자가 풀려(display: contents) 쓴 순서대로 보인다: 오늘의 정리 → 목록 → 최근 7일·안내(목록이 첫 화면에 오도록).
    컴퓨터에서는 col-bottom 이 왼쪽 칸 아래로 간다. #}

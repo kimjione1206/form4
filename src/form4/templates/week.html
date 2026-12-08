@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% from "_parts.html" import brand %}
+{% block title %}{{ label }} 미국 임원 매수·매도 주간 정리 · {{ site_name }}{% endblock %}
+{% block description %}{{ label }} SEC에 접수된 미국 상장사 임원·이사 장내 매수 {{ w.buy_count }}곳, 매도 {{ w.sell_count }}곳. 인원 많은 순 상위 회사와 금액 정리 · 무료 · 광고 없음{% endblock %}
+{% block body %}
+{% macro table(rows, empty) %}
+{% if rows %}<ol class="week-list">{% for r in rows %}<li><span class="mono small dim">{{ "%02d"|format(loop.index) }}</span><a href="/c/{{ r.s }}/">{{ names.get(r.t) or r.n }} <span class="mono small dim">{{ r.t }}</span></a><span class="week-nums"><span class="mono">임원·이사 {{ r.people }}명</span> <span class="mono">{{ r.usd|krw(w.fx) }}</span> <span class="mono small dim">{{ r.usd|usd }}</span></span></li>{% endfor %}</ol>
+{% else %}<p>{{ empty }}</p>{% endif %}
+{% endmacro %}
+<header class="band"><div class="band-in"><div class="band-top"><span class="band-nav">{{ brand() }}<a class="back" href="/week/">← 주간 정리 목록</a></span></div>
+<h1>미국 임원 매수·매도 주간 정리</h1><p class="sub">{{ label }} 접수분</p></div></header>
+<div class="cols cols-one">
+<section class="card">
+  <p>이 기간 SEC에 접수된 신고 기준, 임원·이사 장내 매수가 있는 회사 {{ w.buy_count }}곳, 장내 매도가 있는 회사 {{ w.sell_count }}곳이에요.</p>
+</section>
+<section class="card">
+  <h2>장내 매수 · 인원 많은 순</h2>
+  {{ table(w.buys, "이 기간 접수된 임원·이사 장내 매수 신고가 없어요.") }}
+</section>
+<section class="card">
+  <h2>장내 매도 · 인원 많은 순</h2>
+  <p class="small dim">매도는 세금 납부·생활 자금·미리 정한 계획 등 여러 이유로 일어나며, 주가 하락을 뜻하지 않아요.</p>
+  {{ table(w.sells, "이 기간 접수된 임원·이사 장내 매도 신고가 없어요.") }}
+</section>
+<section class="card small">
+  <p>이 페이지는 한 주가 끝난 뒤 한 번 만들어지고 숫자가 바뀌지 않아요. 원화는 환율 1달러 {{ "{:,}".format(w.fx|round|int) }}원 기준 대략값이에요. 회사 이름을 누르면 그 회사의 최근 60일 기록(매일 갱신)과 SEC 원문 링크를 볼 수 있어요.</p>
+  <p>{{ cite }}</p>
+</section>
+<p class="pad-x week-nav">{% if prev %}<a href="/week/{{ prev }}/">← 이전 주</a>{% endif %}{% if next %}<a href="/week/{{ next }}/">다음 주 →</a>{% endif %}</p>
+<p class="notice">특정 종목의 매수·매도를 권하지 않아요.</p>
+</div>
+{% endblock %}

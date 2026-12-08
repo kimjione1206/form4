@@ -201,3 +201,11 @@ a { color: var(--accent); } a:hover { color: #142660; }
 .letters { display: flex; flex-wrap: wrap; gap: 0 12px; }
 .company-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
 .company-list a { gap: 6px; }
+
+/* 주간 정리: 한 줄에 순번·회사, 아래 줄에 인원·금액 */
+.week-list { list-style: none; margin: 0; padding: 0; }
+.week-list li { display: grid; grid-template-columns: 2em 1fr; align-items: center; padding: 4px 0; border-top: 1px solid #E5E7EB; }
+.week-list li:first-child { border-top: 0; }
+.week-list a, .week-nav a { display: inline-flex; align-items: center; min-height: 44px; gap: 6px; }
+.week-nums { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0 10px; padding-bottom: 6px; }
+.week-nav { display: flex; justify-content: space-between; }
