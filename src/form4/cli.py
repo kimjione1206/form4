@@ -1,7 +1,9 @@
-"""명령: daily(매일), backfill(처음 60일 채우기), check-tables(AI 표 검사)."""
+"""명령: daily(매일), backfill(처음 60일 채우기), check-tables(AI 표 검사), probe-notes(매달 각주 점검)."""
 
 import argparse
+import json
 import os
+import random
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -9,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
-from form4 import config, past, store, weekly
+from form4 import config, past, probe, store, weekly
 from form4.briefing import briefing, snapshot
 from form4.fx import current_rate
 from form4.index import parse_master_index
@@ -146,6 +148,7 @@ def main(argv=None) -> int:
     bf.add_argument("--start", type=date.fromisoformat)
     bf.add_argument("--end", type=date.fromisoformat)
     sub.add_parser("check-tables")
+    sub.add_parser("probe-notes")
     args = parser.parse_args(argv)
 
     data_dir, dist_dir = Path("data"), Path("dist")
@@ -157,6 +160,11 @@ def main(argv=None) -> int:
         for e in errors:
             print(e)
         return 1 if errors else 0
+    if args.cmd == "probe-notes":
+        report = probe.run(store.load(data_dir / "transactions.jsonl"), SecClient(),
+                           random.Random(date.today().toordinal()))
+        print(json.dumps(report, ensure_ascii=False, indent=1))
+        return 0
 
     now = datetime.now(timezone.utc)
     as_of = latest_complete_date(now)
