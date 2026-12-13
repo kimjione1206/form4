@@ -61,3 +61,9 @@ def test_spaces_requests_by_rate():
     c.get_text("https://www.sec.gov/a")
     c.get_text("https://www.sec.gov/b")
     assert sleeps and abs(sleeps[0] - 1 / 8) < 1e-9
+
+
+def test_403_error_carries_sec_reason():
+    page = "<html><head><title>SEC.gov | Request Rate Threshold Exceeded</title></head><body><p>Your request was blocked.</p></body></html>"
+    with pytest.raises(SecError, match="Request Rate Threshold Exceeded"):
+        _client(lambda r: httpx.Response(403, text=page), []).get_text("https://www.sec.gov/x")
