@@ -1,5 +1,6 @@
 """SEC에 예의 바르게 요청하는 도구: 자기소개 꼬리표, 속도 제한, 재시도."""
 
+import re
 import time
 from datetime import date
 
@@ -64,4 +65,16 @@ class SecClient:
             if not retryable or attempt == self._max_retries:
                 break
             self._sleep(2 ** attempt)
-        raise SecError(f"{status} {url}")
+        reason = _reason(r) if r is not None else ""
+        raise SecError(f"{status} {url}" + (f" — SEC 응답: {reason}" if reason else ""))
+
+
+def _reason(r: httpx.Response, limit: int = 200) -> str:
+    """SEC가 거절하며 보낸 안내문(차단·속도 제한 등)을 한 줄로 줄인다. 원인을 실행 기록에서 바로 보려고."""
+    try:
+        text = r.text
+    except Exception:
+        return ""
+    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", text, flags=re.S | re.I)
+    text = " ".join(re.sub(r"<[^>]+>", " ", text).split())
+    return text[:limit]
