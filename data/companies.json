@@ -262,7 +262,7 @@
   "1056696": {
     "name": "MANHATTAN ASSOCIATES INC",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "공급망 관리 소프트웨어를 만드는 회사"
   },
   "1056943": {
     "name": "PEOPLES FINANCIAL SERVICES CORP.",
@@ -372,7 +372,7 @@
   "107263": {
     "name": "WILLIAMS COMPANIES, INC.",
     "sic_description": "Natural Gas Transmission",
-    "summary": null
+    "summary": "천연가스 수송 시설을 운영하는 회사"
   },
   "1075531": {
     "name": "Booking Holdings Inc.",
@@ -592,7 +592,7 @@
   "1124524": {
     "name": "Cryoport, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "생명과학용 온도 관리 운송·보관 서비스 회사"
   },
   "1124796": {
     "name": "NLIGHT, INC.",
@@ -727,7 +727,7 @@
   "1177648": {
     "name": "ENANTA PHARMACEUTICALS INC",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "의약품을 개발하는 회사"
   },
   "1178970": {
     "name": "PROVIDENT FINANCIAL SERVICES INC",
@@ -797,12 +797,12 @@
   "12659": {
     "name": "H&R BLOCK INC",
     "sic_description": "Services-Personal Services",
-    "summary": null
+    "summary": "세금 신고 대행 서비스를 하는 회사"
   },
   "1267238": {
     "name": "ASSURANT, INC.",
     "sic_description": "Insurance Carriers, NEC",
-    "summary": null
+    "summary": "휴대기기·주택·자동차 보호 서비스를 하는 회사"
   },
   "1274494": {
     "name": "FIRST SOLAR, INC.",
@@ -937,7 +937,7 @@
   "1318484": {
     "name": "Citi Trends Inc",
     "sic_description": "Retail-Apparel & Accessory Stores",
-    "summary": null
+    "summary": "의류·신발·생활용품을 파는 할인 소매업체"
   },
   "1321655": {
     "name": "Palantir Technologies Inc.",
@@ -957,7 +957,7 @@
   "1325670": {
     "name": "Primis Financial Corp.",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "버지니아 지역 은행 지주회사"
   },
   "1326160": {
     "name": "Duke Energy CORP",
@@ -1017,7 +1017,7 @@
   "1334933": {
     "name": "URANIUM ENERGY CORP",
     "sic_description": "Miscellaneous Metal Ores",
-    "summary": null
+    "summary": "우라늄을 채굴·개발하는 회사"
   },
   "1335258": {
     "name": "Live Nation Entertainment, Inc.",
@@ -1182,7 +1182,7 @@
   "1384195": {
     "name": "RING ENERGY, INC.",
     "sic_description": "Crude Petroleum & Natural Gas",
-    "summary": null
+    "summary": "원유·천연가스를 생산하는 회사"
   },
   "1384905": {
     "name": "RingCentral, Inc.",
@@ -1272,7 +1272,7 @@
   "1403568": {
     "name": "Ulta Beauty, Inc.",
     "sic_description": "Retail-Retail Stores, NEC",
-    "summary": null
+    "summary": "화장품·미용용품을 파는 소매업체"
   },
   "1408534": {
     "name": "First Guaranty Bancshares, Inc.",
@@ -1647,7 +1647,7 @@
   "1506307": {
     "name": "KINDER MORGAN, INC.",
     "sic_description": "Natural Gas Transmission",
-    "summary": null
+    "summary": "천연가스 수송 시설을 운영하는 회사"
   },
   "1506488": {
     "name": "NXG NextGen Infrastructure Income Fund",
@@ -1947,7 +1947,7 @@
   "1560385": {
     "name": "Liberty Media Corp",
     "sic_description": "Television Broadcasting Stations",
-    "summary": null
+    "summary": "모터스포츠 중계·운영 등 미디어 사업을 하는 회사"
   },
   "1561550": {
     "name": "Datadog, Inc.",
@@ -1972,7 +1972,7 @@
   "1565025": {
     "name": "AMBEV S.A.",
     "sic_description": "Beverages",
-    "summary": null
+    "summary": "맥주·음료를 만드는 회사"
   },
   "1565687": {
     "name": "Intapp, Inc.",
@@ -2902,12 +2902,12 @@
   "1746109": {
     "name": "Bank First Corp",
     "sic_description": "National Commercial Banks",
-    "summary": null
+    "summary": "위스콘신 지역 은행 지주회사"
   },
   "1747777": {
     "name": "Blue Owl Technology Finance Corp.",
     "sic_description": "",
-    "summary": null
+    "summary": "기술 기업에 대출·투자하는 회사"
   },
   "1750704": {
     "name": "HawkEye 360, Inc.",
@@ -3047,12 +3047,12 @@
   "1785279": {
     "name": "Metagenomi Therapeutics, Inc.",
     "sic_description": "Biological Products, (No Diagnostic Substances)",
-    "summary": null
+    "summary": "생물학적 의약품을 개발하는 회사"
   },
   "1786108": {
     "name": "Trinity Capital Inc.",
     "sic_description": "",
-    "summary": null
+    "summary": "기업에 대출·투자하는 회사"
   },
   "1786352": {
     "name": "BILL Holdings, Inc.",
@@ -3077,7 +3077,7 @@
   "1788882": {
     "name": "Root, Inc.",
     "sic_description": "Fire, Marine & Casualty Insurance",
-    "summary": null
+    "summary": "자동차 보험을 파는 회사"
   },
   "1789029": {
     "name": "Aeva Technologies, Inc.",
@@ -3127,7 +3127,7 @@
   "1795091": {
     "name": "OS Therapies Inc",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "골암 등 암 치료제를 개발하는 회사"
   },
   "1795586": {
     "name": "Chime Financial, Inc.",
@@ -3137,7 +3137,7 @@
   "1798562": {
     "name": "TMC the metals Co Inc.",
     "sic_description": "Metal Mining",
-    "summary": null
+    "summary": "해저 광물 자원을 개발하는 회사"
   },
   "1800667": {
     "name": "JFrog Ltd",
@@ -3162,7 +3162,7 @@
   "1802255": {
     "name": "Guardian Pharmacy Services, Inc.",
     "sic_description": "Retail-Drug Stores and Proprietary Stores",
-    "summary": null
+    "summary": "요양시설 입소자에게 약을 조제·공급하는 회사"
   },
   "1802369": {
     "name": "ADARx Pharmaceuticals, Inc.",
@@ -3747,7 +3747,7 @@
   "1893645": {
     "name": "Polyrizon Ltd.",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
-    "summary": null
+    "summary": "의료기기를 개발하는 회사"
   },
   "1898718": {
     "name": "GMR Solutions Inc.",
@@ -3767,7 +3767,7 @@
   "1901637": {
     "name": "USCB FINANCIAL HOLDINGS, INC.",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "플로리다 지역 은행 지주회사"
   },
   "1902733": {
     "name": "nCino, Inc.",
@@ -3832,7 +3832,7 @@
   "1938865": {
     "name": "Nexpu Ltd.",
     "sic_description": "Services-Business Services, NEC",
-    "summary": null
+    "summary": "기업 대상 서비스를 하는 회사"
   },
   "1943896": {
     "name": "Rubrik, Inc.",
@@ -3872,7 +3872,7 @@
   "1964333": {
     "name": "Burke & Herbert Financial Services Corp.",
     "sic_description": "National Commercial Banks",
-    "summary": null
+    "summary": "버지니아 지역 은행 지주회사"
   },
   "1967680": {
     "name": "Veralto Corp",
@@ -3937,7 +3937,7 @@
   "1996862": {
     "name": "Bunge Global SA",
     "sic_description": "Fats & Oils",
-    "summary": null
+    "summary": "곡물·식용유 등 농산물을 가공하는 회사"
   },
   "1997350": {
     "name": "Accelerant Holdings",
@@ -4077,12 +4077,12 @@
   "2058873": {
     "name": "Qnity Electronics, Inc.",
     "sic_description": "Semiconductors & Related Devices",
-    "summary": null
+    "summary": "반도체·전자산업용 소재를 만드는 회사"
   },
   "2063863": {
     "name": "Elauwit Connection, Inc.",
     "sic_description": "Communications Services, NEC",
-    "summary": null
+    "summary": "공동주택·학생 주거시설에 인터넷망을 제공하는 회사"
   },
   "2067129": {
     "name": "Neptune Insurance Holdings Inc.",
@@ -4132,7 +4132,7 @@
   "2093536": {
     "name": "Arxis, Inc.",
     "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC",
-    "summary": null
+    "summary": "항공기 부품을 만드는 회사"
   },
   "2094433": {
     "name": "Suncrete, Inc.",
@@ -4492,7 +4492,7 @@
   "56873": {
     "name": "KROGER CO",
     "sic_description": "Retail-Grocery Stores",
-    "summary": null
+    "summary": "식료품 소매 체인"
   },
   "59478": {
     "name": "ELI LILLY & Co",
@@ -4732,7 +4732,7 @@
   "764065": {
     "name": "CLEVELAND-CLIFFS INC.",
     "sic_description": "Metal Mining",
-    "summary": null
+    "summary": "철강을 만드는 회사"
   },
   "77543": {
     "name": "TUTOR PERINI CORP",
@@ -4847,7 +4847,7 @@
   "814453": {
     "name": "NEWELL BRANDS INC.",
     "sic_description": "Plastics Products, NEC",
-    "summary": null
+    "summary": "생활용품을 만드는 회사"
   },
   "815556": {
     "name": "FASTENAL CO",
@@ -4972,7 +4972,7 @@
   "862831": {
     "name": "FINANCIAL INSTITUTIONS INC",
     "sic_description": "National Commercial Banks",
-    "summary": null
+    "summary": "뉴욕 지역 금융 지주회사"
   },
   "86312": {
     "name": "TRAVELERS COMPANIES, INC.",
@@ -5077,7 +5077,7 @@
   "885978": {
     "name": "U S PHYSICAL THERAPY INC /NV",
     "sic_description": "Services-Health Services",
-    "summary": null
+    "summary": "물리치료 클리닉을 운영하는 회사"
   },
   "886163": {
     "name": "LIGAND PHARMACEUTICALS INC",
@@ -5127,7 +5127,7 @@
   "896156": {
     "name": "ETHAN ALLEN INTERIORS INC",
     "sic_description": "Wood Household Furniture, (No Upholstered)",
-    "summary": null
+    "summary": "가구·인테리어 제품을 만들어 파는 회사"
   },
   "896159": {
     "name": "Chubb Ltd",
@@ -5262,7 +5262,7 @@
   "92122": {
     "name": "SOUTHERN CO",
     "sic_description": "Electric Services",
-    "summary": null
+    "summary": "전기·가스를 공급하는 지주회사"
   },
   "921582": {
     "name": "IMAX CORP",
@@ -5302,7 +5302,7 @@
   "9326": {
     "name": "BALCHEM CORP",
     "sic_description": "Chemicals & Allied Products",
-    "summary": null
+    "summary": "식품·영양·산업용 소재를 만드는 회사"
   },
   "933036": {
     "name": "UPBOUND GROUP, INC.",
@@ -5372,7 +5372,7 @@
   "947484": {
     "name": "ARCH CAPITAL GROUP LTD.",
     "sic_description": "Fire, Marine & Casualty Insurance",
-    "summary": null
+    "summary": "보험·재보험을 하는 회사"
   },
   "97134": {
     "name": "TENNANT CO",
