@@ -259,6 +259,11 @@
     "sic_description": "Investment Advice",
     "summary": "투자 자문과 자산운용을 하는 회사"
   },
+  "1056696": {
+    "name": "MANHATTAN ASSOCIATES INC",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1056943": {
     "name": "PEOPLES FINANCIAL SERVICES CORP.",
     "sic_description": "National Commercial Banks",
@@ -363,6 +368,11 @@
     "name": "CoreCivic, Inc.",
     "sic_description": "Real Estate Investment Trusts",
     "summary": "교정시설을 운영하는 부동산 투자회사"
+  },
+  "107263": {
+    "name": "WILLIAMS COMPANIES, INC.",
+    "sic_description": "Natural Gas Transmission",
+    "summary": null
   },
   "1075531": {
     "name": "Booking Holdings Inc.",
@@ -579,6 +589,11 @@
     "sic_description": "Security & Commodity Brokers, Dealers, Exchanges & Services",
     "summary": "증권 거래소와 금융 기술을 운영하는 회사"
   },
+  "1124524": {
+    "name": "Cryoport, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1124796": {
     "name": "NLIGHT, INC.",
     "sic_description": "Semiconductors & Related Devices",
@@ -709,6 +724,11 @@
     "sic_description": "Retail-Variety Stores",
     "summary": "저가 잡화 소매 체인"
   },
+  "1177648": {
+    "name": "ENANTA PHARMACEUTICALS INC",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1178970": {
     "name": "PROVIDENT FINANCIAL SERVICES INC",
     "sic_description": "Savings Institution, Federally Chartered",
@@ -773,6 +793,16 @@
     "name": "Fortinet, Inc.",
     "sic_description": "Computer Peripheral Equipment, NEC",
     "summary": "사이버 보안 제품을 만드는 회사"
+  },
+  "12659": {
+    "name": "H&R BLOCK INC",
+    "sic_description": "Services-Personal Services",
+    "summary": null
+  },
+  "1267238": {
+    "name": "ASSURANT, INC.",
+    "sic_description": "Insurance Carriers, NEC",
+    "summary": null
   },
   "1274494": {
     "name": "FIRST SOLAR, INC.",
@@ -904,6 +934,11 @@
     "sic_description": "Refuse Systems",
     "summary": "폐기물 수거·처리 회사"
   },
+  "1318484": {
+    "name": "Citi Trends Inc",
+    "sic_description": "Retail-Apparel & Accessory Stores",
+    "summary": null
+  },
   "1321655": {
     "name": "Palantir Technologies Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -918,6 +953,11 @@
     "name": "Expedia Group, Inc.",
     "sic_description": "Transportation Services",
     "summary": "온라인 여행 예약 회사"
+  },
+  "1325670": {
+    "name": "Primis Financial Corp.",
+    "sic_description": "State Commercial Banks",
+    "summary": null
   },
   "1326160": {
     "name": "Duke Energy CORP",
@@ -973,6 +1013,11 @@
     "name": "Crocs, Inc.",
     "sic_description": "Rubber & Plastics Footwear",
     "summary": "캐주얼 신발을 만드는 회사"
+  },
+  "1334933": {
+    "name": "URANIUM ENERGY CORP",
+    "sic_description": "Miscellaneous Metal Ores",
+    "summary": null
   },
   "1335258": {
     "name": "Live Nation Entertainment, Inc.",
@@ -1134,6 +1179,11 @@
     "sic_description": "Services-Medical Laboratories",
     "summary": "유전자 검사 서비스 회사"
   },
+  "1384195": {
+    "name": "RING ENERGY, INC.",
+    "sic_description": "Crude Petroleum & Natural Gas",
+    "summary": null
+  },
   "1384905": {
     "name": "RingCentral, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
@@ -1218,6 +1268,11 @@
     "name": "VISA INC.",
     "sic_description": "Services-Business Services, NEC",
     "summary": "전자 결제 네트워크 회사"
+  },
+  "1403568": {
+    "name": "Ulta Beauty, Inc.",
+    "sic_description": "Retail-Retail Stores, NEC",
+    "summary": null
   },
   "1408534": {
     "name": "First Guaranty Bancshares, Inc.",
@@ -1589,6 +1644,11 @@
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
     "summary": "이미지 공유 소셜 미디어 회사"
   },
+  "1506307": {
+    "name": "KINDER MORGAN, INC.",
+    "sic_description": "Natural Gas Transmission",
+    "summary": null
+  },
   "1506488": {
     "name": "NXG NextGen Infrastructure Income Fund",
     "sic_description": "",
@@ -1884,6 +1944,11 @@
     "sic_description": "Services-Computer Processing & Data Preparation",
     "summary": "결제 처리 서비스 회사"
   },
+  "1560385": {
+    "name": "Liberty Media Corp",
+    "sic_description": "Television Broadcasting Stations",
+    "summary": null
+  },
   "1561550": {
     "name": "Datadog, Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -1903,6 +1968,11 @@
     "name": "NEWS CORP",
     "sic_description": "Newspapers: Publishing or  Publishing & Printing",
     "summary": "신문·출판 사업을 하는 회사"
+  },
+  "1565025": {
+    "name": "AMBEV S.A.",
+    "sic_description": "Beverages",
+    "summary": null
   },
   "1565687": {
     "name": "Intapp, Inc.",
@@ -2829,6 +2899,16 @@
     "sic_description": "Water Transportation",
     "summary": "선박을 이용한 수상 운송 사업을 하는 회사"
   },
+  "1746109": {
+    "name": "Bank First Corp",
+    "sic_description": "National Commercial Banks",
+    "summary": null
+  },
+  "1747777": {
+    "name": "Blue Owl Technology Finance Corp.",
+    "sic_description": "",
+    "summary": null
+  },
   "1750704": {
     "name": "HawkEye 360, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
@@ -2964,6 +3044,16 @@
     "sic_description": "Aircraft",
     "summary": "전기 항공기와 추진 장치를 만드는 회사"
   },
+  "1785279": {
+    "name": "Metagenomi Therapeutics, Inc.",
+    "sic_description": "Biological Products, (No Diagnostic Substances)",
+    "summary": null
+  },
+  "1786108": {
+    "name": "Trinity Capital Inc.",
+    "sic_description": "",
+    "summary": null
+  },
   "1786352": {
     "name": "BILL Holdings, Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -2983,6 +3073,11 @@
     "name": "Ethos Technologies Inc.",
     "sic_description": "Insurance Agents, Brokers & Service",
     "summary": "온라인 보험 중개 회사"
+  },
+  "1788882": {
+    "name": "Root, Inc.",
+    "sic_description": "Fire, Marine & Casualty Insurance",
+    "summary": null
   },
   "1789029": {
     "name": "Aeva Technologies, Inc.",
@@ -3029,10 +3124,20 @@
     "sic_description": "Insurance Agents, Brokers & Service",
     "summary": "보험 상품을 온라인·전화로 중개하는 회사"
   },
+  "1795091": {
+    "name": "OS Therapies Inc",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1795586": {
     "name": "Chime Financial, Inc.",
     "sic_description": "Finance Services",
     "summary": "모바일 금융 서비스 회사"
+  },
+  "1798562": {
+    "name": "TMC the metals Co Inc.",
+    "sic_description": "Metal Mining",
+    "summary": null
   },
   "1800667": {
     "name": "JFrog Ltd",
@@ -3053,6 +3158,11 @@
     "name": "PRF Technologies Ltd.",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 만드는 회사"
+  },
+  "1802255": {
+    "name": "Guardian Pharmacy Services, Inc.",
+    "sic_description": "Retail-Drug Stores and Proprietary Stores",
+    "summary": null
   },
   "1802369": {
     "name": "ADARx Pharmaceuticals, Inc.",
@@ -3634,6 +3744,11 @@
     "sic_description": "Telephone Communications (No Radiotelephone)",
     "summary": "기업용 통신망·인터넷 서비스 회사"
   },
+  "1893645": {
+    "name": "Polyrizon Ltd.",
+    "sic_description": "Surgical & Medical Instruments & Apparatus",
+    "summary": null
+  },
   "1898718": {
     "name": "GMR Solutions Inc.",
     "sic_description": "Transportation Services",
@@ -3648,6 +3763,11 @@
     "name": "Nayax Ltd.",
     "sic_description": "Services-Prepackaged Software",
     "summary": "소프트웨어 회사"
+  },
+  "1901637": {
+    "name": "USCB FINANCIAL HOLDINGS, INC.",
+    "sic_description": "State Commercial Banks",
+    "summary": null
   },
   "1902733": {
     "name": "nCino, Inc.",
@@ -3709,6 +3829,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "항체 신약을 개발하는 바이오 회사"
   },
+  "1938865": {
+    "name": "Nexpu Ltd.",
+    "sic_description": "Services-Business Services, NEC",
+    "summary": null
+  },
   "1943896": {
     "name": "Rubrik, Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -3743,6 +3868,11 @@
     "name": "AtlasClear Holdings, Inc.",
     "sic_description": "Finance Services",
     "summary": "금융 거래·청산 플랫폼 회사"
+  },
+  "1964333": {
+    "name": "Burke & Herbert Financial Services Corp.",
+    "sic_description": "National Commercial Banks",
+    "summary": null
   },
   "1967680": {
     "name": "Veralto Corp",
@@ -3803,6 +3933,11 @@
     "name": "Septerna, Inc.",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 개발하는 회사"
+  },
+  "1996862": {
+    "name": "Bunge Global SA",
+    "sic_description": "Fats & Oils",
+    "summary": null
   },
   "1997350": {
     "name": "Accelerant Holdings",
@@ -3939,6 +4074,16 @@
     "sic_description": "Savings Institutions, Not Federally Chartered",
     "summary": "지역 은행"
   },
+  "2058873": {
+    "name": "Qnity Electronics, Inc.",
+    "sic_description": "Semiconductors & Related Devices",
+    "summary": null
+  },
+  "2063863": {
+    "name": "Elauwit Connection, Inc.",
+    "sic_description": "Communications Services, NEC",
+    "summary": null
+  },
   "2067129": {
     "name": "Neptune Insurance Holdings Inc.",
     "sic_description": "Insurance Agents, Brokers & Service",
@@ -3982,6 +4127,11 @@
   "2089975": {
     "name": "HPS Real Assets Lending Co LP",
     "sic_description": "Real Estate",
+    "summary": null
+  },
+  "2093536": {
+    "name": "Arxis, Inc.",
+    "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC",
     "summary": null
   },
   "2094433": {
@@ -4339,6 +4489,11 @@
     "sic_description": "Machine Tools, Metal Cutting Types",
     "summary": "금속 절삭 공구를 만드는 회사"
   },
+  "56873": {
+    "name": "KROGER CO",
+    "sic_description": "Retail-Grocery Stores",
+    "summary": null
+  },
   "59478": {
     "name": "ELI LILLY & Co",
     "sic_description": "Pharmaceutical Preparations",
@@ -4509,6 +4664,11 @@
     "sic_description": "State Commercial Banks",
     "summary": "지역 은행"
   },
+  "74046": {
+    "name": "Oil-Dri Corp of America",
+    "sic_description": "Miscellaneous Manufacturing Industries",
+    "summary": null
+  },
   "744218": {
     "name": "Celldex Therapeutics, Inc.",
     "sic_description": "In Vitro & In Vivo Diagnostic Substances",
@@ -4568,6 +4728,11 @@
     "name": "POPULAR, INC.",
     "sic_description": "State Commercial Banks",
     "summary": "푸에르토리코 중심 은행 지주회사"
+  },
+  "764065": {
+    "name": "CLEVELAND-CLIFFS INC.",
+    "sic_description": "Metal Mining",
+    "summary": null
   },
   "77543": {
     "name": "TUTOR PERINI CORP",
@@ -4678,6 +4843,11 @@
     "name": "CADENCE DESIGN SYSTEMS INC",
     "sic_description": "Services-Prepackaged Software",
     "summary": "반도체 설계 소프트웨어 회사"
+  },
+  "814453": {
+    "name": "NEWELL BRANDS INC.",
+    "sic_description": "Plastics Products, NEC",
+    "summary": null
   },
   "815556": {
     "name": "FASTENAL CO",
@@ -4799,6 +4969,11 @@
     "sic_description": "Wholesale-Metals Service Centers & of fices",
     "summary": "금속을 가공해 공급하는 유통 회사"
   },
+  "862831": {
+    "name": "FINANCIAL INSTITUTIONS INC",
+    "sic_description": "National Commercial Banks",
+    "summary": null
+  },
   "86312": {
     "name": "TRAVELERS COMPANIES, INC.",
     "sic_description": "Fire, Marine & Casualty Insurance",
@@ -4899,6 +5074,11 @@
     "sic_description": "Water Transportation",
     "summary": "크루즈 여행 상품을 운영하는 회사"
   },
+  "885978": {
+    "name": "U S PHYSICAL THERAPY INC /NV",
+    "sic_description": "Services-Health Services",
+    "summary": null
+  },
   "886163": {
     "name": "LIGAND PHARMACEUTICALS INC",
     "sic_description": "Pharmaceutical Preparations",
@@ -4942,6 +5122,11 @@
   "894405": {
     "name": "ARCBEST CORP /TX/",
     "sic_description": "Trucking (No Local)",
+    "summary": null
+  },
+  "896156": {
+    "name": "ETHAN ALLEN INTERIORS INC",
+    "sic_description": "Wood Household Furniture, (No Upholstered)",
     "summary": null
   },
   "896159": {
@@ -5114,6 +5299,11 @@
     "sic_description": "Real Estate Investment Trusts",
     "summary": "주택 관련 대출·투자 금융 회사"
   },
+  "9326": {
+    "name": "BALCHEM CORP",
+    "sic_description": "Chemicals & Allied Products",
+    "summary": null
+  },
   "933036": {
     "name": "UPBOUND GROUP, INC.",
     "sic_description": "Services-Equipment Rental & Leasing, NEC",
@@ -5178,6 +5368,11 @@
     "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
     "sic_description": "Services-Prepackaged Software",
     "summary": "비디오 게임을 개발·유통하는 회사"
+  },
+  "947484": {
+    "name": "ARCH CAPITAL GROUP LTD.",
+    "sic_description": "Fire, Marine & Casualty Insurance",
+    "summary": null
   },
   "97134": {
     "name": "TENNANT CO",

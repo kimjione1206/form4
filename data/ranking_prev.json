@@ -10,11 +10,6 @@
     "ticker": "MTDR"
   },
   {
-    "issuer_cik": "46619",
-    "name": "HEICO CORP",
-    "ticker": "HEI, HEI.A"
-  },
-  {
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
@@ -65,6 +60,11 @@
     "ticker": "GPRE"
   },
   {
+    "issuer_cik": "2105139",
+    "name": "ADI GLOBAL DISTRIBUTION INC.",
+    "ticker": "ADIG"
+  },
+  {
     "issuer_cik": "2110117",
     "name": "ITG, Inc./DE/",
     "ticker": "ITG"
@@ -90,6 +90,11 @@
     "ticker": "FF"
   },
   {
+    "issuer_cik": "1384195",
+    "name": "RING ENERGY, INC.",
+    "ticker": "REI"
+  },
+  {
     "issuer_cik": "94344",
     "name": "STEWART INFORMATION SERVICES CORP",
     "ticker": "STC"
@@ -100,14 +105,19 @@
     "ticker": "SLQT"
   },
   {
+    "issuer_cik": "1842279",
+    "name": "OPAL Fuels Inc.",
+    "ticker": "OPAL"
+  },
+  {
     "issuer_cik": "1998768",
     "name": "Proficient Auto Logistics, Inc",
     "ticker": "PAL"
   },
   {
-    "issuer_cik": "2105139",
-    "name": "ADI GLOBAL DISTRIBUTION INC.",
-    "ticker": "ADIG"
+    "issuer_cik": "1318484",
+    "name": "Citi Trends Inc",
+    "ticker": "CTRN"
   },
   {
     "issuer_cik": "1530804",
@@ -115,14 +125,14 @@
     "ticker": "TROX"
   },
   {
-    "issuer_cik": "1639877",
-    "name": "Ferroglobe PLC",
-    "ticker": "GSM"
-  },
-  {
     "issuer_cik": "1766478",
     "name": "Angel Oak Mortgage REIT, Inc.",
     "ticker": "AOMR"
+  },
+  {
+    "issuer_cik": "1639877",
+    "name": "Ferroglobe PLC",
+    "ticker": "GSM"
   },
   {
     "issuer_cik": "728387",
@@ -145,11 +155,6 @@
     "ticker": "ALT"
   },
   {
-    "issuer_cik": "838875",
-    "name": "WILLAMETTE VALLEY VINEYARDS INC",
-    "ticker": "WVVI"
-  },
-  {
     "issuer_cik": "1469395",
     "name": "Pampa Energy Inc.",
     "ticker": "PAM"
@@ -163,6 +168,11 @@
     "issuer_cik": "1468327",
     "name": "Rent the Runway, Inc.",
     "ticker": "RENT"
+  },
+  {
+    "issuer_cik": "764065",
+    "name": "CLEVELAND-CLIFFS INC.",
+    "ticker": "CLF"
   },
   {
     "issuer_cik": "2048951",
@@ -180,6 +190,11 @@
     "ticker": "AN"
   },
   {
+    "issuer_cik": "1533615",
+    "name": "Chiron Real Estate Inc.",
+    "ticker": "XRN"
+  },
+  {
     "issuer_cik": "1065696",
     "name": "LKQ CORP",
     "ticker": "LKQ"
@@ -193,6 +208,16 @@
     "issuer_cik": "1767042",
     "name": "Kodiak Gas Services, Inc.",
     "ticker": "KGS"
+  },
+  {
+    "issuer_cik": "1866364",
+    "name": "Webull Corp",
+    "ticker": "BULL"
+  },
+  {
+    "issuer_cik": "18926",
+    "name": "Lumen Technologies, Inc.",
+    "ticker": "LUMN"
   },
   {
     "issuer_cik": "1551182",
@@ -220,14 +245,19 @@
     "ticker": "BHR"
   },
   {
+    "issuer_cik": "2080921",
+    "name": "ARKO Petroleum Corp.",
+    "ticker": "APC"
+  },
+  {
     "issuer_cik": "1528287",
     "name": "NeuroPace Inc",
     "ticker": "NPCE"
   },
   {
-    "issuer_cik": "1842279",
-    "name": "OPAL Fuels Inc.",
-    "ticker": "OPAL"
+    "issuer_cik": "1505732",
+    "name": "Bankwell Financial Group, Inc.",
+    "ticker": "BWFG"
   },
   {
     "issuer_cik": "36029",
@@ -260,6 +290,11 @@
     "ticker": "DRIO"
   },
   {
+    "issuer_cik": "2063863",
+    "name": "Elauwit Connection, Inc.",
+    "ticker": "ELWT"
+  },
+  {
     "issuer_cik": "726854",
     "name": "CITY HOLDING CO",
     "ticker": "CHCO"
@@ -280,6 +315,11 @@
     "ticker": "FUN"
   },
   {
+    "issuer_cik": "1859392",
+    "name": "Galaxy Digital Inc.",
+    "ticker": "GLXY"
+  },
+  {
     "issuer_cik": "1551047",
     "name": "Bluerock Private Real Estate Fund",
     "ticker": "BPRE"
@@ -288,11 +328,6 @@
     "issuer_cik": "1465128",
     "name": "STARWOOD PROPERTY TRUST, INC.",
     "ticker": "STWD"
-  },
-  {
-    "issuer_cik": "1859392",
-    "name": "Galaxy Digital Inc.",
-    "ticker": "GLXY"
   },
   {
     "issuer_cik": "1144879",
@@ -320,6 +355,16 @@
     "ticker": "BA"
   },
   {
+    "issuer_cik": "1996862",
+    "name": "Bunge Global SA",
+    "ticker": "BG"
+  },
+  {
+    "issuer_cik": "1048268",
+    "name": "IES Holdings, Inc.",
+    "ticker": "IESC"
+  },
+  {
     "issuer_cik": "2035149",
     "name": "Flowco Holdings Inc.",
     "ticker": "FLOC"
@@ -335,19 +380,14 @@
     "ticker": "EQPT"
   },
   {
-    "issuer_cik": "1533615",
-    "name": "Chiron Real Estate Inc.",
-    "ticker": "XRN"
+    "issuer_cik": "318833",
+    "name": "TEAM INC",
+    "ticker": "TISI"
   },
   {
     "issuer_cik": "1876431",
     "name": "Prenetics Global Ltd",
     "ticker": "PRE"
-  },
-  {
-    "issuer_cik": "1048268",
-    "name": "IES Holdings, Inc.",
-    "ticker": "IESC"
   },
   {
     "issuer_cik": "1509470",
@@ -365,6 +405,11 @@
     "ticker": "HPP"
   },
   {
+    "issuer_cik": "1798562",
+    "name": "TMC the metals Co Inc.",
+    "ticker": "TMC"
+  },
+  {
     "issuer_cik": "1332349",
     "name": "Brookdale Senior Living Inc.",
     "ticker": "BKD"
@@ -373,6 +418,11 @@
     "issuer_cik": "1350653",
     "name": "Alphatec Holdings, Inc.",
     "ticker": "ATEC"
+  },
+  {
+    "issuer_cik": "1747777",
+    "name": "Blue Owl Technology Finance Corp.",
+    "ticker": "OTF"
   },
   {
     "issuer_cik": "910073",
@@ -388,11 +438,6 @@
     "issuer_cik": "1712189",
     "name": "Target Hospitality Corp.",
     "ticker": "TH"
-  },
-  {
-    "issuer_cik": "18926",
-    "name": "Lumen Technologies, Inc.",
-    "ticker": "LUMN"
   },
   {
     "issuer_cik": "1830033",
@@ -430,11 +475,6 @@
     "ticker": "DX"
   },
   {
-    "issuer_cik": "2080921",
-    "name": "ARKO Petroleum Corp.",
-    "ticker": "APC"
-  },
-  {
     "issuer_cik": "1708035",
     "name": "Ecovyst Inc.",
     "ticker": "ECVT"
@@ -455,6 +495,11 @@
     "ticker": "KMT"
   },
   {
+    "issuer_cik": "1964333",
+    "name": "Burke & Herbert Financial Services Corp.",
+    "ticker": "BHRB"
+  },
+  {
     "issuer_cik": "1420800",
     "name": "Enovis CORP",
     "ticker": "ENOV"
@@ -470,14 +515,34 @@
     "ticker": "OCFC"
   },
   {
+    "issuer_cik": "1746109",
+    "name": "Bank First Corp",
+    "ticker": "BFC"
+  },
+  {
+    "issuer_cik": "1334933",
+    "name": "URANIUM ENERGY CORP",
+    "ticker": "UEC"
+  },
+  {
+    "issuer_cik": "1801834",
+    "name": "PRF Technologies Ltd.",
+    "ticker": "PRFX"
+  },
+  {
     "issuer_cik": "1084991",
     "name": "NATURAL GAS SERVICES GROUP INC",
     "ticker": "NGS"
   },
   {
-    "issuer_cik": "1866364",
-    "name": "Webull Corp",
-    "ticker": "BULL"
+    "issuer_cik": "896156",
+    "name": "ETHAN ALLEN INTERIORS INC",
+    "ticker": "ETD"
+  },
+  {
+    "issuer_cik": "862831",
+    "name": "FINANCIAL INSTITUTIONS INC",
+    "ticker": "FISI"
   },
   {
     "issuer_cik": "929351",
@@ -495,19 +560,9 @@
     "ticker": "SYNX"
   },
   {
-    "issuer_cik": "1801834",
-    "name": "PRF Technologies Ltd.",
-    "ticker": "PRFX"
-  },
-  {
     "issuer_cik": "1812477",
     "name": "Keel Infrastructure Corp.",
     "ticker": "KEEL"
-  },
-  {
-    "issuer_cik": "1339688",
-    "name": "Lion Copper Corp.",
-    "ticker": "LCGMD"
   },
   {
     "issuer_cik": "1828536",
@@ -515,14 +570,39 @@
     "ticker": "NRGV"
   },
   {
-    "issuer_cik": "2019804",
-    "name": "Terrestrial Energy Inc. /DE/",
-    "ticker": "IMSR"
+    "issuer_cik": "1901637",
+    "name": "USCB FINANCIAL HOLDINGS, INC.",
+    "ticker": "USCB"
+  },
+  {
+    "issuer_cik": "1325670",
+    "name": "Primis Financial Corp.",
+    "ticker": "FRST"
+  },
+  {
+    "issuer_cik": "1786108",
+    "name": "Trinity Capital Inc.",
+    "ticker": "TRIN"
+  },
+  {
+    "issuer_cik": "1795091",
+    "name": "OS Therapies Inc",
+    "ticker": "OSTX"
   },
   {
     "issuer_cik": "1428205",
     "name": "Armour Residential REIT, Inc.",
     "ticker": "ARR"
+  },
+  {
+    "issuer_cik": "1339688",
+    "name": "Lion Copper Corp.",
+    "ticker": "LCGMD"
+  },
+  {
+    "issuer_cik": "838875",
+    "name": "WILLAMETTE VALLEY VINEYARDS INC",
+    "ticker": "WVVI"
   },
   {
     "issuer_cik": "1918102",

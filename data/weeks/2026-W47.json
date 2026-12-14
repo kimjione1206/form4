@@ -1,0 +1,152 @@
+{
+ "week": "2026-W47",
+ "start": "2026-11-16",
+ "end": "2026-11-20",
+ "fx": 1325.5,
+ "buy_count": 293,
+ "sell_count": 502,
+ "buys": [
+  {
+   "t": "RMIX",
+   "n": "Suncrete, Inc.",
+   "s": "RMIX",
+   "people": 6,
+   "usd": 1268996.5
+  },
+  {
+   "t": "ITG",
+   "n": "ITG, Inc./DE/",
+   "s": "ITG",
+   "people": 5,
+   "usd": 1181659.70376
+  },
+  {
+   "t": "FPS",
+   "n": "Forgent Power Solutions, Inc.",
+   "s": "FPS",
+   "people": 5,
+   "usd": 1143314.7149
+  },
+  {
+   "t": "LCTX",
+   "n": "Lineage Cell Therapeutics, Inc.",
+   "s": "LCTX",
+   "people": 5,
+   "usd": 870998.0
+  },
+  {
+   "t": "OFRM",
+   "n": "Once Upon a Farm, PBC",
+   "s": "OFRM",
+   "people": 5,
+   "usd": 815515.88
+  },
+  {
+   "t": "ADIG",
+   "n": "ADI GLOBAL DISTRIBUTION INC.",
+   "s": "ADIG",
+   "people": 5,
+   "usd": 325602.92000000004
+  },
+  {
+   "t": "HAWK",
+   "n": "HawkEye 360, Inc.",
+   "s": "HAWK",
+   "people": 5,
+   "usd": 148663.9411
+  },
+  {
+   "t": "PLBY",
+   "n": "Playboy, Inc.",
+   "s": "PLBY",
+   "people": 4,
+   "usd": 1072584.7732
+  },
+  {
+   "t": "SEI",
+   "n": "Solaris Energy Infrastructure, Inc.",
+   "s": "SEI",
+   "people": 4,
+   "usd": 717235.15
+  },
+  {
+   "t": "CRMD",
+   "n": "CorMedix Inc.",
+   "s": "CRMD",
+   "people": 4,
+   "usd": 588195.0
+  }
+ ],
+ "sells": [
+  {
+   "t": "CSCO",
+   "n": "CISCO SYSTEMS, INC.",
+   "s": "CSCO",
+   "people": 7,
+   "usd": 47608857.0081
+  },
+  {
+   "t": "DBX",
+   "n": "DROPBOX, INC.",
+   "s": "DBX",
+   "people": 7,
+   "usd": 31220901.700100005
+  },
+  {
+   "t": "FHI",
+   "n": "FEDERATED HERMES, INC.",
+   "s": "FHI",
+   "people": 7,
+   "usd": 1721766.3236
+  },
+  {
+   "t": "NET",
+   "n": "Cloudflare, Inc.",
+   "s": "NET",
+   "people": 6,
+   "usd": 36736649.9936
+  },
+  {
+   "t": "CON",
+   "n": "Concentra Group Holdings Parent, Inc.",
+   "s": "CON",
+   "people": 6,
+   "usd": 6156225.0879999995
+  },
+  {
+   "t": "TWST",
+   "n": "Twist Bioscience Corp",
+   "s": "TWST",
+   "people": 6,
+   "usd": 5132659.688
+  },
+  {
+   "t": "Z AND ZG",
+   "n": "ZILLOW GROUP, INC.",
+   "s": "ZANDZG",
+   "people": 6,
+   "usd": 955029.2287
+  },
+  {
+   "t": "ACRV",
+   "n": "Acrivon Therapeutics, Inc.",
+   "s": "ACRV",
+   "people": 6,
+   "usd": 4529.8
+  },
+  {
+   "t": "BRZE",
+   "n": "Braze, Inc.",
+   "s": "BRZE",
+   "people": 5,
+   "usd": 5478697.4
+  },
+  {
+   "t": "SMFG",
+   "n": "SUMITOMO MITSUI FINANCIAL GROUP, INC.",
+   "s": "SMFG",
+   "people": 5,
+   "usd": 3711600.0
+  }
+ ]
+}
