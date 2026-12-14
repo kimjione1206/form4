@@ -8,7 +8,7 @@ from form4.sec import SecClient, SecError, index_url, submissions_url
 
 def test_index_url_uses_quarter():
     assert index_url(date(2026, 10, 2)) == (
-        "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/master.20261002.idx"
+        "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/company.20261002.idx"
     )
     assert "/QTR1/" in index_url(date(2026, 3, 31))
 

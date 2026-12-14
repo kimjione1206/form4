@@ -27,13 +27,19 @@ class FakeSec:
         return self.pages.get(url)
 
 
+def idx_line(name, cik, day, path):
+    """SEC company 일일 색인 한 줄(글자 폭 칸)."""
+    return f"{name:<62}{'4':<17}{cik:<12}{day:%Y%m%d}    {path}"
+
+
 def site_pages(day=date(2026, 10, 2), bad=0, n=3):
-    lines = ["CIK|Company Name|Form Type|Date Filed|File Name"]
+    lines = ["Company Name                                                  Form Type   CIK",
+             "-" * 140]
     pages = {}
     for i in range(n):
         acc = f"0000000900-26-{i:06d}"
         path = f"edgar/data/900/{acc}.txt"
-        lines.append(f"900|EXAMPLE CORP|4|{day:%Y%m%d}|{path}")
+        lines.append(idx_line("EXAMPLE CORP", "900", day, path))
         xml = form4_xml(issuer_cik="900", ticker="EXM",
                         owners=[{"cik": str(10 + i), "director": True}],
                         txs=[{"code": "P", "date": "2026-09-30", "shares": 1000, "price": 20, "after": 2000}])
@@ -182,7 +188,7 @@ def test_pages_for_companies_outside_the_list_without_extra_sec_requests(tmp_pat
     pages = site_pages()
     day, acc = date(2026, 10, 2), "0000000901-26-000001"
     path = f"edgar/data/901/{acc}.txt"
-    pages[index_url(day)] += f"\n901|ONE BUYER CO|4|{day:%Y%m%d}|{path}"
+    pages[index_url(day)] += "\n" + idx_line("ONE BUYER CO", "901", day, path)
     pages["https://www.sec.gov/Archives/" + path] = submission(form4_xml(
         issuer_cik="901", ticker="ONE", owners=[{"cik": "77", "director": True}],
         txs=[{"code": "P", "date": "2026-09-30", "shares": 100, "price": 20, "after": 500}]))
@@ -248,7 +254,7 @@ def test_daily_sell_list_info_todo_and_prev_snapshot(tmp_path):
     day = date(2026, 10, 2)
     for i in range(3):  # 902 회사: 이사 3명이 각자 2만 달러 장내 매도 → 매도 목록에만 오른다
         acc, path = f"0000000902-26-{i:06d}", f"edgar/data/902/0000000902-26-{i:06d}.txt"
-        pages[index_url(day)] += f"\n902|SELLER CO|4|{day:%Y%m%d}|{path}"
+        pages[index_url(day)] += "\n" + idx_line("SELLER CO", "902", day, path)
         pages["https://www.sec.gov/Archives/" + path] = submission(form4_xml(
             issuer_cik="902", ticker="SEL", owners=[{"cik": str(80 + i), "director": True}],
             txs=[{"code": "S", "date": "2026-09-30", "shares": 1000, "price": 20, "after": 500}]))

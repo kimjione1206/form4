@@ -14,7 +14,7 @@ import httpx
 from form4 import config, past, probe, store, weekly
 from form4.briefing import briefing, snapshot
 from form4.fx import current_rate
-from form4.index import parse_master_index
+from form4.index import parse_company_index
 from form4.parse import extract_xml, parse_form4
 from form4.rank import profiles, sell_list
 from form4.render import render_site
@@ -78,7 +78,7 @@ def collect(dates, client, log):
         text = client.get_text(index_url(d))
         if text is None:
             raise RuntimeError(f"{d}: 일일 색인 없음(게시 지연?)")
-        refs = parse_master_index(text)
+        refs = parse_company_index(text)
         failed = 0
         for ref in refs:
             try:

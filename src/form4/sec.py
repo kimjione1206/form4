@@ -17,7 +17,7 @@ def index_url(d: date) -> str:
     quarter = (d.month - 1) // 3 + 1
     return (
         f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{quarter}/"
-        f"master.{d:%Y%m%d}.idx"
+        f"company.{d:%Y%m%d}.idx"
     )
 
 
