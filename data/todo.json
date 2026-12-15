@@ -1,48 +1,13 @@
 {
   "companies": [
     {
-      "cik": "1384195",
-      "name": "RING ENERGY, INC.",
-      "sic_description": "Crude Petroleum & Natural Gas"
-    },
-    {
-      "cik": "1318484",
-      "name": "Citi Trends Inc",
-      "sic_description": "Retail-Apparel & Accessory Stores"
-    },
-    {
-      "cik": "764065",
-      "name": "CLEVELAND-CLIFFS INC.",
-      "sic_description": "Metal Mining"
-    },
-    {
-      "cik": "2063863",
-      "name": "Elauwit Connection, Inc.",
-      "sic_description": "Communications Services, NEC"
-    },
-    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
     },
     {
-      "cik": "1996862",
-      "name": "Bunge Global SA",
-      "sic_description": "Fats & Oils"
-    },
-    {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
-      "sic_description": ""
-    },
-    {
-      "cik": "1798562",
-      "name": "TMC the metals Co Inc.",
-      "sic_description": "Metal Mining"
-    },
-    {
-      "cik": "1747777",
-      "name": "Blue Owl Technology Finance Corp.",
       "sic_description": ""
     },
     {
@@ -51,509 +16,146 @@
       "sic_description": ""
     },
     {
-      "cik": "1964333",
-      "name": "Burke & Herbert Financial Services Corp.",
-      "sic_description": "National Commercial Banks"
+      "cik": "1639920",
+      "name": "Spotify Technology S.A.",
+      "sic_description": "Radio Broadcasting Stations"
     },
     {
-      "cik": "1746109",
-      "name": "Bank First Corp",
-      "sic_description": "National Commercial Banks"
+      "cik": "1053706",
+      "name": "CRA INTERNATIONAL, INC.",
+      "sic_description": "Services-Legal Services"
     },
     {
-      "cik": "1334933",
-      "name": "URANIUM ENERGY CORP",
-      "sic_description": "Miscellaneous Metal Ores"
-    },
-    {
-      "cik": "896156",
-      "name": "ETHAN ALLEN INTERIORS INC",
-      "sic_description": "Wood Household Furniture, (No Upholstered)"
-    },
-    {
-      "cik": "862831",
-      "name": "FINANCIAL INSTITUTIONS INC",
-      "sic_description": "National Commercial Banks"
-    },
-    {
-      "cik": "1901637",
-      "name": "USCB FINANCIAL HOLDINGS, INC.",
-      "sic_description": "State Commercial Banks"
-    },
-    {
-      "cik": "1325670",
-      "name": "Primis Financial Corp.",
-      "sic_description": "State Commercial Banks"
-    },
-    {
-      "cik": "1786108",
-      "name": "Trinity Capital Inc.",
-      "sic_description": ""
-    },
-    {
-      "cik": "1795091",
-      "name": "OS Therapies Inc",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "1267238",
-      "name": "ASSURANT, INC.",
-      "sic_description": "Insurance Carriers, NEC"
-    },
-    {
-      "cik": "1177648",
-      "name": "ENANTA PHARMACEUTICALS INC",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "2093536",
-      "name": "Arxis, Inc.",
-      "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC"
-    },
-    {
-      "cik": "9326",
-      "name": "BALCHEM CORP",
-      "sic_description": "Chemicals & Allied Products"
-    },
-    {
-      "cik": "1802255",
-      "name": "Guardian Pharmacy Services, Inc.",
-      "sic_description": "Retail-Drug Stores and Proprietary Stores"
-    },
-    {
-      "cik": "1893645",
-      "name": "Polyrizon Ltd.",
+      "cik": "1699350",
+      "name": "SHOULDER INNOVATIONS, INC.",
       "sic_description": "Surgical & Medical Instruments & Apparatus"
     },
     {
-      "cik": "1938865",
-      "name": "Nexpu Ltd.",
-      "sic_description": "Services-Business Services, NEC"
-    },
-    {
-      "cik": "1560385",
-      "name": "Liberty Media Corp",
-      "sic_description": "Television Broadcasting Stations"
-    },
-    {
-      "cik": "947484",
-      "name": "ARCH CAPITAL GROUP LTD.",
-      "sic_description": "Fire, Marine & Casualty Insurance"
-    },
-    {
-      "cik": "56873",
-      "name": "KROGER CO",
-      "sic_description": "Retail-Grocery Stores"
-    },
-    {
-      "cik": "1565025",
-      "name": "AMBEV S.A.",
-      "sic_description": "Beverages"
-    },
-    {
-      "cik": "1403568",
-      "name": "Ulta Beauty, Inc.",
-      "sic_description": "Retail-Retail Stores, NEC"
-    },
-    {
-      "cik": "107263",
-      "name": "WILLIAMS COMPANIES, INC.",
-      "sic_description": "Natural Gas Transmission"
-    },
-    {
-      "cik": "1056696",
-      "name": "MANHATTAN ASSOCIATES INC",
+      "cik": "1866633",
+      "name": "Consensus Cloud Solutions, Inc.",
       "sic_description": "Services-Prepackaged Software"
     },
     {
-      "cik": "1124524",
-      "name": "Cryoport, Inc.",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "2058873",
-      "name": "Qnity Electronics, Inc.",
-      "sic_description": "Semiconductors & Related Devices"
-    },
-    {
-      "cik": "74046",
-      "name": "Oil-Dri Corp of America",
-      "sic_description": "Miscellaneous Manufacturing Industries"
-    },
-    {
-      "cik": "1506307",
-      "name": "KINDER MORGAN, INC.",
-      "sic_description": "Natural Gas Transmission"
-    },
-    {
-      "cik": "92122",
-      "name": "SOUTHERN CO",
-      "sic_description": "Electric Services"
-    },
-    {
-      "cik": "814453",
-      "name": "NEWELL BRANDS INC.",
-      "sic_description": "Plastics Products, NEC"
-    },
-    {
-      "cik": "1788882",
-      "name": "Root, Inc.",
-      "sic_description": "Fire, Marine & Casualty Insurance"
-    },
-    {
-      "cik": "885978",
-      "name": "U S PHYSICAL THERAPY INC /NV",
-      "sic_description": "Services-Health Services"
-    },
-    {
-      "cik": "12659",
-      "name": "H&R BLOCK INC",
-      "sic_description": "Services-Personal Services"
-    },
-    {
-      "cik": "1785279",
-      "name": "Metagenomi Therapeutics, Inc.",
-      "sic_description": "Biological Products, (No Diagnostic Substances)"
+      "cik": "1365767",
+      "name": "Allot Ltd.",
+      "sic_description": "Computer Communications Equipment"
     }
   ],
   "industries": [
-    "Insurance Carriers, NEC",
-    "Miscellaneous Manufacturing Industries",
-    "Miscellaneous Metal Ores",
-    "Retail-Apparel & Accessory Stores",
-    "Retail-Drug Stores and Proprietary Stores",
-    "Wood Household Furniture, (No Upholstered)"
+    "Radio Broadcasting Stations",
+    "Services-Legal Services"
   ],
   "names": [
     {
-      "n": "Pattern Group Inc.",
-      "t": "PTRN"
+      "n": "HORTON D R INC /DE/",
+      "t": "DHI"
     },
     {
-      "n": "Biohaven Ltd.",
-      "t": "BHVN"
+      "n": "ContextLogic Holdings Inc.",
+      "t": "LOGC"
     },
     {
-      "n": "Brookfield Corp Ltd.",
-      "t": "BN"
+      "n": "MITEK SYSTEMS INC",
+      "t": "MITK"
     },
     {
-      "n": "MERCADOLIBRE INC",
-      "t": "MELI"
+      "n": "CECO ENVIRONMENTAL CORP",
+      "t": "CECO"
     },
     {
-      "n": "Transocean Ltd.",
-      "t": "RIG"
+      "n": "SERVICE CORP INTERNATIONAL",
+      "t": "SCI"
     },
     {
-      "n": "Avantor, Inc.",
-      "t": "AVTR"
+      "n": "Cosan S.A.",
+      "t": "CSANY"
     },
     {
-      "n": "Douglas Emmett Inc",
-      "t": "DEI"
+      "n": "Barings BDC, Inc.",
+      "t": "BBDC"
     },
     {
-      "n": "Viking Therapeutics, Inc.",
-      "t": "VKTX"
+      "n": "STEVEN MADDEN, LTD.",
+      "t": "SHOO"
     },
     {
-      "n": "Privia Health Group, Inc.",
-      "t": "PRVA"
+      "n": "Private Bancorp of America, Inc.",
+      "t": "PBAM"
     },
     {
-      "n": "STIFEL FINANCIAL CORP",
-      "t": "SF"
+      "n": "ACCURAY INC",
+      "t": "ARAY"
     },
     {
-      "n": "Terra Innovatum Global N.V.",
-      "t": "NKLR"
+      "n": "LifeMD, Inc.",
+      "t": "LFMD"
     },
     {
-      "n": "DiamondRock Hospitality Co",
-      "t": "DRH"
+      "n": "Celcuity Inc.",
+      "t": "CELC"
     },
     {
-      "n": "GameSquare Holdings, Inc.",
-      "t": "GAME"
+      "n": "ONCOLYTICS BIOTECH INC",
+      "t": "ONCY"
     },
     {
-      "n": "DILLARD'S, INC.",
-      "t": "DDS"
+      "n": "AMERICAN SHARED HOSPITAL SERVICES",
+      "t": "AMS"
     },
     {
-      "n": "Vylor Inc.",
-      "t": "VYLR"
+      "n": "KULR Technology Group, Inc.",
+      "t": "KULR"
     },
     {
-      "n": "Payoneer Global Inc.",
-      "t": "PAYO"
+      "n": "AIR INDUSTRIES GROUP",
+      "t": "AIRI"
     },
     {
-      "n": "BIOGEN INC.",
-      "t": "BIIB"
+      "n": "Janus International Group, Inc.",
+      "t": "JBI"
     },
     {
-      "n": "HomesToLife Ltd",
-      "t": "HTLM"
+      "n": "Lovesac Co",
+      "t": "LOVE"
     },
     {
-      "n": "Gladstone Alternative Income Fund",
-      "t": "GAIIX"
+      "n": "MIND TECHNOLOGY, INC",
+      "t": "MIND"
     },
     {
-      "n": "ESCO TECHNOLOGIES INC",
-      "t": "ESE"
+      "n": "Virtus Global Multi-Sector Income Fund",
+      "t": "VGI"
     },
     {
-      "n": "BrightView Holdings, Inc.",
-      "t": "BV"
+      "n": "CREATIVE REALITIES, INC.",
+      "t": "CREX"
     },
     {
-      "n": "OMEGA HEALTHCARE INVESTORS INC",
-      "t": "OHI"
+      "n": "Kandi Technologies Group, Inc.",
+      "t": "KNDI"
     },
     {
-      "n": "TECHPRECISION CORP",
-      "t": "TPCS"
+      "n": "BANCROFT FUND LTD",
+      "t": "BCV"
     },
     {
-      "n": "MYERS INDUSTRIES INC",
-      "t": "MYE"
+      "n": "Costamare Bulkers Holdings Ltd",
+      "t": "CMDB"
     },
     {
-      "n": "Cingulate Inc.",
-      "t": "CING"
-    },
-    {
-      "n": "URANIUM ENERGY CORP",
-      "t": "UEC"
-    },
-    {
-      "n": "CMS ENERGY CORP",
-      "t": "CMS"
-    },
-    {
-      "n": "QCR HOLDINGS INC",
-      "t": "QCRH"
-    },
-    {
-      "n": "CALERES INC",
-      "t": "CAL"
-    },
-    {
-      "n": "Axos Financial, Inc.",
-      "t": "AX"
-    },
-    {
-      "n": "InfuSystem Holdings, Inc",
-      "t": "INFU"
-    },
-    {
-      "n": "SPECIAL OPPORTUNITIES FUND, INC.",
-      "t": "SPE"
-    },
-    {
-      "n": "QUANTUM CORP /DE/",
-      "t": "QMCO"
-    },
-    {
-      "n": "OIL STATES INTERNATIONAL, INC",
-      "t": "OIS"
-    },
-    {
-      "n": "OS Therapies Inc",
-      "t": "OSTX"
-    },
-    {
-      "n": "LexinFintech Holdings Ltd.",
-      "t": "LX"
-    },
-    {
-      "n": "Patria Investments Ltd",
-      "t": "PAX"
-    },
-    {
-      "n": "DELUXE CORP",
-      "t": "DLX"
-    },
-    {
-      "n": "Park Dental Partners, Inc.",
-      "t": "PARK"
-    },
-    {
-      "n": "Cohen & Co Inc.",
-      "t": "COHN"
-    },
-    {
-      "n": "RBC Bearings INC",
-      "t": "RBC"
-    },
-    {
-      "n": "Investar Holding Corp",
-      "t": "ISTR"
-    },
-    {
-      "n": "NRX Pharmaceuticals, Inc.",
-      "t": "NRXP"
-    },
-    {
-      "n": "Ramaco Resources, Inc.",
-      "t": "METC"
-    },
-    {
-      "n": "Actinium Pharmaceuticals, Inc.",
-      "t": "ATNM"
-    },
-    {
-      "n": "BIMINI CAPITAL MANAGEMENT, INC.",
-      "t": "BMNM"
-    },
-    {
-      "n": "GSI TECHNOLOGY INC",
-      "t": "GSIT"
-    },
-    {
-      "n": "INGLES MARKETS INC",
-      "t": "IMKTA"
-    },
-    {
-      "n": "Idaho Copper Corp",
-      "t": "COPR"
-    },
-    {
-      "n": "SYPRIS SOLUTIONS INC",
-      "t": "SYPR"
-    },
-    {
-      "n": "Vyome Holdings, Inc",
-      "t": "HIND"
-    },
-    {
-      "n": "ELLSWORTH GROWTH & INCOME FUND LTD",
-      "t": "ECF"
-    },
-    {
-      "n": "MIRA PHARMACEUTICALS, INC.",
-      "t": "MIRA"
-    },
-    {
-      "n": "Idaho Strategic Resources, Inc.",
-      "t": "IDR"
-    },
-    {
-      "n": "Pathfinder Bancorp, Inc.",
-      "t": "PBHC"
-    },
-    {
-      "n": "Bioventus Inc.",
-      "t": "BVS"
-    },
-    {
-      "n": "TIGO ENERGY, INC.",
-      "t": "TYGO"
-    },
-    {
-      "n": "LIBERTY STAR URANIUM & METALS CORP.",
-      "t": "LBSR"
-    },
-    {
-      "n": "SMITH MICRO SOFTWARE, INC.",
-      "t": "SMSI"
-    },
-    {
-      "n": "Bluejay Diagnostics, Inc.",
-      "t": "BJDX"
-    },
-    {
-      "n": "Ardent Health, Inc.",
-      "t": "ARDT"
-    },
-    {
-      "n": "Cango Inc.",
-      "t": "CANG"
+      "n": "Akebia Therapeutics, Inc.",
+      "t": "AKBA"
     }
   ],
   "titles": [
-    "*See Remarks",
-    "Board Chairman and CEO",
-    "CAO/PFO",
-    "CEO of Arc'teryx Equipment",
-    "CEO of TOM FORD FASHION",
-    "CFO and Sr. EVP",
-    "CFO, SVP Global Finance",
-    "COB, President and CEO",
-    "COB, Secretary, Treasurer",
-    "CTO and Product Director",
-    "Chairman & Rep. Director, ALIJ",
-    "Chairman and Secretary",
-    "Chief Business & Legal Officer",
-    "Chief Commercial Ofc Imm Med",
-    "Chief Merchandising Officer",
-    "Chief Mktg & Strategy Officer",
-    "Chief People & Workpl Officer",
-    "Chief Science Officer",
-    "Chief Strategic & BD Officer",
-    "Chief of Clients and Markets",
-    "Director, CAO, and Secretary",
-    "Director, President & CMBO",
-    "EVP & Crocs Brand President",
-    "EVP & President, CC Services",
-    "EVP AND GROUP PRESIDENT",
-    "EVP Chief Operations Officer",
-    "EVP Gen'l Counsel & Secretary",
-    "EVP and President, NA",
-    "EVP of Hanford Waste Ops",
-    "EVP, Chief Culture Officer",
-    "EVP, Chief Tech & Product Off.",
-    "EVP, Dir Spec. Bank. Ctr.",
-    "EVP, GC and  Secretary",
-    "EVP, GC, SECRETARY",
-    "EVP, Golf R&D, Strategy & Fit",
-    "EVP, PEOPLE & CULTURE",
-    "EVP, Pres & CEO Financial Serv",
-    "EVP, Pres, GM, Server",
-    "EVP, Pres,GM, Hybrid Cloud CTO",
-    "EVP, SALES",
-    "EVP-Chief HR Officer",
-    "Exec Vice President and CFO",
-    "Executive VP and CIO",
-    "Executive Vice President and*",
-    "First VP & Chief Legal Counsel",
-    "Global Brand President-aerie",
-    "Global Head of Fixed Income",
-    "Group VP & Controller",
-    "Head of Corporate Development",
-    "Officer",
-    "Officer of Subsidiary",
-    "PRES. PATIENT AFFORDABILITY",
-    "PRESIDENT, CHIEF STRATEGY OFCR",
-    "Pres., Global Freight Services",
-    "Pres/CEO Prov Protection Plus",
-    "President & CEO, Caleres",
-    "President & Co-CEO",
-    "President Transit",
-    "President of External Affairs",
-    "President,  Interconnect",
-    "President, NYSE Group",
-    "President, Wealth Management",
-    "SVP & Chief HR Officer",
-    "SVP and President, Healthcare",
-    "SVP, CAO, Controller",
-    "SVP, CHIEF ACCTING OFFCR - LOA",
-    "SVP, CLO & Secretary",
-    "SVP, Controller & CTO",
-    "SVP, General Counsel, and Sec",
-    "SVP, Head of Refining",
-    "SVP, Sales",
-    "SVP, Treasurer, Corp Dev",
-    "Senior Vice President, Sales",
-    "Sr. VP Finance & CFO",
-    "V.P., Corporate Development",
-    "VP & CHIEF NETWORK OFFICER",
-    "VP Acctg and Treasurer",
-    "VP and Chief IP Counsel",
-    "Vice President and Secretary",
-    "Vice President of Operations"
+    "Chief Acctg. HR/Admin Officer",
+    "Chief Audit Executive",
+    "EVP  & Chief Client Officer",
+    "EVP, COO & CFO",
+    "EVP, Chief Technical Officer",
+    "GC, Secretary & Admin Officer",
+    "President of Scoliosis",
+    "SVP, Chief Strategy Officer",
+    "Senior Vice President of Sales"
   ]
 }

@@ -254,6 +254,11 @@
     "sic_description": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
     "summary": "아웃도어 의류와 신발을 만드는 회사"
   },
+  "1053706": {
+    "name": "CRA INTERNATIONAL, INC.",
+    "sic_description": "Services-Legal Services",
+    "summary": null
+  },
   "1056288": {
     "name": "FEDERATED HERMES, INC.",
     "sic_description": "Investment Advice",
@@ -2384,6 +2389,11 @@
     "sic_description": "Metal Mining",
     "summary": "금속을 채굴·생산하는 회사"
   },
+  "1639920": {
+    "name": "Spotify Technology S.A.",
+    "sic_description": "Radio Broadcasting Stations",
+    "summary": null
+  },
   "1640147": {
     "name": "Snowflake Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -2707,6 +2717,11 @@
   "1699136": {
     "name": "Cactus, Inc.",
     "sic_description": "Oil & Gas Field Machinery & Equipment",
+    "summary": null
+  },
+  "1699350": {
+    "name": "SHOULDER INNOVATIONS, INC.",
+    "sic_description": "Surgical & Medical Instruments & Apparatus",
     "summary": null
   },
   "1702750": {
@@ -3663,6 +3678,11 @@
     "name": "Webull Corp",
     "sic_description": "Security Brokers, Dealers & Flotation Companies",
     "summary": "온라인 증권 중개 회사"
+  },
+  "1866633": {
+    "name": "Consensus Cloud Solutions, Inc.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
   },
   "1866757": {
     "name": "Brilliant Earth Group, Inc.",

@@ -1,13 +1,13 @@
 [
   {
-    "issuer_cik": "933036",
-    "name": "UPBOUND GROUP, INC.",
-    "ticker": "UPBD"
-  },
-  {
     "issuer_cik": "1520006",
     "name": "Matador Resources Co",
     "ticker": "MTDR"
+  },
+  {
+    "issuer_cik": "933036",
+    "name": "UPBOUND GROUP, INC.",
+    "ticker": "UPBD"
   },
   {
     "issuer_cik": "1884516",
@@ -18,6 +18,11 @@
     "issuer_cik": "1526113",
     "name": "Global Net Lease, Inc.",
     "ticker": "GNL"
+  },
+  {
+    "issuer_cik": "1108134",
+    "name": "Beacon Financial Corp",
+    "ticker": "BBT"
   },
   {
     "issuer_cik": "2012593",
@@ -43,11 +48,6 @@
     "issuer_cik": "1374690",
     "name": "Larimar Therapeutics, Inc.",
     "ticker": "LRMR"
-  },
-  {
-    "issuer_cik": "1108134",
-    "name": "Beacon Financial Corp",
-    "ticker": "BBT"
   },
   {
     "issuer_cik": "2080126",
@@ -100,14 +100,14 @@
     "ticker": "STC"
   },
   {
-    "issuer_cik": "1794783",
-    "name": "SelectQuote, Inc.",
-    "ticker": "SLQT"
-  },
-  {
     "issuer_cik": "1842279",
     "name": "OPAL Fuels Inc.",
     "ticker": "OPAL"
+  },
+  {
+    "issuer_cik": "1794783",
+    "name": "SelectQuote, Inc.",
+    "ticker": "SLQT"
   },
   {
     "issuer_cik": "1998768",
@@ -260,6 +260,16 @@
     "ticker": "BWFG"
   },
   {
+    "issuer_cik": "1289340",
+    "name": "Stereotaxis, Inc.",
+    "ticker": "STXS"
+  },
+  {
+    "issuer_cik": "1928446",
+    "name": "Granite Ridge Resources, Inc.",
+    "ticker": "GRNT"
+  },
+  {
     "issuer_cik": "36029",
     "name": "FIRST FINANCIAL BANKSHARES INC",
     "ticker": "FFIN"
@@ -268,11 +278,6 @@
     "issuer_cik": "1633336",
     "name": "Crescent Capital BDC, Inc.",
     "ticker": "CCAP"
-  },
-  {
-    "issuer_cik": "1289340",
-    "name": "Stereotaxis, Inc.",
-    "ticker": "STXS"
   },
   {
     "issuer_cik": "1630805",
@@ -320,19 +325,24 @@
     "ticker": "GLXY"
   },
   {
-    "issuer_cik": "1551047",
-    "name": "Bluerock Private Real Estate Fund",
-    "ticker": "BPRE"
-  },
-  {
     "issuer_cik": "1465128",
     "name": "STARWOOD PROPERTY TRUST, INC.",
     "ticker": "STWD"
   },
   {
+    "issuer_cik": "1551047",
+    "name": "Bluerock Private Real Estate Fund",
+    "ticker": "BPRE"
+  },
+  {
     "issuer_cik": "1144879",
     "name": "Applied Digital Corp.",
     "ticker": "APLD"
+  },
+  {
+    "issuer_cik": "1647639",
+    "name": "Upstart Holdings, Inc.",
+    "ticker": "UPST"
   },
   {
     "issuer_cik": "1801368",
@@ -510,6 +520,11 @@
     "ticker": "TLSI"
   },
   {
+    "issuer_cik": "1801834",
+    "name": "PRF Technologies Ltd.",
+    "ticker": "PRFX"
+  },
+  {
     "issuer_cik": "1004702",
     "name": "OCEANFIRST FINANCIAL CORP",
     "ticker": "OCFC"
@@ -525,9 +540,9 @@
     "ticker": "UEC"
   },
   {
-    "issuer_cik": "1801834",
-    "name": "PRF Technologies Ltd.",
-    "ticker": "PRFX"
+    "issuer_cik": "1547546",
+    "name": "Lument Finance Trust, Inc.",
+    "ticker": "LFT"
   },
   {
     "issuer_cik": "1084991",
@@ -560,6 +575,11 @@
     "ticker": "SYNX"
   },
   {
+    "issuer_cik": "1901637",
+    "name": "USCB FINANCIAL HOLDINGS, INC.",
+    "ticker": "USCB"
+  },
+  {
     "issuer_cik": "1812477",
     "name": "Keel Infrastructure Corp.",
     "ticker": "KEEL"
@@ -568,11 +588,6 @@
     "issuer_cik": "1828536",
     "name": "Energy Vault Holdings, Inc.",
     "ticker": "NRGV"
-  },
-  {
-    "issuer_cik": "1901637",
-    "name": "USCB FINANCIAL HOLDINGS, INC.",
-    "ticker": "USCB"
   },
   {
     "issuer_cik": "1325670",
