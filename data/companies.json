@@ -772,7 +772,7 @@
   "1227500": {
     "name": "EQUITY BANCSHARES INC",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "지역 은행"
   },
   "1228627": {
     "name": "Opus Genetics, Inc.",
@@ -1162,7 +1162,7 @@
   "1377121": {
     "name": "Protagonist Therapeutics, Inc",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "신약을 개발하는 바이오 회사"
   },
   "1377630": {
     "name": "National CineMedia, Inc.",
@@ -1387,7 +1387,7 @@
   "1436425": {
     "name": "HOME BANCORP, INC.",
     "sic_description": "Savings Institutions, Not Federally Chartered",
-    "summary": null
+    "summary": "루이지애나 지역 은행"
   },
   "1437107": {
     "name": "Warner Bros. Discovery, Inc.",
@@ -1452,7 +1452,7 @@
   "1449794": {
     "name": "Embassy Bancorp, Inc.",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "지역 은행"
   },
   "1451809": {
     "name": "SITIME Corp",
@@ -1462,7 +1462,7 @@
   "1452477": {
     "name": "Seven Hills Realty Trust",
     "sic_description": "Real Estate Investment Trusts",
-    "summary": null
+    "summary": "상업용 부동산 담보 대출에 투자하는 리츠"
   },
   "1459200": {
     "name": "Alarm.com Holdings, Inc.",
@@ -1477,7 +1477,7 @@
   "1460329": {
     "name": "Fluent, Inc.",
     "sic_description": "Services-Advertising",
-    "summary": null
+    "summary": "온라인 광고·고객 모집 서비스를 하는 회사"
   },
   "1462120": {
     "name": "Live Oak Bancshares, Inc.",
@@ -1907,7 +1907,7 @@
   "1538849": {
     "name": "CrossAmerica Partners LP",
     "sic_description": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
-    "summary": null
+    "summary": "자동차 연료를 도매로 공급하는 회사"
   },
   "1539838": {
     "name": "Diamondback Energy, Inc.",
@@ -2147,7 +2147,7 @@
   "1589526": {
     "name": "Blue Bird Corp",
     "sic_description": "Truck & Bus Bodies",
-    "summary": null
+    "summary": "스쿨버스를 만드는 회사"
   },
   "1590895": {
     "name": "Caesars Entertainment, Inc.",
@@ -4302,7 +4302,7 @@
   "29534": {
     "name": "DOLLAR GENERAL CORP",
     "sic_description": "Retail-Variety Stores",
-    "summary": null
+    "summary": "생활용품을 싸게 파는 소매 체인"
   },
   "310158": {
     "name": "Merck & Co., Inc.",
@@ -5442,7 +5442,7 @@
   "948320": {
     "name": "LifeMD, Inc.",
     "sic_description": "Services-Offices & Clinics of  Doctors of  Medicine",
-    "summary": null
+    "summary": "온라인 진료와 약국 서비스를 제공하는 회사"
   },
   "97134": {
     "name": "TENNANT CO",
