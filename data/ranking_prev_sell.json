@@ -5,6 +5,11 @@
     "ticker": "ORLY"
   },
   {
+    "issuer_cik": "1156375",
+    "name": "CME GROUP INC.",
+    "ticker": "CME"
+  },
+  {
     "issuer_cik": "68505",
     "name": "Motorola Solutions, Inc.",
     "ticker": "MSI"
@@ -15,9 +20,9 @@
     "ticker": "ICE"
   },
   {
-    "issuer_cik": "1156375",
-    "name": "CME GROUP INC.",
-    "ticker": "CME"
+    "issuer_cik": "1595974",
+    "name": "MAGNITE, INC.",
+    "ticker": "MGNI"
   },
   {
     "issuer_cik": "1023512",
@@ -45,9 +50,9 @@
     "ticker": "SLGL"
   },
   {
-    "issuer_cik": "1595974",
-    "name": "MAGNITE, INC.",
-    "ticker": "MGNI"
+    "issuer_cik": "1596532",
+    "name": "Arista Networks, Inc.",
+    "ticker": "ANET"
   },
   {
     "issuer_cik": "86312",
@@ -95,6 +100,11 @@
     "ticker": "EW"
   },
   {
+    "issuer_cik": "1604821",
+    "name": "Natera, Inc.",
+    "ticker": "NTRA"
+  },
+  {
     "issuer_cik": "887359",
     "name": "Vericel Corp",
     "ticker": "VCEL"
@@ -125,6 +135,11 @@
     "ticker": "INTA"
   },
   {
+    "issuer_cik": "1769628",
+    "name": "CoreWeave, Inc.",
+    "ticker": "CRWV"
+  },
+  {
     "issuer_cik": "1720420",
     "name": "IBEX Ltd",
     "ticker": "IBEX"
@@ -133,11 +148,6 @@
     "issuer_cik": "1861107",
     "name": "Ceribell, Inc.",
     "ticker": "CBLL"
-  },
-  {
-    "issuer_cik": "1769628",
-    "name": "CoreWeave, Inc.",
-    "ticker": "CRWV"
   },
   {
     "issuer_cik": "1654126",
@@ -168,11 +178,6 @@
     "issuer_cik": "800457",
     "name": "DONEGAL GROUP INC",
     "ticker": "DGICA"
-  },
-  {
-    "issuer_cik": "1596532",
-    "name": "Arista Networks, Inc.",
-    "ticker": "ANET"
   },
   {
     "issuer_cik": "1640147",
@@ -240,9 +245,14 @@
     "ticker": "CRCL"
   },
   {
-    "issuer_cik": "1604821",
-    "name": "Natera, Inc.",
-    "ticker": "NTRA"
+    "issuer_cik": "906107",
+    "name": "VIVMARK RESIDENTIAL",
+    "ticker": "VMRK"
+  },
+  {
+    "issuer_cik": "1576280",
+    "name": "Guardant Health, Inc.",
+    "ticker": "GH"
   },
   {
     "issuer_cik": "1581280",
@@ -253,6 +263,11 @@
     "issuer_cik": "1018840",
     "name": "ABERCROMBIE & FITCH CO /DE/",
     "ticker": "ANF"
+  },
+  {
+    "issuer_cik": "62709",
+    "name": "MARSH & MCLENNAN COMPANIES, INC.",
+    "ticker": "MRSH"
   },
   {
     "issuer_cik": "1837240",
@@ -335,14 +350,14 @@
     "ticker": "PAYC"
   },
   {
-    "issuer_cik": "1819994",
-    "name": "Rocket Lab Corp",
-    "ticker": "RKLB"
-  },
-  {
     "issuer_cik": "1958140",
     "name": "Atlanta Braves Holdings, Inc.",
     "ticker": "BATRK"
+  },
+  {
+    "issuer_cik": "1819994",
+    "name": "Rocket Lab Corp",
+    "ticker": "RKLB"
   },
   {
     "issuer_cik": "875320",
@@ -360,19 +375,9 @@
     "ticker": "LIF"
   },
   {
-    "issuer_cik": "1468174",
-    "name": "Hyatt Hotels Corp",
-    "ticker": "H"
-  },
-  {
     "issuer_cik": "1538379",
     "name": "Ibotta, Inc.",
     "ticker": "IBTA"
-  },
-  {
-    "issuer_cik": "1576280",
-    "name": "Guardant Health, Inc.",
-    "ticker": "GH"
   },
   {
     "issuer_cik": "797721",
@@ -400,24 +405,24 @@
     "ticker": "DCOM"
   },
   {
-    "issuer_cik": "906107",
-    "name": "VIVMARK RESIDENTIAL",
-    "ticker": "VMRK"
-  },
-  {
     "issuer_cik": "1580560",
     "name": "Flywire Corp",
     "ticker": "FLYW"
   },
   {
-    "issuer_cik": "1579878",
-    "name": "Figma, Inc.",
-    "ticker": "FIG"
+    "issuer_cik": "1660280",
+    "name": "Tenable Holdings, Inc.",
+    "ticker": "TENB"
   },
   {
     "issuer_cik": "1217234",
     "name": "CareDx, Inc.",
     "ticker": "CDNA"
+  },
+  {
+    "issuer_cik": "1579878",
+    "name": "Figma, Inc.",
+    "ticker": "FIG"
   },
   {
     "issuer_cik": "1967680",
@@ -430,14 +435,14 @@
     "ticker": "ETSY"
   },
   {
-    "issuer_cik": "1517413",
-    "name": "Fastly, Inc.",
-    "ticker": "FSLY"
-  },
-  {
     "issuer_cik": "1390478",
     "name": "SELLAS Life Sciences Group, Inc.",
     "ticker": "SLS"
+  },
+  {
+    "issuer_cik": "1517413",
+    "name": "Fastly, Inc.",
+    "ticker": "FSLY"
   },
   {
     "issuer_cik": "1679049",
@@ -453,11 +458,6 @@
     "issuer_cik": "1041061",
     "name": "YUM BRANDS INC",
     "ticker": "YUM"
-  },
-  {
-    "issuer_cik": "62709",
-    "name": "MARSH & MCLENNAN COMPANIES, INC.",
-    "ticker": "MRSH"
   },
   {
     "issuer_cik": "1743725",
@@ -495,9 +495,19 @@
     "ticker": "CDNS"
   },
   {
+    "issuer_cik": "1323885",
+    "name": "AtriCure, Inc.",
+    "ticker": "ATRC"
+  },
+  {
     "issuer_cik": "1609711",
     "name": "GoDaddy Inc.",
     "ticker": "GDDY"
+  },
+  {
+    "issuer_cik": "1425450",
+    "name": "ORTHOPEDIATRICS CORP",
+    "ticker": "KIDS"
   },
   {
     "issuer_cik": "1371285",
@@ -550,11 +560,6 @@
     "ticker": "KNSA"
   },
   {
-    "issuer_cik": "320193",
-    "name": "Apple Inc.",
-    "ticker": "AAPL"
-  },
-  {
     "issuer_cik": "1031308",
     "name": "BENTLEY SYSTEMS INC",
     "ticker": "BSY"
@@ -580,9 +585,19 @@
     "ticker": "CBRS"
   },
   {
+    "issuer_cik": "2488",
+    "name": "ADVANCED MICRO DEVICES INC",
+    "ticker": "AMD"
+  },
+  {
     "issuer_cik": "1744489",
     "name": "Walt Disney Co",
     "ticker": "DIS"
+  },
+  {
+    "issuer_cik": "1616707",
+    "name": "Wayfair Inc.",
+    "ticker": "W"
   },
   {
     "issuer_cik": "1551306",
@@ -603,11 +618,6 @@
     "issuer_cik": "1851112",
     "name": "RISKIFIED LTD.",
     "ticker": "RSKD"
-  },
-  {
-    "issuer_cik": "1616707",
-    "name": "Wayfair Inc.",
-    "ticker": "W"
   },
   {
     "issuer_cik": "1529864",
@@ -660,6 +670,11 @@
     "ticker": "NBIX"
   },
   {
+    "issuer_cik": "1468174",
+    "name": "Hyatt Hotels Corp",
+    "ticker": "H"
+  },
+  {
     "issuer_cik": "1100682",
     "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
     "ticker": "CRL"
@@ -710,11 +725,6 @@
     "ticker": "TXG"
   },
   {
-    "issuer_cik": "1660280",
-    "name": "Tenable Holdings, Inc.",
-    "ticker": "TENB"
-  },
-  {
     "issuer_cik": "2070849",
     "name": "BillionToOne, Inc.",
     "ticker": "BLLN"
@@ -750,9 +760,19 @@
     "ticker": "AIZ"
   },
   {
+    "issuer_cik": "93751",
+    "name": "STATE STREET CORP",
+    "ticker": "STT"
+  },
+  {
     "issuer_cik": "1065280",
     "name": "NETFLIX INC",
     "ticker": "NFLX"
+  },
+  {
+    "issuer_cik": "1761312",
+    "name": "Palomar Holdings, Inc.",
+    "ticker": "PLMR"
   },
   {
     "issuer_cik": "1649094",
@@ -770,11 +790,6 @@
     "ticker": "FRMI"
   },
   {
-    "issuer_cik": "93751",
-    "name": "STATE STREET CORP",
-    "ticker": "STT"
-  },
-  {
     "issuer_cik": "1422930",
     "name": "PubMatic, Inc.",
     "ticker": "PUBM"
@@ -788,11 +803,6 @@
     "issuer_cik": "1664703",
     "name": "Bloom Energy Corp",
     "ticker": "BE"
-  },
-  {
-    "issuer_cik": "1761312",
-    "name": "Palomar Holdings, Inc.",
-    "ticker": "PLMR"
   },
   {
     "issuer_cik": "1673358",
@@ -810,11 +820,6 @@
     "ticker": "GRAB"
   },
   {
-    "issuer_cik": "1552033",
-    "name": "TransUnion",
-    "ticker": "TRU"
-  },
-  {
     "issuer_cik": "1022837",
     "name": "SUMITOMO MITSUI FINANCIAL GROUP, INC.",
     "ticker": "SMFG"
@@ -830,19 +835,9 @@
     "ticker": "CYTK"
   },
   {
-    "issuer_cik": "1323885",
-    "name": "AtriCure, Inc.",
-    "ticker": "ATRC"
-  },
-  {
     "issuer_cik": "1793663",
     "name": "VTEX",
     "ticker": "NYSE: VTEX"
-  },
-  {
-    "issuer_cik": "1425450",
-    "name": "ORTHOPEDIATRICS CORP",
-    "ticker": "KIDS"
   },
   {
     "issuer_cik": "1384101",
@@ -880,9 +875,9 @@
     "ticker": "ASPI"
   },
   {
-    "issuer_cik": "1477449",
-    "name": "Teladoc Health, Inc.",
-    "ticker": "TDOC"
+    "issuer_cik": "1901279",
+    "name": "Nayax Ltd.",
+    "ticker": "NYAX"
   },
   {
     "issuer_cik": "1674632",
@@ -890,9 +885,19 @@
     "ticker": "BBNX"
   },
   {
+    "issuer_cik": "1477449",
+    "name": "Teladoc Health, Inc.",
+    "ticker": "TDOC"
+  },
+  {
     "issuer_cik": "1477815",
     "name": "Sweetgreen, Inc.",
     "ticker": "SG"
+  },
+  {
+    "issuer_cik": "1847398",
+    "name": "NorthEast Community Bancorp, Inc./MD/",
+    "ticker": "NECB"
   },
   {
     "issuer_cik": "1764013",
@@ -945,11 +950,6 @@
     "ticker": "SYK"
   },
   {
-    "issuer_cik": "1535527",
-    "name": "CrowdStrike Holdings, Inc.",
-    "ticker": "CRWD"
-  },
-  {
     "issuer_cik": "1827635",
     "name": "Veradermics, Inc",
     "ticker": "MANE"
@@ -963,16 +963,6 @@
     "issuer_cik": "1335258",
     "name": "Live Nation Entertainment, Inc.",
     "ticker": "LYV"
-  },
-  {
-    "issuer_cik": "2488",
-    "name": "ADVANCED MICRO DEVICES INC",
-    "ticker": "AMD"
-  },
-  {
-    "issuer_cik": "2001184",
-    "name": "PACS Group, Inc.",
-    "ticker": "PACS"
   },
   {
     "issuer_cik": "1478320",
@@ -990,6 +980,11 @@
     "ticker": "CVX"
   },
   {
+    "issuer_cik": "2001184",
+    "name": "PACS Group, Inc.",
+    "ticker": "PACS"
+  },
+  {
     "issuer_cik": "927628",
     "name": "CAPITAL ONE FINANCIAL CORP",
     "ticker": "COF"
@@ -1005,9 +1000,19 @@
     "ticker": "INCY"
   },
   {
+    "issuer_cik": "1795586",
+    "name": "Chime Financial, Inc.",
+    "ticker": "CHYM"
+  },
+  {
     "issuer_cik": "874716",
     "name": "IDEXX LABORATORIES INC /DE",
     "ticker": "IDXX"
+  },
+  {
+    "issuer_cik": "1743881",
+    "name": "BridgeBio Pharma, Inc.",
+    "ticker": "BBIO"
   },
   {
     "issuer_cik": "1761918",
@@ -1025,9 +1030,9 @@
     "ticker": "JAZZ"
   },
   {
-    "issuer_cik": "1743881",
-    "name": "BridgeBio Pharma, Inc.",
-    "ticker": "BBIO"
+    "issuer_cik": "1810806",
+    "name": "Unity Software Inc.",
+    "ticker": "U"
   },
   {
     "issuer_cik": "1818383",
@@ -1035,9 +1040,9 @@
     "ticker": "MAX"
   },
   {
-    "issuer_cik": "1810806",
-    "name": "Unity Software Inc.",
-    "ticker": "U"
+    "issuer_cik": "1783879",
+    "name": "Robinhood Markets, Inc.",
+    "ticker": "HOOD"
   },
   {
     "issuer_cik": "313616",
@@ -1055,14 +1060,14 @@
     "ticker": "GLBE"
   },
   {
-    "issuer_cik": "1788451",
-    "name": "Ethos Technologies Inc.",
-    "ticker": "LIFE"
-  },
-  {
     "issuer_cik": "1710340",
     "name": "Eton Pharmaceuticals, Inc.",
     "ticker": "ETON"
+  },
+  {
+    "issuer_cik": "1650372",
+    "name": "Atlassian Corp",
+    "ticker": "TEAM"
   },
   {
     "issuer_cik": "1943896",
@@ -1090,16 +1095,6 @@
     "ticker": "DAL"
   },
   {
-    "issuer_cik": "1650372",
-    "name": "Atlassian Corp",
-    "ticker": "TEAM"
-  },
-  {
-    "issuer_cik": "1783879",
-    "name": "Robinhood Markets, Inc.",
-    "ticker": "HOOD"
-  },
-  {
     "issuer_cik": "1297989",
     "name": "ExlService Holdings, Inc.",
     "ticker": "EXLS"
@@ -1118,6 +1113,11 @@
     "issuer_cik": "1124796",
     "name": "NLIGHT, INC.",
     "ticker": "LASR"
+  },
+  {
+    "issuer_cik": "1788451",
+    "name": "Ethos Technologies Inc.",
+    "ticker": "LIFE"
   },
   {
     "issuer_cik": "1540171",
@@ -1225,6 +1225,11 @@
     "ticker": "VRSK"
   },
   {
+    "issuer_cik": "1107843",
+    "name": "QUALYS, INC.",
+    "ticker": "QLYS"
+  },
+  {
     "issuer_cik": "59558",
     "name": "LINCOLN NATIONAL CORP",
     "ticker": "LNC"
@@ -1233,6 +1238,11 @@
     "issuer_cik": "1280452",
     "name": "MONOLITHIC POWER SYSTEMS, INC.",
     "ticker": "MPWR"
+  },
+  {
+    "issuer_cik": "1552033",
+    "name": "TransUnion",
+    "ticker": "TRU"
   },
   {
     "issuer_cik": "40211",
@@ -1263,11 +1273,6 @@
     "issuer_cik": "1130144",
     "name": "SIERRA BANCORP",
     "ticker": "BSRR"
-  },
-  {
-    "issuer_cik": "1107843",
-    "name": "QUALYS, INC.",
-    "ticker": "QLYS"
   },
   {
     "issuer_cik": "89800",
@@ -1305,6 +1310,11 @@
     "ticker": "PTCT"
   },
   {
+    "issuer_cik": "29534",
+    "name": "DOLLAR GENERAL CORP",
+    "ticker": "DG"
+  },
+  {
     "issuer_cik": "278166",
     "name": "CAVCO INDUSTRIES, INC.",
     "ticker": "CVCO"
@@ -1320,14 +1330,14 @@
     "ticker": "PKOH"
   },
   {
-    "issuer_cik": "1640428",
-    "name": "EverQuote, Inc.",
-    "ticker": "EVER"
-  },
-  {
     "issuer_cik": "1519401",
     "name": "Regional Management Corp.",
     "ticker": "RM"
+  },
+  {
+    "issuer_cik": "1640428",
+    "name": "EverQuote, Inc.",
+    "ticker": "EVER"
   },
   {
     "issuer_cik": "889609",
@@ -1350,24 +1360,24 @@
     "ticker": "RMD"
   },
   {
+    "issuer_cik": "912093",
+    "name": "VIAVI SOLUTIONS INC.",
+    "ticker": "VIAV"
+  },
+  {
     "issuer_cik": "936340",
     "name": "DTE ENERGY CO",
     "ticker": "DTE"
   },
   {
+    "issuer_cik": "1002047",
+    "name": "NetApp, Inc.",
+    "ticker": "NTAP"
+  },
+  {
     "issuer_cik": "1782170",
     "name": "Remitly Global, Inc.",
     "ticker": "RELY"
-  },
-  {
-    "issuer_cik": "2011641",
-    "name": "Ferguson Enterprises Inc. /DE/",
-    "ticker": "FERG"
-  },
-  {
-    "issuer_cik": "912093",
-    "name": "VIAVI SOLUTIONS INC.",
-    "ticker": "VIAV"
   },
   {
     "issuer_cik": "1812364",
@@ -1395,9 +1405,24 @@
     "ticker": "PRI"
   },
   {
+    "issuer_cik": "2011641",
+    "name": "Ferguson Enterprises Inc. /DE/",
+    "ticker": "FERG"
+  },
+  {
     "issuer_cik": "785786",
     "name": "PLEXUS CORP",
     "ticker": "PLXS"
+  },
+  {
+    "issuer_cik": "749251",
+    "name": "GARTNER INC",
+    "ticker": "IT"
+  },
+  {
+    "issuer_cik": "1050441",
+    "name": "EAGLE BANCORP INC",
+    "ticker": "EGBN"
   },
   {
     "issuer_cik": "1516513",
@@ -1450,21 +1475,6 @@
     "ticker": "PYPL"
   },
   {
-    "issuer_cik": "1901279",
-    "name": "Nayax Ltd.",
-    "ticker": "NYAX"
-  },
-  {
-    "issuer_cik": "1847398",
-    "name": "NorthEast Community Bancorp, Inc./MD/",
-    "ticker": "NECB"
-  },
-  {
-    "issuer_cik": "1846069",
-    "name": "Nextdoor Holdings, Inc.",
-    "ticker": "NXDR"
-  },
-  {
     "issuer_cik": "1617553",
     "name": "ZIPRECRUITER, INC.",
     "ticker": "ZIP"
@@ -1480,9 +1490,9 @@
     "ticker": "RELL"
   },
   {
-    "issuer_cik": "1854587",
-    "name": "Cellebrite DI Ltd.",
-    "ticker": "CLBT"
+    "issuer_cik": "1883085",
+    "name": "Pagaya Technologies Ltd.",
+    "ticker": "PGY"
   },
   {
     "issuer_cik": "1824502",
@@ -1575,6 +1585,16 @@
     "ticker": "KYMR"
   },
   {
+    "issuer_cik": "1535527",
+    "name": "CrowdStrike Holdings, Inc.",
+    "ticker": "CRWD"
+  },
+  {
+    "issuer_cik": "320193",
+    "name": "Apple Inc.",
+    "ticker": "AAPL"
+  },
+  {
     "issuer_cik": "1559720",
     "name": "Airbnb, Inc.",
     "ticker": "ABNB"
@@ -1615,11 +1635,6 @@
     "ticker": "RPRX"
   },
   {
-    "issuer_cik": "1734722",
-    "name": "UiPath, Inc.",
-    "ticker": "PATH"
-  },
-  {
     "issuer_cik": "1639920",
     "name": "Spotify Technology S.A.",
     "ticker": "SPOT"
@@ -1633,11 +1648,6 @@
     "issuer_cik": "1820144",
     "name": "Grindr Inc.",
     "ticker": "GRND"
-  },
-  {
-    "issuer_cik": "1795586",
-    "name": "Chime Financial, Inc.",
-    "ticker": "CHYM"
   },
   {
     "issuer_cik": "947484",
@@ -1705,14 +1715,14 @@
     "ticker": "SJM"
   },
   {
-    "issuer_cik": "1666700",
-    "name": "DuPont de Nemours, Inc.",
-    "ticker": "DD"
-  },
-  {
     "issuer_cik": "1366868",
     "name": "Globalstar, Inc.",
     "ticker": "GSAT"
+  },
+  {
+    "issuer_cik": "1666700",
+    "name": "DuPont de Nemours, Inc.",
+    "ticker": "DD"
   },
   {
     "issuer_cik": "56873",
@@ -1763,11 +1773,6 @@
     "issuer_cik": "1464521",
     "name": "Heartflow, Inc.",
     "ticker": "HTFL"
-  },
-  {
-    "issuer_cik": "719955",
-    "name": "WILLIAMS SONOMA INC",
-    "ticker": "WSM"
   },
   {
     "issuer_cik": "703351",
@@ -1895,11 +1900,6 @@
     "ticker": "STUB"
   },
   {
-    "issuer_cik": "1835632",
-    "name": "Marvell Technology, Inc.",
-    "ticker": "MRVL"
-  },
-  {
     "issuer_cik": "1997464",
     "name": "Marex Group Ltd",
     "ticker": "MRX"
@@ -1920,6 +1920,11 @@
     "ticker": "NXT"
   },
   {
+    "issuer_cik": "3453",
+    "name": "Matson, Inc.",
+    "ticker": "MATX"
+  },
+  {
     "issuer_cik": "1467373",
     "name": "Accenture plc",
     "ticker": "ACN"
@@ -1938,6 +1943,11 @@
     "issuer_cik": "1092699",
     "name": "SPS COMMERCE INC",
     "ticker": "SPSC"
+  },
+  {
+    "issuer_cik": "1447362",
+    "name": "CASTLE BIOSCIENCES INC",
+    "ticker": "CSTL"
   },
   {
     "issuer_cik": "107263",
@@ -1988,6 +1998,11 @@
     "issuer_cik": "1531152",
     "name": "BJ's Wholesale Club Holdings, Inc.",
     "ticker": "BJ"
+  },
+  {
+    "issuer_cik": "1528396",
+    "name": "Guidewire Software, Inc.",
+    "ticker": "GWRE"
   },
   {
     "issuer_cik": "1056696",
@@ -2125,6 +2140,11 @@
     "ticker": "XERS"
   },
   {
+    "issuer_cik": "1377121",
+    "name": "Protagonist Therapeutics, Inc",
+    "ticker": "PTGX"
+  },
+  {
     "issuer_cik": "7536",
     "name": "ARROW ELECTRONICS, INC.",
     "ticker": "ARW"
@@ -2153,11 +2173,6 @@
     "issuer_cik": "1973832",
     "name": "AngloGold Ashanti PLC",
     "ticker": "AU"
-  },
-  {
-    "issuer_cik": "1506307",
-    "name": "KINDER MORGAN, INC.",
-    "ticker": "KMI"
   },
   {
     "issuer_cik": "1849396",
@@ -2190,6 +2205,16 @@
     "ticker": "CCNE"
   },
   {
+    "issuer_cik": "1506307",
+    "name": "KINDER MORGAN, INC.",
+    "ticker": "KMI"
+  },
+  {
+    "issuer_cik": "1635282",
+    "name": "Rimini Street, Inc.",
+    "ticker": "RMNI"
+  },
+  {
     "issuer_cik": "92122",
     "name": "SOUTHERN CO",
     "ticker": "SO"
@@ -2200,34 +2225,14 @@
     "ticker": "NTCT"
   },
   {
-    "issuer_cik": "1002047",
-    "name": "NetApp, Inc.",
-    "ticker": "NTAP"
-  },
-  {
-    "issuer_cik": "850141",
-    "name": "HORACE MANN EDUCATORS CORP /DE/",
-    "ticker": "HMN"
-  },
-  {
     "issuer_cik": "1001614",
     "name": "Riley Exploration Permian, Inc.",
     "ticker": "REPX"
   },
   {
-    "issuer_cik": "2099039",
-    "name": "Wise Group plc",
-    "ticker": "WSE"
-  },
-  {
     "issuer_cik": "1645469",
     "name": "Monopar Therapeutics",
     "ticker": "MNPR"
-  },
-  {
-    "issuer_cik": "749251",
-    "name": "GARTNER INC",
-    "ticker": "IT"
   },
   {
     "issuer_cik": "814453",
@@ -2265,14 +2270,14 @@
     "ticker": "TFSL"
   },
   {
+    "issuer_cik": "850141",
+    "name": "HORACE MANN EDUCATORS CORP /DE/",
+    "ticker": "HMN"
+  },
+  {
     "issuer_cik": "1069258",
     "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
     "ticker": "KTOS"
-  },
-  {
-    "issuer_cik": "1050441",
-    "name": "EAGLE BANCORP INC",
-    "ticker": "EGBN"
   },
   {
     "issuer_cik": "39263",
@@ -2285,6 +2290,11 @@
     "ticker": "HAWK"
   },
   {
+    "issuer_cik": "1845338",
+    "name": "monday.com Ltd.",
+    "ticker": "MNDY"
+  },
+  {
     "issuer_cik": "1289945",
     "name": "Spok Holdings, Inc",
     "ticker": "SPOK"
@@ -2293,11 +2303,6 @@
     "issuer_cik": "1549595",
     "name": "Nurix Therapeutics, Inc.",
     "ticker": "NRIX"
-  },
-  {
-    "issuer_cik": "1845338",
-    "name": "monday.com Ltd.",
-    "ticker": "MNDY"
   },
   {
     "issuer_cik": "1616533",
@@ -2328,11 +2333,6 @@
     "issuer_cik": "1773751",
     "name": "Hims & Hers Health, Inc.",
     "ticker": "HIMS"
-  },
-  {
-    "issuer_cik": "1635282",
-    "name": "Rimini Street, Inc.",
-    "ticker": "RMNI"
   },
   {
     "issuer_cik": "1866633",
@@ -2418,6 +2418,11 @@
     "issuer_cik": "1035201",
     "name": "CALIFORNIA WATER SERVICE GROUP",
     "ticker": "CWT"
+  },
+  {
+    "issuer_cik": "1854587",
+    "name": "Cellebrite DI Ltd.",
+    "ticker": "CLBT"
   },
   {
     "issuer_cik": "1838359",

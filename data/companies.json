@@ -769,6 +769,11 @@
     "sic_description": "Accident & Health Insurance",
     "summary": "보험·은퇴 설계 서비스 회사"
   },
+  "1227500": {
+    "name": "EQUITY BANCSHARES INC",
+    "sic_description": "State Commercial Banks",
+    "summary": null
+  },
   "1228627": {
     "name": "Opus Genetics, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -1154,6 +1159,11 @@
     "sic_description": "Gold and Silver Ores",
     "summary": "우라늄을 채굴하는 회사"
   },
+  "1377121": {
+    "name": "Protagonist Therapeutics, Inc",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1377630": {
     "name": "National CineMedia, Inc.",
     "sic_description": "Services-Advertising",
@@ -1374,6 +1384,11 @@
     "sic_description": "Services-Prepackaged Software",
     "summary": "부동산 관리용 소프트웨어 회사"
   },
+  "1436425": {
+    "name": "HOME BANCORP, INC.",
+    "sic_description": "Savings Institutions, Not Federally Chartered",
+    "summary": null
+  },
   "1437107": {
     "name": "Warner Bros. Discovery, Inc.",
     "sic_description": "Cable & Other Pay Television Services",
@@ -1434,10 +1449,20 @@
     "sic_description": "Surety Insurance",
     "summary": "모기지 보험 회사"
   },
+  "1449794": {
+    "name": "Embassy Bancorp, Inc.",
+    "sic_description": "State Commercial Banks",
+    "summary": null
+  },
   "1451809": {
     "name": "SITIME Corp",
     "sic_description": "Semiconductors & Related Devices",
     "summary": "반도체 타이밍 부품을 만드는 회사"
+  },
+  "1452477": {
+    "name": "Seven Hills Realty Trust",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
   },
   "1459200": {
     "name": "Alarm.com Holdings, Inc.",
@@ -1448,6 +1473,11 @@
     "name": "SI-BONE, Inc.",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
     "summary": "뼈 질환용 의료기기를 만드는 회사"
+  },
+  "1460329": {
+    "name": "Fluent, Inc.",
+    "sic_description": "Services-Advertising",
+    "summary": null
   },
   "1462120": {
     "name": "Live Oak Bancshares, Inc.",
@@ -1874,6 +1904,11 @@
     "sic_description": "Services-Advertising",
     "summary": "디지털 쿠폰·할인 서비스 회사"
   },
+  "1538849": {
+    "name": "CrossAmerica Partners LP",
+    "sic_description": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
+    "summary": null
+  },
   "1539838": {
     "name": "Diamondback Energy, Inc.",
     "sic_description": "Crude Petroleum & Natural Gas",
@@ -2108,6 +2143,11 @@
     "name": "Knowles Corp",
     "sic_description": "Household Audio & Video Equipment",
     "summary": "음향 부품을 만드는 회사"
+  },
+  "1589526": {
+    "name": "Blue Bird Corp",
+    "sic_description": "Truck & Bus Bodies",
+    "summary": null
   },
   "1590895": {
     "name": "Caesars Entertainment, Inc.",
@@ -4259,6 +4299,11 @@
     "sic_description": "Air Transportation, Scheduled",
     "summary": "여객 항공 서비스를 하는 항공사"
   },
+  "29534": {
+    "name": "DOLLAR GENERAL CORP",
+    "sic_description": "Retail-Variety Stores",
+    "summary": null
+  },
   "310158": {
     "name": "Merck & Co., Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -5393,6 +5438,11 @@
     "name": "ARCH CAPITAL GROUP LTD.",
     "sic_description": "Fire, Marine & Casualty Insurance",
     "summary": "보험·재보험을 하는 회사"
+  },
+  "948320": {
+    "name": "LifeMD, Inc.",
+    "sic_description": "Services-Offices & Clinics of  Doctors of  Medicine",
+    "summary": null
   },
   "97134": {
     "name": "TENNANT CO",

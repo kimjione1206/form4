@@ -1,6 +1,11 @@
 {
   "companies": [
     {
+      "cik": "948320",
+      "name": "LifeMD, Inc.",
+      "sic_description": "Services-Offices & Clinics of  Doctors of  Medicine"
+    },
+    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
@@ -11,9 +16,49 @@
       "sic_description": ""
     },
     {
+      "cik": "1452477",
+      "name": "Seven Hills Realty Trust",
+      "sic_description": "Real Estate Investment Trusts"
+    },
+    {
       "cik": "1506488",
       "name": "NXG NextGen Infrastructure Income Fund",
       "sic_description": ""
+    },
+    {
+      "cik": "1436425",
+      "name": "HOME BANCORP, INC.",
+      "sic_description": "Savings Institutions, Not Federally Chartered"
+    },
+    {
+      "cik": "1538849",
+      "name": "CrossAmerica Partners LP",
+      "sic_description": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)"
+    },
+    {
+      "cik": "1227500",
+      "name": "EQUITY BANCSHARES INC",
+      "sic_description": "State Commercial Banks"
+    },
+    {
+      "cik": "1589526",
+      "name": "Blue Bird Corp",
+      "sic_description": "Truck & Bus Bodies"
+    },
+    {
+      "cik": "1460329",
+      "name": "Fluent, Inc.",
+      "sic_description": "Services-Advertising"
+    },
+    {
+      "cik": "1449794",
+      "name": "Embassy Bancorp, Inc.",
+      "sic_description": "State Commercial Banks"
+    },
+    {
+      "cik": "29534",
+      "name": "DOLLAR GENERAL CORP",
+      "sic_description": "Retail-Variety Stores"
     },
     {
       "cik": "1639920",
@@ -21,141 +66,156 @@
       "sic_description": "Radio Broadcasting Stations"
     },
     {
-      "cik": "1053706",
-      "name": "CRA INTERNATIONAL, INC.",
-      "sic_description": "Services-Legal Services"
-    },
-    {
-      "cik": "1699350",
-      "name": "SHOULDER INNOVATIONS, INC.",
-      "sic_description": "Surgical & Medical Instruments & Apparatus"
-    },
-    {
-      "cik": "1866633",
-      "name": "Consensus Cloud Solutions, Inc.",
-      "sic_description": "Services-Prepackaged Software"
-    },
-    {
-      "cik": "1365767",
-      "name": "Allot Ltd.",
-      "sic_description": "Computer Communications Equipment"
+      "cik": "1377121",
+      "name": "Protagonist Therapeutics, Inc",
+      "sic_description": "Pharmaceutical Preparations"
     }
   ],
   "industries": [
-    "Radio Broadcasting Stations",
-    "Services-Legal Services"
+    "Truck & Bus Bodies"
   ],
   "names": [
     {
-      "n": "HORTON D R INC /DE/",
-      "t": "DHI"
+      "n": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+      "t": "FLG"
     },
     {
-      "n": "ContextLogic Holdings Inc.",
-      "t": "LOGC"
+      "n": "STANLEY BLACK & DECKER, INC.",
+      "t": "SWK"
     },
     {
-      "n": "MITEK SYSTEMS INC",
-      "t": "MITK"
+      "n": "GE Vernova Inc.",
+      "t": "GEV"
     },
     {
-      "n": "CECO ENVIRONMENTAL CORP",
-      "t": "CECO"
+      "n": "Ladder Capital Corp",
+      "t": "LADR"
     },
     {
-      "n": "SERVICE CORP INTERNATIONAL",
-      "t": "SCI"
+      "n": "Priority Technology Holdings, Inc.",
+      "t": "PRTH"
     },
     {
-      "n": "Cosan S.A.",
-      "t": "CSANY"
+      "n": "Ollie's Bargain Outlet Holdings, Inc.",
+      "t": "OLLI"
     },
     {
-      "n": "Barings BDC, Inc.",
-      "t": "BBDC"
+      "n": "XPENG INC.",
+      "t": "XPEV"
     },
     {
-      "n": "STEVEN MADDEN, LTD.",
-      "t": "SHOO"
+      "n": "BLACKROCK MUNIYIELD NEW YORK QUALITY FUND, INC.",
+      "t": "MYN"
     },
     {
-      "n": "Private Bancorp of America, Inc.",
-      "t": "PBAM"
+      "n": "CrossAmerica Partners LP",
+      "t": "CAPL"
     },
     {
-      "n": "ACCURAY INC",
-      "t": "ARAY"
+      "n": "H2O AMERICA",
+      "t": "HTO"
     },
     {
-      "n": "LifeMD, Inc.",
-      "t": "LFMD"
+      "n": "BlackRock ESG Capital Allocation Term Trust",
+      "t": "ECAT"
     },
     {
-      "n": "Celcuity Inc.",
-      "t": "CELC"
+      "n": "WESTERN ALLIANCE BANCORPORATION",
+      "t": "WAL"
     },
     {
-      "n": "ONCOLYTICS BIOTECH INC",
-      "t": "ONCY"
+      "n": "CHOICEONE FINANCIAL SERVICES INC",
+      "t": "COFS"
     },
     {
-      "n": "AMERICAN SHARED HOSPITAL SERVICES",
-      "t": "AMS"
+      "n": "Precipio, Inc.",
+      "t": "PRPO"
     },
     {
-      "n": "KULR Technology Group, Inc.",
-      "t": "KULR"
+      "n": "SMITH & WESSON BRANDS, INC.",
+      "t": "SWBI"
     },
     {
-      "n": "AIR INDUSTRIES GROUP",
-      "t": "AIRI"
+      "n": "Macy's, Inc.",
+      "t": "M"
     },
     {
-      "n": "Janus International Group, Inc.",
-      "t": "JBI"
+      "n": "Vogenx, Inc.",
+      "t": "VOGX"
     },
     {
-      "n": "Lovesac Co",
-      "t": "LOVE"
+      "n": "1stdibs.com, Inc.",
+      "t": "DIBS"
     },
     {
-      "n": "MIND TECHNOLOGY, INC",
-      "t": "MIND"
+      "n": "ODYSSEY MARINE EXPLORATION INC",
+      "t": "AOMC"
     },
     {
-      "n": "Virtus Global Multi-Sector Income Fund",
-      "t": "VGI"
+      "n": "Commercial Vehicle Group, Inc.",
+      "t": "CVGI"
     },
     {
-      "n": "CREATIVE REALITIES, INC.",
-      "t": "CREX"
+      "n": "Canton Strategic Holdings, Inc.",
+      "t": "CNTN"
     },
     {
-      "n": "Kandi Technologies Group, Inc.",
-      "t": "KNDI"
+      "n": "ALBEMARLE CORP",
+      "t": "ALB"
     },
     {
-      "n": "BANCROFT FUND LTD",
-      "t": "BCV"
+      "n": "DAKTRONICS INC /SD/",
+      "t": "DAKT"
     },
     {
-      "n": "Costamare Bulkers Holdings Ltd",
-      "t": "CMDB"
+      "n": "Marathon Bancorp, Inc. /MD/",
+      "t": "MBBC"
     },
     {
-      "n": "Akebia Therapeutics, Inc.",
-      "t": "AKBA"
+      "n": "MERCANTILE BANK CORP",
+      "t": "MBWM"
+    },
+    {
+      "n": "Clearfield, Inc.",
+      "t": "CLFD"
+    },
+    {
+      "n": "Faeth Therapeutics, Inc.",
+      "t": "FTH"
+    },
+    {
+      "n": "TEN Holdings, Inc.",
+      "t": "XHLD"
+    },
+    {
+      "n": "Expion Energy, Inc.",
+      "t": "XPON"
+    },
+    {
+      "n": "REGIONAL HEALTH PROPERTIES, INC",
+      "t": "RHEP"
+    },
+    {
+      "n": "NATIONAL BANKSHARES INC",
+      "t": "NKSH"
     }
   ],
   "titles": [
-    "Chief Acctg. HR/Admin Officer",
-    "Chief Audit Executive",
-    "EVP  & Chief Client Officer",
-    "EVP, COO & CFO",
-    "EVP, Chief Technical Officer",
-    "GC, Secretary & Admin Officer",
-    "President of Scoliosis",
-    "SVP, Chief Strategy Officer",
-    "Senior Vice President of Sales"
+    "CEO, Bloomingdale's",
+    "EVP & Chief Information Ofc",
+    "EVP, Human Capital & Admin",
+    "EVP/Chief Legal Officer",
+    "Group Executive, FMT & FSDP",
+    "Head of Human Rcs & Systems",
+    "Pres. Trauma & Def. Correction",
+    "President & CEO, Oliver Wyman",
+    "President and CLO",
+    "SVP and CCO",
+    "SVP, Ext. Affairs & Comm.",
+    "SVP/CFO",
+    "Sr MD Global Head Equity & FX",
+    "Sr. V.P. Operations Services",
+    "Vice Chair and CBO, Deposits",
+    "Vice President, Marketing"
   ]
 }

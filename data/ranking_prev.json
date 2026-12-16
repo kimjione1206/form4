@@ -55,6 +55,11 @@
     "ticker": "FPS"
   },
   {
+    "issuer_cik": "1842279",
+    "name": "OPAL Fuels Inc.",
+    "ticker": "OPAL"
+  },
+  {
     "issuer_cik": "1309402",
     "name": "Green Plains Inc.",
     "ticker": "GPRE"
@@ -63,6 +68,11 @@
     "issuer_cik": "2105139",
     "name": "ADI GLOBAL DISTRIBUTION INC.",
     "ticker": "ADIG"
+  },
+  {
+    "issuer_cik": "1336706",
+    "name": "NORTHPOINTE BANCSHARES INC",
+    "ticker": "NPB"
   },
   {
     "issuer_cik": "2110117",
@@ -90,6 +100,11 @@
     "ticker": "FF"
   },
   {
+    "issuer_cik": "1574085",
+    "name": "Braemar Hotels & Resorts Inc.",
+    "ticker": "BHR"
+  },
+  {
     "issuer_cik": "1384195",
     "name": "RING ENERGY, INC.",
     "ticker": "REI"
@@ -98,11 +113,6 @@
     "issuer_cik": "94344",
     "name": "STEWART INFORMATION SERVICES CORP",
     "ticker": "STC"
-  },
-  {
-    "issuer_cik": "1842279",
-    "name": "OPAL Fuels Inc.",
-    "ticker": "OPAL"
   },
   {
     "issuer_cik": "1794783",
@@ -155,6 +165,16 @@
     "ticker": "ALT"
   },
   {
+    "issuer_cik": "2063863",
+    "name": "Elauwit Connection, Inc.",
+    "ticker": "ELWT"
+  },
+  {
+    "issuer_cik": "910073",
+    "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+    "ticker": "FLG"
+  },
+  {
     "issuer_cik": "1469395",
     "name": "Pampa Energy Inc.",
     "ticker": "PAM"
@@ -178,11 +198,6 @@
     "issuer_cik": "2048951",
     "name": "Teamshares Inc",
     "ticker": "TMS"
-  },
-  {
-    "issuer_cik": "1336706",
-    "name": "NORTHPOINTE BANCSHARES INC",
-    "ticker": "NPB"
   },
   {
     "issuer_cik": "350698",
@@ -240,11 +255,6 @@
     "ticker": "CSQR"
   },
   {
-    "issuer_cik": "1574085",
-    "name": "Braemar Hotels & Resorts Inc.",
-    "ticker": "BHR"
-  },
-  {
     "issuer_cik": "2080921",
     "name": "ARKO Petroleum Corp.",
     "ticker": "APC"
@@ -265,6 +275,11 @@
     "ticker": "STXS"
   },
   {
+    "issuer_cik": "1786108",
+    "name": "Trinity Capital Inc.",
+    "ticker": "TRIN"
+  },
+  {
     "issuer_cik": "1928446",
     "name": "Granite Ridge Resources, Inc.",
     "ticker": "GRNT"
@@ -273,6 +288,11 @@
     "issuer_cik": "36029",
     "name": "FIRST FINANCIAL BANKSHARES INC",
     "ticker": "FFIN"
+  },
+  {
+    "issuer_cik": "948320",
+    "name": "LifeMD, Inc.",
+    "ticker": "LFMD"
   },
   {
     "issuer_cik": "1633336",
@@ -293,11 +313,6 @@
     "issuer_cik": "1533998",
     "name": "DarioHealth Corp.",
     "ticker": "DRIO"
-  },
-  {
-    "issuer_cik": "2063863",
-    "name": "Elauwit Connection, Inc.",
-    "ticker": "ELWT"
   },
   {
     "issuer_cik": "726854",
@@ -333,11 +348,6 @@
     "issuer_cik": "1551047",
     "name": "Bluerock Private Real Estate Fund",
     "ticker": "BPRE"
-  },
-  {
-    "issuer_cik": "1144879",
-    "name": "Applied Digital Corp.",
-    "ticker": "APLD"
   },
   {
     "issuer_cik": "1647639",
@@ -380,6 +390,11 @@
     "ticker": "FLOC"
   },
   {
+    "issuer_cik": "318833",
+    "name": "TEAM INC",
+    "ticker": "TISI"
+  },
+  {
     "issuer_cik": "1883685",
     "name": "DraftKings Inc.",
     "ticker": "DKNG"
@@ -388,11 +403,6 @@
     "issuer_cik": "1693736",
     "name": "EquipmentShare.com Inc",
     "ticker": "EQPT"
-  },
-  {
-    "issuer_cik": "318833",
-    "name": "TEAM INC",
-    "ticker": "TISI"
   },
   {
     "issuer_cik": "1876431",
@@ -435,11 +445,6 @@
     "ticker": "OTF"
   },
   {
-    "issuer_cik": "910073",
-    "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
-    "ticker": "NYSE:FLG"
-  },
-  {
     "issuer_cik": "1694028",
     "name": "Liberty Energy Inc.",
     "ticker": "LBRT"
@@ -448,6 +453,11 @@
     "issuer_cik": "1712189",
     "name": "Target Hospitality Corp.",
     "ticker": "TH"
+  },
+  {
+    "issuer_cik": "1452477",
+    "name": "Seven Hills Realty Trust",
+    "ticker": "SEVN"
   },
   {
     "issuer_cik": "1830033",
@@ -490,9 +500,19 @@
     "ticker": "ECVT"
   },
   {
+    "issuer_cik": "1436425",
+    "name": "HOME BANCORP, INC.",
+    "ticker": "HBCP"
+  },
+  {
     "issuer_cik": "1516912",
     "name": "Origin Bancorp, Inc.",
     "ticker": "OBK"
+  },
+  {
+    "issuer_cik": "1538849",
+    "name": "CrossAmerica Partners LP",
+    "ticker": "CAPL"
   },
   {
     "issuer_cik": "1141197",
@@ -533,6 +553,11 @@
     "issuer_cik": "1746109",
     "name": "Bank First Corp",
     "ticker": "BFC"
+  },
+  {
+    "issuer_cik": "1227500",
+    "name": "EQUITY BANCSHARES INC",
+    "ticker": "EQBK"
   },
   {
     "issuer_cik": "1334933",
@@ -590,19 +615,24 @@
     "ticker": "NRGV"
   },
   {
+    "issuer_cik": "1589526",
+    "name": "Blue Bird Corp",
+    "ticker": "BLBD"
+  },
+  {
     "issuer_cik": "1325670",
     "name": "Primis Financial Corp.",
     "ticker": "FRST"
   },
   {
-    "issuer_cik": "1786108",
-    "name": "Trinity Capital Inc.",
-    "ticker": "TRIN"
-  },
-  {
     "issuer_cik": "1795091",
     "name": "OS Therapies Inc",
     "ticker": "OSTX"
+  },
+  {
+    "issuer_cik": "1460329",
+    "name": "Fluent, Inc.",
+    "ticker": "FLNT"
   },
   {
     "issuer_cik": "1428205",
@@ -618,6 +648,11 @@
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
+  },
+  {
+    "issuer_cik": "1449794",
+    "name": "Embassy Bancorp, Inc.",
+    "ticker": "EMYB"
   },
   {
     "issuer_cik": "1918102",
