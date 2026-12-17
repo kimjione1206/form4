@@ -1,11 +1,6 @@
 {
   "companies": [
     {
-      "cik": "948320",
-      "name": "LifeMD, Inc.",
-      "sic_description": "Services-Offices & Clinics of  Doctors of  Medicine"
-    },
-    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
@@ -16,206 +11,17 @@
       "sic_description": ""
     },
     {
-      "cik": "1452477",
-      "name": "Seven Hills Realty Trust",
-      "sic_description": "Real Estate Investment Trusts"
-    },
-    {
       "cik": "1506488",
       "name": "NXG NextGen Infrastructure Income Fund",
       "sic_description": ""
     },
     {
-      "cik": "1436425",
-      "name": "HOME BANCORP, INC.",
-      "sic_description": "Savings Institutions, Not Federally Chartered"
-    },
-    {
-      "cik": "1538849",
-      "name": "CrossAmerica Partners LP",
-      "sic_description": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)"
-    },
-    {
-      "cik": "1227500",
-      "name": "EQUITY BANCSHARES INC",
-      "sic_description": "State Commercial Banks"
-    },
-    {
-      "cik": "1589526",
-      "name": "Blue Bird Corp",
-      "sic_description": "Truck & Bus Bodies"
-    },
-    {
-      "cik": "1460329",
-      "name": "Fluent, Inc.",
-      "sic_description": "Services-Advertising"
-    },
-    {
-      "cik": "1449794",
-      "name": "Embassy Bancorp, Inc.",
-      "sic_description": "State Commercial Banks"
-    },
-    {
-      "cik": "29534",
-      "name": "DOLLAR GENERAL CORP",
-      "sic_description": "Retail-Variety Stores"
-    },
-    {
       "cik": "1639920",
       "name": "Spotify Technology S.A.",
       "sic_description": "Radio Broadcasting Stations"
-    },
-    {
-      "cik": "1377121",
-      "name": "Protagonist Therapeutics, Inc",
-      "sic_description": "Pharmaceutical Preparations"
     }
   ],
-  "industries": [
-    "Truck & Bus Bodies"
-  ],
-  "names": [
-    {
-      "n": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
-      "t": "FLG"
-    },
-    {
-      "n": "STANLEY BLACK & DECKER, INC.",
-      "t": "SWK"
-    },
-    {
-      "n": "GE Vernova Inc.",
-      "t": "GEV"
-    },
-    {
-      "n": "Ladder Capital Corp",
-      "t": "LADR"
-    },
-    {
-      "n": "Priority Technology Holdings, Inc.",
-      "t": "PRTH"
-    },
-    {
-      "n": "Ollie's Bargain Outlet Holdings, Inc.",
-      "t": "OLLI"
-    },
-    {
-      "n": "XPENG INC.",
-      "t": "XPEV"
-    },
-    {
-      "n": "BLACKROCK MUNIYIELD NEW YORK QUALITY FUND, INC.",
-      "t": "MYN"
-    },
-    {
-      "n": "CrossAmerica Partners LP",
-      "t": "CAPL"
-    },
-    {
-      "n": "H2O AMERICA",
-      "t": "HTO"
-    },
-    {
-      "n": "BlackRock ESG Capital Allocation Term Trust",
-      "t": "ECAT"
-    },
-    {
-      "n": "WESTERN ALLIANCE BANCORPORATION",
-      "t": "WAL"
-    },
-    {
-      "n": "CHOICEONE FINANCIAL SERVICES INC",
-      "t": "COFS"
-    },
-    {
-      "n": "Precipio, Inc.",
-      "t": "PRPO"
-    },
-    {
-      "n": "SMITH & WESSON BRANDS, INC.",
-      "t": "SWBI"
-    },
-    {
-      "n": "Macy's, Inc.",
-      "t": "M"
-    },
-    {
-      "n": "Vogenx, Inc.",
-      "t": "VOGX"
-    },
-    {
-      "n": "1stdibs.com, Inc.",
-      "t": "DIBS"
-    },
-    {
-      "n": "ODYSSEY MARINE EXPLORATION INC",
-      "t": "AOMC"
-    },
-    {
-      "n": "Commercial Vehicle Group, Inc.",
-      "t": "CVGI"
-    },
-    {
-      "n": "Canton Strategic Holdings, Inc.",
-      "t": "CNTN"
-    },
-    {
-      "n": "ALBEMARLE CORP",
-      "t": "ALB"
-    },
-    {
-      "n": "DAKTRONICS INC /SD/",
-      "t": "DAKT"
-    },
-    {
-      "n": "Marathon Bancorp, Inc. /MD/",
-      "t": "MBBC"
-    },
-    {
-      "n": "MERCANTILE BANK CORP",
-      "t": "MBWM"
-    },
-    {
-      "n": "Clearfield, Inc.",
-      "t": "CLFD"
-    },
-    {
-      "n": "Faeth Therapeutics, Inc.",
-      "t": "FTH"
-    },
-    {
-      "n": "TEN Holdings, Inc.",
-      "t": "XHLD"
-    },
-    {
-      "n": "Expion Energy, Inc.",
-      "t": "XPON"
-    },
-    {
-      "n": "REGIONAL HEALTH PROPERTIES, INC",
-      "t": "RHEP"
-    },
-    {
-      "n": "NATIONAL BANKSHARES INC",
-      "t": "NKSH"
-    }
-  ],
-  "titles": [
-    "CEO, Bloomingdale's",
-    "EVP & Chief Information Ofc",
-    "EVP, Human Capital & Admin",
-    "EVP/Chief Legal Officer",
-    "Group Executive, FMT & FSDP",
-    "Head of Human Rcs & Systems",
-    "Pres. Trauma & Def. Correction",
-    "President & CEO, Oliver Wyman",
-    "President and CLO",
-    "SVP and CCO",
-    "SVP, Ext. Affairs & Comm.",
-    "SVP/CFO",
-    "Sr MD Global Head Equity & FX",
-    "Sr. V.P. Operations Services",
-    "Vice Chair and CBO, Deposits",
-    "Vice President, Marketing"
-  ]
+  "industries": [],
+  "names": [],
+  "titles": []
 }
