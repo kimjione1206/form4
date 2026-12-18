@@ -1264,6 +1264,11 @@
     "sic_description": "Retail-Auto Dealers & Gasoline Stations",
     "summary": "중고차 도매 온라인 거래장터를 운영하는 회사"
   },
+  "1396009": {
+    "name": "Vulcan Materials CO",
+    "sic_description": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+    "summary": null
+  },
   "1397911": {
     "name": "LPL Financial Holdings Inc.",
     "sic_description": "Security & Commodity Brokers, Dealers, Exchanges & Services",
@@ -2239,6 +2244,11 @@
     "sic_description": "State Commercial Banks",
     "summary": "펜실베이니아의 지역 은행 지주회사"
   },
+  "16058": {
+    "name": "CACI INTERNATIONAL INC /DE/",
+    "sic_description": "Services-Computer Integrated Systems Design",
+    "summary": null
+  },
   "1606163": {
     "name": "Limbach Holdings, Inc.",
     "sic_description": "Construction - Special Trade Contractors",
@@ -2293,6 +2303,11 @@
     "name": "Nutanix, Inc.",
     "sic_description": "Services-Prepackaged Software",
     "summary": "기업용 클라우드 컴퓨팅 소프트웨어 회사"
+  },
+  "1618756": {
+    "name": "Restaurant Brands International Inc.",
+    "sic_description": "Retail-Eating  Places",
+    "summary": null
   },
   "1622536": {
     "name": "Talen Energy Corp",
@@ -3384,6 +3399,11 @@
     "sic_description": "Personal Credit Institutions",
     "summary": "후불 결제 서비스 회사"
   },
+  "1821534": {
+    "name": "Exodus Movement, Inc.",
+    "sic_description": "Finance Services",
+    "summary": null
+  },
   "1822966": {
     "name": "NUSCALE POWER Corp",
     "sic_description": "Fabricated Plate Work (Boiler Shops)",
@@ -3428,6 +3448,11 @@
     "name": "Energy Vault Holdings, Inc.",
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
     "summary": "에너지 저장 설루션을 공급하는 회사"
+  },
+  "1828791": {
+    "name": "Viant Technology Inc.",
+    "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+    "summary": null
   },
   "1828962": {
     "name": "Cricut, Inc.",
@@ -3634,6 +3659,11 @@
     "sic_description": "Electric Services",
     "summary": "원자력 발전 설비를 개발하는 회사"
   },
+  "1849253": {
+    "name": "RYAN SPECIALTY HOLDINGS, INC.",
+    "sic_description": "Insurance Agents, Brokers & Service",
+    "summary": null
+  },
   "1849396": {
     "name": "Nexxen International Ltd.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
@@ -3663,6 +3693,11 @@
     "name": "EverCommerce Inc.",
     "sic_description": "Services-Prepackaged Software",
     "summary": "서비스업 사업자용 클라우드 소프트웨어 회사"
+  },
+  "1853868": {
+    "name": "Fervo Energy Co",
+    "sic_description": "Electric Services",
+    "summary": null
   },
   "1854587": {
     "name": "Cellebrite DI Ltd.",
@@ -3904,6 +3939,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": null
   },
+  "1952073": {
+    "name": "Madison Square Garden Entertainment Corp.",
+    "sic_description": "Services-Miscellaneous Amusement & Recreation",
+    "summary": null
+  },
   "1956955": {
     "name": "Unusual Machines, Inc.",
     "sic_description": "Radio & Tv Broadcasting & Communications Equipment",
@@ -3973,6 +4013,11 @@
     "name": "Silynxcom Ltd.",
     "sic_description": "Household Audio & Video Equipment",
     "summary": "음향·영상 기기를 만드는 회사"
+  },
+  "1979330": {
+    "name": "NB Bancorp, Inc.",
+    "sic_description": "Savings Institutions, Not Federally Chartered",
+    "summary": null
   },
   "1980088": {
     "name": "MACH NATURAL RESOURCES LP",
@@ -4148,6 +4193,11 @@
     "name": "Neptune Insurance Holdings Inc.",
     "sic_description": "Insurance Agents, Brokers & Service",
     "summary": "홍수보험을 중개하는 보험 대리 회사"
+  },
+  "2067627": {
+    "name": "Terra Innovatum Global N.V.",
+    "sic_description": "Fabricated Plate Work (Boiler Shops)",
+    "summary": null
   },
   "2070849": {
     "name": "BillionToOne, Inc.",
@@ -4664,6 +4714,11 @@
     "sic_description": "Retail-Home Furniture, Furnishings & Equipment Stores",
     "summary": "가구·생활용품을 파는 소매 회사"
   },
+  "720005": {
+    "name": "RAYMOND JAMES FINANCIAL INC",
+    "sic_description": "Security Brokers, Dealers & Flotation Companies",
+    "summary": null
+  },
   "721371": {
     "name": "CARDINAL HEALTH INC",
     "sic_description": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
@@ -5003,6 +5058,11 @@
     "name": "LATTICE SEMICONDUCTOR CORP",
     "sic_description": "Semiconductors & Related Devices",
     "summary": "저전력 반도체를 만드는 회사"
+  },
+  "856982": {
+    "name": "MERIT MEDICAL SYSTEMS INC",
+    "sic_description": "Surgical & Medical Instruments & Apparatus",
+    "summary": null
   },
   "858877": {
     "name": "CISCO SYSTEMS, INC.",

@@ -6,6 +6,11 @@
       "sic_description": ""
     },
     {
+      "cik": "2067627",
+      "name": "Terra Innovatum Global N.V.",
+      "sic_description": "Fabricated Plate Work (Boiler Shops)"
+    },
+    {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
       "sic_description": ""
@@ -16,12 +21,172 @@
       "sic_description": ""
     },
     {
+      "cik": "40417",
+      "name": "GENERAL AMERICAN INVESTORS CO INC",
+      "sic_description": ""
+    },
+    {
+      "cik": "1979330",
+      "name": "NB Bancorp, Inc.",
+      "sic_description": "Savings Institutions, Not Federally Chartered"
+    },
+    {
+      "cik": "1618756",
+      "name": "Restaurant Brands International Inc.",
+      "sic_description": "Retail-Eating  Places"
+    },
+    {
       "cik": "1639920",
       "name": "Spotify Technology S.A.",
       "sic_description": "Radio Broadcasting Stations"
+    },
+    {
+      "cik": "1952073",
+      "name": "Madison Square Garden Entertainment Corp.",
+      "sic_description": "Services-Miscellaneous Amusement & Recreation"
+    },
+    {
+      "cik": "16058",
+      "name": "CACI INTERNATIONAL INC /DE/",
+      "sic_description": "Services-Computer Integrated Systems Design"
+    },
+    {
+      "cik": "720005",
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "sic_description": "Security Brokers, Dealers & Flotation Companies"
+    },
+    {
+      "cik": "1396009",
+      "name": "Vulcan Materials CO",
+      "sic_description": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)"
+    },
+    {
+      "cik": "1849253",
+      "name": "RYAN SPECIALTY HOLDINGS, INC.",
+      "sic_description": "Insurance Agents, Brokers & Service"
+    },
+    {
+      "cik": "1853868",
+      "name": "Fervo Energy Co",
+      "sic_description": "Electric Services"
+    },
+    {
+      "cik": "856982",
+      "name": "MERIT MEDICAL SYSTEMS INC",
+      "sic_description": "Surgical & Medical Instruments & Apparatus"
+    },
+    {
+      "cik": "1828791",
+      "name": "Viant Technology Inc.",
+      "sic_description": "Services-Computer Programming, Data Processing, Etc."
+    },
+    {
+      "cik": "1821534",
+      "name": "Exodus Movement, Inc.",
+      "sic_description": "Finance Services"
     }
   ],
   "industries": [],
-  "names": [],
-  "titles": []
+  "names": [
+    {
+      "n": "COMCAST CORP",
+      "t": "CMCSA"
+    },
+    {
+      "n": "TE Connectivity plc",
+      "t": "TEL"
+    },
+    {
+      "n": "Brightstar Lottery PLC",
+      "t": "BRSL"
+    },
+    {
+      "n": "Danaos Corp",
+      "t": "DAC"
+    },
+    {
+      "n": "LOBO TECHNOLOGIES LTD.",
+      "t": "LOBO"
+    },
+    {
+      "n": "TOYOTA MOTOR CORP/",
+      "t": "TM"
+    },
+    {
+      "n": "BARRETT BUSINESS SERVICES INC",
+      "t": "BBSI"
+    },
+    {
+      "n": "APA Corp",
+      "t": "APA"
+    },
+    {
+      "n": "SS&C Technologies Holdings Inc",
+      "t": "SSNC"
+    },
+    {
+      "n": "NEXGEL, INC.",
+      "t": "NXGL"
+    },
+    {
+      "n": "Absci Corp",
+      "t": "ABSI"
+    },
+    {
+      "n": "Inter & Co, Inc.",
+      "t": "INTR"
+    },
+    {
+      "n": "Lumexa Imaging Holdings, Inc.",
+      "t": "LMRI"
+    },
+    {
+      "n": "Parabilis Medicines, Inc.",
+      "t": "PBLS"
+    },
+    {
+      "n": "BIOCRYST PHARMACEUTICALS INC",
+      "t": "BCRX"
+    },
+    {
+      "n": "DLH Holdings Corp.",
+      "t": "DLHC"
+    },
+    {
+      "n": "DULUTH HOLDINGS INC.",
+      "t": "DLTH"
+    },
+    {
+      "n": "HYDROFARM HOLDINGS GROUP, INC.",
+      "t": "HYFM"
+    },
+    {
+      "n": "Solid Power, Inc.",
+      "t": "SLDP"
+    },
+    {
+      "n": "ParaZero Technologies Ltd.",
+      "t": "PRZO"
+    }
+  ],
+  "titles": [
+    "CAO and Treasurer",
+    "CEO/Chairman",
+    "CFO AND TREASURER",
+    "Chief Business Dev. Officer",
+    "Chief Exec. Officer & Director",
+    "Corp Controller & CAO (Acting)",
+    "EVP Genl Counsel & Secretary",
+    "EXECUTIVE CHAIR & CEO",
+    "Executive Chairman / CEO",
+    "Head of Technical Division",
+    "President of Life Solutions",
+    "President, Popeyes-US & Canada",
+    "SVP Product & Tech and CPTO",
+    "SVP and Chief Tech. Officer",
+    "SVP, CHIEF PEOPLE OFFICER",
+    "SVP, GeoBlock Factory",
+    "SVPUnderwriting & Distribution",
+    "VP, CFO, Treasurer & Secretary"
+  ]
 }

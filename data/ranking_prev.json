@@ -70,6 +70,11 @@
     "ticker": "ADIG"
   },
   {
+    "issuer_cik": "948320",
+    "name": "LifeMD, Inc.",
+    "ticker": "LFMD"
+  },
+  {
     "issuer_cik": "1336706",
     "name": "NORTHPOINTE BANCSHARES INC",
     "ticker": "NPB"
@@ -145,6 +150,11 @@
     "ticker": "GSM"
   },
   {
+    "issuer_cik": "862831",
+    "name": "FINANCIAL INSTITUTIONS INC",
+    "ticker": "FISI"
+  },
+  {
     "issuer_cik": "728387",
     "name": "Perspective Therapeutics, Inc.",
     "ticker": "CATX"
@@ -195,6 +205,11 @@
     "ticker": "CLF"
   },
   {
+    "issuer_cik": "1798562",
+    "name": "TMC the metals Co Inc.",
+    "ticker": "TMC"
+  },
+  {
     "issuer_cik": "2048951",
     "name": "Teamshares Inc",
     "ticker": "TMS"
@@ -225,6 +240,11 @@
     "ticker": "KGS"
   },
   {
+    "issuer_cik": "1350653",
+    "name": "Alphatec Holdings, Inc.",
+    "ticker": "ATEC"
+  },
+  {
     "issuer_cik": "1866364",
     "name": "Webull Corp",
     "ticker": "BULL"
@@ -238,6 +258,11 @@
     "issuer_cik": "1551182",
     "name": "Eaton Corp plc",
     "ticker": "ETN"
+  },
+  {
+    "issuer_cik": "1538849",
+    "name": "CrossAmerica Partners LP",
+    "ticker": "CAPL"
   },
   {
     "issuer_cik": "1630472",
@@ -290,14 +315,19 @@
     "ticker": "FFIN"
   },
   {
-    "issuer_cik": "948320",
-    "name": "LifeMD, Inc.",
-    "ticker": "LFMD"
-  },
-  {
     "issuer_cik": "1633336",
     "name": "Crescent Capital BDC, Inc.",
     "ticker": "CCAP"
+  },
+  {
+    "issuer_cik": "1901637",
+    "name": "USCB FINANCIAL HOLDINGS, INC.",
+    "ticker": "USCB"
+  },
+  {
+    "issuer_cik": "1795091",
+    "name": "OS Therapies Inc",
+    "ticker": "OSTX"
   },
   {
     "issuer_cik": "1630805",
@@ -370,19 +400,24 @@
     "ticker": "TTMI"
   },
   {
-    "issuer_cik": "12927",
-    "name": "BOEING CO",
-    "ticker": "BA"
-  },
-  {
     "issuer_cik": "1996862",
     "name": "Bunge Global SA",
     "ticker": "BG"
   },
   {
+    "issuer_cik": "12927",
+    "name": "BOEING CO",
+    "ticker": "BA"
+  },
+  {
     "issuer_cik": "1048268",
     "name": "IES Holdings, Inc.",
     "ticker": "IESC"
+  },
+  {
+    "issuer_cik": "2067627",
+    "name": "Terra Innovatum Global N.V.",
+    "ticker": "NKLR"
   },
   {
     "issuer_cik": "2035149",
@@ -425,19 +460,9 @@
     "ticker": "HPP"
   },
   {
-    "issuer_cik": "1798562",
-    "name": "TMC the metals Co Inc.",
-    "ticker": "TMC"
-  },
-  {
     "issuer_cik": "1332349",
     "name": "Brookdale Senior Living Inc.",
     "ticker": "BKD"
-  },
-  {
-    "issuer_cik": "1350653",
-    "name": "Alphatec Holdings, Inc.",
-    "ticker": "ATEC"
   },
   {
     "issuer_cik": "1747777",
@@ -490,6 +515,11 @@
     "ticker": "CTGO"
   },
   {
+    "issuer_cik": "40417",
+    "name": "GENERAL AMERICAN INVESTORS CO INC",
+    "ticker": "GAM"
+  },
+  {
     "issuer_cik": "826675",
     "name": "DYNEX CAPITAL INC",
     "ticker": "DX"
@@ -508,11 +538,6 @@
     "issuer_cik": "1516912",
     "name": "Origin Bancorp, Inc.",
     "ticker": "OBK"
-  },
-  {
-    "issuer_cik": "1538849",
-    "name": "CrossAmerica Partners LP",
-    "ticker": "CAPL"
   },
   {
     "issuer_cik": "1141197",
@@ -580,11 +605,6 @@
     "ticker": "ETD"
   },
   {
-    "issuer_cik": "862831",
-    "name": "FINANCIAL INSTITUTIONS INC",
-    "ticker": "FISI"
-  },
-  {
     "issuer_cik": "929351",
     "name": "STARZ ENTERTAINMENT CORP /CN/",
     "ticker": "STRZ"
@@ -600,14 +620,14 @@
     "ticker": "SYNX"
   },
   {
-    "issuer_cik": "1901637",
-    "name": "USCB FINANCIAL HOLDINGS, INC.",
-    "ticker": "USCB"
-  },
-  {
     "issuer_cik": "1812477",
     "name": "Keel Infrastructure Corp.",
     "ticker": "KEEL"
+  },
+  {
+    "issuer_cik": "1979330",
+    "name": "NB Bancorp, Inc.",
+    "ticker": "NBBK"
   },
   {
     "issuer_cik": "1828536",
@@ -625,11 +645,6 @@
     "ticker": "FRST"
   },
   {
-    "issuer_cik": "1795091",
-    "name": "OS Therapies Inc",
-    "ticker": "OSTX"
-  },
-  {
     "issuer_cik": "1460329",
     "name": "Fluent, Inc.",
     "ticker": "FLNT"
@@ -640,14 +655,14 @@
     "ticker": "ARR"
   },
   {
-    "issuer_cik": "1339688",
-    "name": "Lion Copper Corp.",
-    "ticker": "LCGMD"
-  },
-  {
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
+  },
+  {
+    "issuer_cik": "1339688",
+    "name": "Lion Copper Corp.",
+    "ticker": "LCGMD"
   },
   {
     "issuer_cik": "1449794",
