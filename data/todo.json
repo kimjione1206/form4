@@ -1,11 +1,6 @@
 {
   "companies": [
     {
-      "cik": "766011",
-      "name": "Caledonia Mining Corp Plc",
-      "sic_description": "Gold and Silver Ores"
-    },
-    {
       "cik": "1551047",
       "name": "Bluerock Private Real Estate Fund",
       "sic_description": ""
@@ -26,29 +21,39 @@
       "sic_description": ""
     },
     {
-      "cik": "2084261",
-      "name": "URSB Bancorp, Inc.",
-      "sic_description": "Savings Institutions, Not Federally Chartered"
+      "cik": "1708527",
+      "name": "ELUTIA INC.",
+      "sic_description": "Biological Products, (No Diagnostic Substances)"
     },
     {
-      "cik": "1878313",
-      "name": "MAIA Biotechnology, Inc.",
+      "cik": "1368265",
+      "name": "Clean Energy Fuels Corp.",
+      "sic_description": "Gas & Other Services Combined"
+    },
+    {
+      "cik": "908311",
+      "name": "Creative Media & Community Trust Corp",
+      "sic_description": "Real Estate Investment Trusts"
+    },
+    {
+      "cik": "898293",
+      "name": "JABIL INC",
+      "sic_description": "Printed Circuit Boards"
+    },
+    {
+      "cik": "1724521",
+      "name": "Arcus Biosciences, Inc.",
       "sic_description": "Pharmaceutical Preparations"
     },
     {
-      "cik": "1781730",
-      "name": "Third Coast Bancshares, Inc.",
-      "sic_description": "Savings Institutions, Not Federally Chartered"
+      "cik": "1703647",
+      "name": "Korro Bio, Inc.",
+      "sic_description": "Pharmaceutical Preparations"
     },
     {
-      "cik": "2004711",
-      "name": "Bending Spoons S.p.A.",
-      "sic_description": "Services-Computer Programming, Data Processing, Etc."
-    },
-    {
-      "cik": "1121788",
-      "name": "GARMIN LTD",
-      "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys"
+      "cik": "77543",
+      "name": "TUTOR PERINI CORP",
+      "sic_description": "General Bldg Contractors - Nonresidential Bldgs"
     },
     {
       "cik": "1639920",
@@ -56,191 +61,147 @@
       "sic_description": "Radio Broadcasting Stations"
     },
     {
-      "cik": "4977",
-      "name": "AFLAC INC",
-      "sic_description": "Accident & Health Insurance"
+      "cik": "814547",
+      "name": "FAIR ISAAC CORP",
+      "sic_description": "Services-Business Services, NEC"
     },
     {
-      "cik": "1035443",
-      "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
-      "sic_description": "Real Estate Investment Trusts"
+      "cik": "1978954",
+      "name": "BBB FOODS INC",
+      "sic_description": "Retail-Grocery Stores"
     },
     {
-      "cik": "1324948",
-      "name": "RBC Bearings INC",
-      "sic_description": "Ball & Roller Bearings"
+      "cik": "1361658",
+      "name": "Travel & Leisure Co.",
+      "sic_description": "Hotels & Motels"
     },
     {
-      "cik": "74260",
-      "name": "OLD REPUBLIC INTERNATIONAL CORP",
-      "sic_description": "Surety Insurance"
+      "cik": "1831097",
+      "name": "agilon health, inc.",
+      "sic_description": "Services-Misc Health & Allied Services, NEC"
     },
     {
-      "cik": "1915657",
-      "name": "HF Sinclair Corp",
-      "sic_description": "Pipe Lines (No Natural Gas)"
-    },
-    {
-      "cik": "1796280",
-      "name": "Oric Pharmaceuticals, Inc.",
+      "cik": "1622229",
+      "name": "Cogent Biosciences, Inc.",
       "sic_description": "Pharmaceutical Preparations"
+    },
+    {
+      "cik": "1687932",
+      "name": "J.Jill, Inc.",
+      "sic_description": "Women's, Misses':  and Juniors Outerwear"
+    },
+    {
+      "cik": "822818",
+      "name": "CLEAN HARBORS INC",
+      "sic_description": "Hazardous Waste Management"
+    },
+    {
+      "cik": "935703",
+      "name": "DOLLAR TREE, INC.",
+      "sic_description": "Retail-Variety Stores"
+    },
+    {
+      "cik": "1683695",
+      "name": "International Money Express, Inc.",
+      "sic_description": "Services-Business Services, NEC"
+    },
+    {
+      "cik": "55529",
+      "name": "KEWAUNEE SCIENTIFIC CORP /DE/",
+      "sic_description": "Laboratory Apparatus & Furniture"
     },
     {
       "cik": "1699963",
       "name": "Neutron Holdings, Inc.",
       "sic_description": "Services-Prepackaged Software"
-    },
-    {
-      "cik": "1093691",
-      "name": "PLUG POWER INC",
-      "sic_description": "Electrical Industrial Apparatus"
-    },
-    {
-      "cik": "1158324",
-      "name": "COGENT COMMUNICATIONS HOLDINGS, INC.",
-      "sic_description": "Communications Services, NEC"
     }
   ],
   "industries": [
-    "Ball & Roller Bearings"
+    "Hazardous Waste Management",
+    "Laboratory Apparatus & Furniture",
+    "Women's, Misses':  and Juniors Outerwear"
   ],
   "names": [
     {
-      "n": "Bending Spoons S.p.A.",
-      "t": "BSP"
+      "n": "Bilibili Inc.",
+      "t": "BILI"
     },
     {
-      "n": "Jumia Technologies AG",
-      "t": "JMIA"
+      "n": "X-Energy, Inc.",
+      "t": "XE"
     },
     {
-      "n": "RADIANT LOGISTICS, INC",
-      "t": "RLGT"
+      "n": "Pebblebrook Hotel Trust",
+      "t": "PEB"
     },
     {
-      "n": "KEWAUNEE SCIENTIFIC CORP /DE/",
-      "t": "KEQU"
+      "n": "Hyperliquid Strategies Inc",
+      "t": "PURR"
     },
     {
-      "n": "FS Credit Opportunities Corp.",
-      "t": "FSCO"
+      "n": "FinVolution Group",
+      "t": "FINV"
     },
     {
-      "n": "Neutron Holdings, Inc.",
-      "t": "LIME"
+      "n": "CASEYS GENERAL STORES INC",
+      "t": "CASY"
     },
     {
-      "n": "Lycia Therapeutics, Inc.",
-      "t": "LYCA"
+      "n": "SEMPRA",
+      "t": "SRE"
     },
     {
-      "n": "Expro Ltd",
-      "t": "XPRO"
+      "n": "TAT TECHNOLOGIES LTD",
+      "t": "TATT"
     },
     {
-      "n": "TSS, Inc.",
-      "t": "TSSI"
+      "n": "PhenixFIN Corp",
+      "t": "PFX"
     },
     {
-      "n": "Metals Royalty Co Inc.",
-      "t": "TMCR"
+      "n": "KULICKE & SOFFA INDUSTRIES INC",
+      "t": "KLIC"
     },
     {
-      "n": "MILLICOM INTERNATIONAL CELLULAR SA",
-      "t": "TIGO"
+      "n": "Creative Media & Community Trust Corp",
+      "t": "CMCT"
     },
     {
-      "n": "BXP, Inc.",
-      "t": "BXP"
+      "n": "FS Specialty Lending Fund",
+      "t": "FSSL"
     },
     {
-      "n": "Ivanhoe Electric Inc.",
-      "t": "IE"
+      "n": "PolyPid Ltd.",
+      "t": "PYPD"
     },
     {
-      "n": "Real REMAX Group Inc.",
-      "t": "REAX"
+      "n": "Innoviz Technologies Ltd.",
+      "t": "INVZ"
     },
     {
-      "n": "Crescent Energy Co",
-      "t": "CRGY"
+      "n": "Power REIT",
+      "t": "PW"
     },
     {
-      "n": "A.K.A. BRANDS HOLDING CORP.",
-      "t": "AKA"
+      "n": "authID Inc.",
+      "t": "AUID"
     },
     {
-      "n": "System1, Inc.",
-      "t": "SST"
-    },
-    {
-      "n": "NATURES SUNSHINE PRODUCTS INC",
-      "t": "NATR"
-    },
-    {
-      "n": "Pasithea Therapeutics Corp.",
-      "t": "KTTA"
-    },
-    {
-      "n": "EVOLUTION PETROLEUM CORP",
-      "t": "EPM"
-    },
-    {
-      "n": "VIDA Global Inc.",
-      "t": "VIDA"
-    },
-    {
-      "n": "BLACKROCK MUNIYIELD QUALITY FUND, INC.",
-      "t": "MQY"
-    },
-    {
-      "n": "Columbia Seligman Premium Technology Growth Fund, Inc.",
-      "t": "STK"
-    },
-    {
-      "n": "TRI-CONTINENTAL Corp",
-      "t": "TY"
-    },
-    {
-      "n": "BLACKROCK MUNIHOLDINGS FUND, INC.",
-      "t": "MHD"
-    },
-    {
-      "n": "BlackRock Municipal 2030 Target Term Trust",
-      "t": "BTT"
-    },
-    {
-      "n": "BLACKROCK MUNIASSETS FUND, INC.",
-      "t": "MUA"
-    },
-    {
-      "n": "Flyte Aviation, Inc.",
-      "t": "VJET"
+      "n": "HF Foods Group Inc.",
+      "t": "HFFG"
     }
   ],
   "titles": [
-    "CEO, President & Chairman",
-    "Chief AI & Digital Officer",
-    "Chief Product & CSO",
-    "Co-Chief Financial Officer",
-    "Co-President  and  RMD",
-    "EVP & President, Europe",
-    "EVP & President, Neuroscience",
-    "EVP - Accounting",
-    "EVP Chief Product & Tech Ofcr",
-    "EVP, Corp Strategy and Dev",
-    "EVP, Pres QTL & Global Affairs",
-    "EVP,Networking & Systems Strat",
-    "Gen. Coun, Corp Sec., Exec. VP",
-    "HEAD OF LEGAL AND PEOPLE",
-    "Head of Business Acquisitions",
-    "President and PEO",
-    "SVP, People & Culture",
-    "SVP-Managing Director, Europe",
-    "Senior VP & Treasurer",
-    "Senior VP, Interim CFO & CTLR",
-    "VP & CHIEF LEGAL OFFICER",
-    "Vice President Product",
-    "co-COO"
+    "CEO, CFO, Secretary, Treasurer",
+    "CFO & Chief Accounting Officer",
+    "Director of Sales & Operations",
+    "EVP, Investments & GC",
+    "Exec. Chairman of the Board",
+    "Head of Projects",
+    "SVP Gen. Counsel & Secretary",
+    "SVP, Dir. Wealth Services",
+    "SVP, IR and Corporate Affairs",
+    "Senior Advisor to the CEO",
+    "VP Corp Sect, Gov & Assurance"
   ]
 }

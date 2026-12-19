@@ -1,0 +1,152 @@
+{
+ "week": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-18",
+ "fx": 1345.05,
+ "buy_count": 266,
+ "sell_count": 495,
+ "buys": [
+  {
+   "t": "MTDR",
+   "n": "Matador Resources Co",
+   "s": "MTDR",
+   "people": 6,
+   "usd": 985399.85
+  },
+  {
+   "t": "LFMD",
+   "n": "LifeMD, Inc.",
+   "s": "LFMD",
+   "people": 6,
+   "usd": 325623.9993
+  },
+  {
+   "t": "CAPL",
+   "n": "CrossAmerica Partners LP",
+   "s": "CAPL",
+   "people": 4,
+   "usd": 688301.1900000001
+  },
+  {
+   "t": "FISI",
+   "n": "FINANCIAL INSTITUTIONS INC",
+   "s": "FISI",
+   "people": 4,
+   "usd": 134556.19999999998
+  },
+  {
+   "t": "EML",
+   "n": "EASTERN CO",
+   "s": "EML",
+   "people": 4,
+   "usd": 119604.29
+  },
+  {
+   "t": "CBAN",
+   "n": "COLONY BANKCORP INC",
+   "s": "CBAN",
+   "people": 4,
+   "usd": 42420.585
+  },
+  {
+   "t": "COPR",
+   "n": "Idaho Copper Corp",
+   "s": "COPR",
+   "people": 4,
+   "usd": 39293.448000000004
+  },
+  {
+   "t": "NKLR",
+   "n": "Terra Innovatum Global N.V.",
+   "s": "NKLR",
+   "people": 3,
+   "usd": 758848.9127999999
+  },
+  {
+   "t": "ELUT",
+   "n": "ELUTIA INC.",
+   "s": "ELUT",
+   "people": 3,
+   "usd": 409910.0
+  },
+  {
+   "t": "COFS",
+   "n": "CHOICEONE FINANCIAL SERVICES INC",
+   "s": "COFS",
+   "people": 3,
+   "usd": 197668.7
+  }
+ ],
+ "sells": [
+  {
+   "t": "QSR",
+   "n": "Restaurant Brands International Inc.",
+   "s": "QSR",
+   "people": 10,
+   "usd": 7257262.87076534
+  },
+  {
+   "t": "RVMD",
+   "n": "Revolution Medicines, Inc.",
+   "s": "RVMD",
+   "people": 8,
+   "usd": 11904989.9624
+  },
+  {
+   "t": "CXM",
+   "n": "Sprinklr, Inc.",
+   "s": "CXM",
+   "people": 8,
+   "usd": 2978007.46
+  },
+  {
+   "t": "HPE",
+   "n": "Hewlett Packard Enterprise Co",
+   "s": "HPE",
+   "people": 7,
+   "usd": 22667747.916899998
+  },
+  {
+   "t": "CBIO",
+   "n": "CRESCENT BIOPHARMA, INC.",
+   "s": "CBIO",
+   "people": 7,
+   "usd": 385969.47000000003
+  },
+  {
+   "t": "JACK",
+   "n": "JACK IN THE BOX INC",
+   "s": "JACK",
+   "people": 7,
+   "usd": 288820.4107
+  },
+  {
+   "t": "BSP",
+   "n": "Bending Spoons S.p.A.",
+   "s": "BSP",
+   "people": 6,
+   "usd": 69337104.04699999
+  },
+  {
+   "t": "WLTH",
+   "n": "WEALTHFRONT CORP",
+   "s": "WLTH",
+   "people": 6,
+   "usd": 3746922.4138
+  },
+  {
+   "t": "OUST",
+   "n": "Ouster, Inc.",
+   "s": "OUST",
+   "people": 6,
+   "usd": 2624148.25
+  },
+  {
+   "t": "RCUS",
+   "n": "Arcus Biosciences, Inc.",
+   "s": "RCUS",
+   "people": 6,
+   "usd": 2040587.0063
+  }
+ ]
+}

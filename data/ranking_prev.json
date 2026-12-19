@@ -185,6 +185,11 @@
     "ticker": "FLG"
   },
   {
+    "issuer_cik": "1715497",
+    "name": "Borr Drilling Ltd",
+    "ticker": "BORR"
+  },
+  {
     "issuer_cik": "1469395",
     "name": "Pampa Energy Inc.",
     "ticker": "PAM"
@@ -270,6 +275,11 @@
     "ticker": "TRTX"
   },
   {
+    "issuer_cik": "1826667",
+    "name": "TriSalus Life Sciences, Inc.",
+    "ticker": "TLSI"
+  },
+  {
     "issuer_cik": "1410098",
     "name": "CorMedix Inc.",
     "ticker": "CRMD"
@@ -293,11 +303,6 @@
     "issuer_cik": "1528287",
     "name": "NeuroPace Inc",
     "ticker": "NPCE"
-  },
-  {
-    "issuer_cik": "1227500",
-    "name": "EQUITY BANCSHARES INC",
-    "ticker": "EQBK"
   },
   {
     "issuer_cik": "1786108",
@@ -415,6 +420,11 @@
     "ticker": "TTMI"
   },
   {
+    "issuer_cik": "1048268",
+    "name": "IES Holdings, Inc.",
+    "ticker": "IESC"
+  },
+  {
     "issuer_cik": "1996862",
     "name": "Bunge Global SA",
     "ticker": "BG"
@@ -423,11 +433,6 @@
     "issuer_cik": "12927",
     "name": "BOEING CO",
     "ticker": "BA"
-  },
-  {
-    "issuer_cik": "1048268",
-    "name": "IES Holdings, Inc.",
-    "ticker": "IESC"
   },
   {
     "issuer_cik": "2067627",
@@ -540,6 +545,11 @@
     "ticker": "DX"
   },
   {
+    "issuer_cik": "1708527",
+    "name": "ELUTIA INC.",
+    "ticker": "ELUT"
+  },
+  {
     "issuer_cik": "1708035",
     "name": "Ecovyst Inc.",
     "ticker": "ECVT"
@@ -590,9 +600,9 @@
     "ticker": "ENOV"
   },
   {
-    "issuer_cik": "1826667",
-    "name": "TriSalus Life Sciences, Inc.",
-    "ticker": "TLSI"
+    "issuer_cik": "1227500",
+    "name": "EQUITY BANCSHARES INC",
+    "ticker": "EQBK"
   },
   {
     "issuer_cik": "1004702",
@@ -680,6 +690,11 @@
     "ticker": "ARR"
   },
   {
+    "issuer_cik": "1368265",
+    "name": "Clean Energy Fuels Corp.",
+    "ticker": "CLNE"
+  },
+  {
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
@@ -708,5 +723,10 @@
     "issuer_cik": "1533040",
     "name": "Phio Pharmaceuticals Corp.",
     "ticker": "PHIO"
+  },
+  {
+    "issuer_cik": "908311",
+    "name": "Creative Media & Community Trust Corp",
+    "ticker": "CMCT"
   }
 ]

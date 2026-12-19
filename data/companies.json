@@ -1129,6 +1129,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "바이오 의약품을 개발하는 회사"
   },
+  "1361658": {
+    "name": "Travel & Leisure Co.",
+    "sic_description": "Hotels & Motels",
+    "summary": null
+  },
   "1362468": {
     "name": "Allegiant Travel CO",
     "sic_description": "Air Transportation, Scheduled",
@@ -1143,6 +1148,11 @@
     "name": "Globalstar, Inc.",
     "sic_description": "Communications Services, NEC",
     "summary": "위성 통신 서비스 회사"
+  },
+  "1368265": {
+    "name": "Clean Energy Fuels Corp.",
+    "sic_description": "Gas & Other Services Combined",
+    "summary": null
   },
   "1368458": {
     "name": "Sally Beauty Holdings, Inc.",
@@ -2334,6 +2344,11 @@
     "sic_description": "Retail-Eating  Places",
     "summary": "버거킹 등 패스트푸드 식당 브랜드를 운영하는 회사"
   },
+  "1622229": {
+    "name": "Cogent Biosciences, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1622536": {
     "name": "Talen Energy Corp",
     "sic_description": "Electric Services",
@@ -2719,10 +2734,20 @@
     "sic_description": "Biological Products, (No Diagnostic Substances)",
     "summary": "mRNA 의약품을 개발하는 바이오 회사"
   },
+  "1683695": {
+    "name": "International Money Express, Inc.",
+    "sic_description": "Services-Business Services, NEC",
+    "summary": null
+  },
   "1684693": {
     "name": "Sol-Gel Technologies Ltd.",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 개발하는 회사"
+  },
+  "1687932": {
+    "name": "J.Jill, Inc.",
+    "sic_description": "Women's, Misses':  and Juniors Outerwear",
+    "summary": null
   },
   "1690585": {
     "name": "Dianthus Therapeutics, Inc. /DE/",
@@ -2824,6 +2849,11 @@
     "sic_description": "Services-Miscellaneous Business Services",
     "summary": "게임·전자상거래·디지털 금융 서비스 회사"
   },
+  "1703647": {
+    "name": "Korro Bio, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1704711": {
     "name": "Funko, Inc.",
     "sic_description": "Games, Toys & Children's Vehicles (No Dolls & Bicycles)",
@@ -2853,6 +2883,11 @@
     "name": "Ecovyst Inc.",
     "sic_description": "Chemicals & Allied Products",
     "summary": "황산 등 산업용 화학제품을 만드는 회사"
+  },
+  "1708527": {
+    "name": "ELUTIA INC.",
+    "sic_description": "Biological Products, (No Diagnostic Substances)",
+    "summary": null
   },
   "1710072": {
     "name": "Edgewise Therapeutics, Inc.",
@@ -2923,6 +2958,11 @@
     "name": "Amneal Pharmaceuticals, Inc.",
     "sic_description": "Pharmaceutical Preparations",
     "summary": "복제약과 전문의약품을 만드는 회사"
+  },
+  "1724521": {
+    "name": "Arcus Biosciences, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "1724965": {
     "name": "TALOS ENERGY INC.",
@@ -3514,6 +3554,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품을 개발하는 제약회사"
   },
+  "1831097": {
+    "name": "agilon health, inc.",
+    "sic_description": "Services-Misc Health & Allied Services, NEC",
+    "summary": null
+  },
   "1832038": {
     "name": "Invivyd, Inc.",
     "sic_description": "Biological Products, (No Diagnostic Substances)",
@@ -4063,6 +4108,11 @@
     "name": "Silynxcom Ltd.",
     "sic_description": "Household Audio & Video Equipment",
     "summary": "음향·영상 기기를 만드는 회사"
+  },
+  "1978954": {
+    "name": "BBB FOODS INC",
+    "sic_description": "Retail-Grocery Stores",
+    "summary": null
   },
   "1979330": {
     "name": "NB Bancorp, Inc.",
@@ -4669,6 +4719,11 @@
     "sic_description": "Machine Tools, Metal Cutting Types",
     "summary": "금속 절삭 공구를 만드는 회사"
   },
+  "55529": {
+    "name": "KEWAUNEE SCIENTIFIC CORP /DE/",
+    "sic_description": "Laboratory Apparatus & Furniture",
+    "summary": null
+  },
   "56873": {
     "name": "KROGER CO",
     "sic_description": "Retail-Grocery Stores",
@@ -5044,6 +5099,11 @@
     "sic_description": "Plastics Products, NEC",
     "summary": "생활용품을 만드는 회사"
   },
+  "814547": {
+    "name": "FAIR ISAAC CORP",
+    "sic_description": "Services-Business Services, NEC",
+    "summary": null
+  },
   "815556": {
     "name": "FASTENAL CO",
     "sic_description": "Retail-Building Materials, Hardware, Garden Supply",
@@ -5078,6 +5138,11 @@
     "name": "PAR PACIFIC HOLDINGS, INC.",
     "sic_description": "Crude Petroleum & Natural Gas",
     "summary": "원유를 정제하고 연료를 공급하는 회사"
+  },
+  "822818": {
+    "name": "CLEAN HARBORS INC",
+    "sic_description": "Hazardous Waste Management",
+    "summary": null
   },
   "825542": {
     "name": "SCOTTS MIRACLE-GRO CO",
@@ -5349,6 +5414,11 @@
     "sic_description": "Retail-Auto & Home Supply Stores",
     "summary": "자동차 부품을 파는 소매 회사"
   },
+  "898293": {
+    "name": "JABIL INC",
+    "sic_description": "Printed Circuit Boards",
+    "summary": null
+  },
   "906107": {
     "name": "VIVMARK RESIDENTIAL",
     "sic_description": "Real Estate Investment Trusts",
@@ -5363,6 +5433,11 @@
     "name": "BORGWARNER INC",
     "sic_description": "Motor Vehicle Parts & Accessories",
     "summary": "자동차 부품을 만드는 회사"
+  },
+  "908311": {
+    "name": "Creative Media & Community Trust Corp",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
   },
   "909832": {
     "name": "COSTCO WHOLESALE CORP /NEW",
@@ -5523,6 +5598,11 @@
     "name": "RCI HOSPITALITY HOLDINGS, INC.",
     "sic_description": "Retail-Eating  Places",
     "summary": "식당·성인 유흥 시설 운영 회사"
+  },
+  "935703": {
+    "name": "DOLLAR TREE, INC.",
+    "sic_description": "Retail-Variety Stores",
+    "summary": null
   },
   "936340": {
     "name": "DTE ENERGY CO",
