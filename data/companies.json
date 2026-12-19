@@ -142,7 +142,7 @@
   "1035443": {
     "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
     "sic_description": "Real Estate Investment Trusts",
-    "summary": null
+    "summary": "생명과학 연구시설을 임대하는 부동산투자회사"
   },
   "1035983": {
     "name": "COMFORT SYSTEMS USA INC",
@@ -487,7 +487,7 @@
   "1093691": {
     "name": "PLUG POWER INC",
     "sic_description": "Electrical Industrial Apparatus",
-    "summary": null
+    "summary": "수소 연료전지 시스템을 만드는 회사"
   },
   "1094285": {
     "name": "TELEDYNE TECHNOLOGIES INC",
@@ -607,7 +607,7 @@
   "1121788": {
     "name": "GARMIN LTD",
     "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
-    "summary": null
+    "summary": "GPS 기반 기기를 만드는 회사"
   },
   "1124524": {
     "name": "Cryoport, Inc.",
@@ -697,7 +697,7 @@
   "1158324": {
     "name": "COGENT COMMUNICATIONS HOLDINGS, INC.",
     "sic_description": "Communications Services, NEC",
-    "summary": null
+    "summary": "인터넷 접속·네트워크 서비스를 제공하는 회사"
   },
   "1159036": {
     "name": "HALOZYME THERAPEUTICS, INC.",
@@ -987,7 +987,7 @@
   "1324948": {
     "name": "RBC Bearings INC",
     "sic_description": "Ball & Roller Bearings",
-    "summary": null
+    "summary": "정밀 베어링을 만드는 회사"
   },
   "1325670": {
     "name": "Primis Financial Corp.",
@@ -3122,7 +3122,7 @@
   "1781730": {
     "name": "Third Coast Bancshares, Inc.",
     "sic_description": "Savings Institutions, Not Federally Chartered",
-    "summary": null
+    "summary": "중소기업 대상 상업은행을 거느린 지주회사"
   },
   "1782170": {
     "name": "Remitly Global, Inc.",
@@ -3242,7 +3242,7 @@
   "1796280": {
     "name": "Oric Pharmaceuticals, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "암 치료제를 개발하는 회사"
   },
   "1798562": {
     "name": "TMC the metals Co Inc.",
@@ -3847,7 +3847,7 @@
   "1878313": {
     "name": "MAIA Biotechnology, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "암 치료용 면역치료제를 개발하는 회사"
   },
   "1883085": {
     "name": "Pagaya Technologies Ltd.",
@@ -3922,7 +3922,7 @@
   "1915657": {
     "name": "HF Sinclair Corp",
     "sic_description": "Pipe Lines (No Natural Gas)",
-    "summary": null
+    "summary": "원유를 정제해 석유제품을 파는 회사"
   },
   "1918102": {
     "name": "DEEP FISSION, INC.",
@@ -4137,7 +4137,7 @@
   "2004711": {
     "name": "Bending Spoons S.p.A.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": null
+    "summary": "컴퓨터 프로그래밍·데이터 처리 서비스 회사"
   },
   "2007855": {
     "name": "Venture Global, Inc.",
@@ -4292,7 +4292,7 @@
   "2084261": {
     "name": "URSB Bancorp, Inc.",
     "sic_description": "Savings Institutions, Not Federally Chartered",
-    "summary": null
+    "summary": "저축은행업을 하는 회사"
   },
   "2089975": {
     "name": "HPS Real Assets Lending Co LP",
@@ -4647,7 +4647,7 @@
   "4977": {
     "name": "AFLAC INC",
     "sic_description": "Accident & Health Insurance",
-    "summary": null
+    "summary": "상해·건강보험을 파는 회사"
   },
   "50725": {
     "name": "GRIFFON CORP",
@@ -4857,7 +4857,7 @@
   "74260": {
     "name": "OLD REPUBLIC INTERNATIONAL CORP",
     "sic_description": "Surety Insurance",
-    "summary": null
+    "summary": "보험 인수 사업을 하는 지주회사"
   },
   "744218": {
     "name": "Celldex Therapeutics, Inc.",
@@ -4927,7 +4927,7 @@
   "766011": {
     "name": "Caledonia Mining Corp Plc",
     "sic_description": "Gold and Silver Ores",
-    "summary": null
+    "summary": "금·은 광석을 캐는 회사"
   },
   "77543": {
     "name": "TUTOR PERINI CORP",
