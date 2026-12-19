@@ -75,6 +75,11 @@
     "ticker": "LFMD"
   },
   {
+    "issuer_cik": "862831",
+    "name": "FINANCIAL INSTITUTIONS INC",
+    "ticker": "FISI"
+  },
+  {
     "issuer_cik": "1336706",
     "name": "NORTHPOINTE BANCSHARES INC",
     "ticker": "NPB"
@@ -148,11 +153,6 @@
     "issuer_cik": "1639877",
     "name": "Ferroglobe PLC",
     "ticker": "GSM"
-  },
-  {
-    "issuer_cik": "862831",
-    "name": "FINANCIAL INSTITUTIONS INC",
-    "ticker": "FISI"
   },
   {
     "issuer_cik": "728387",
@@ -280,6 +280,11 @@
     "ticker": "CSQR"
   },
   {
+    "issuer_cik": "766011",
+    "name": "Caledonia Mining Corp Plc",
+    "ticker": "CMCL"
+  },
+  {
     "issuer_cik": "2080921",
     "name": "ARKO Petroleum Corp.",
     "ticker": "APC"
@@ -290,6 +295,16 @@
     "ticker": "NPCE"
   },
   {
+    "issuer_cik": "1227500",
+    "name": "EQUITY BANCSHARES INC",
+    "ticker": "EQBK"
+  },
+  {
+    "issuer_cik": "1786108",
+    "name": "Trinity Capital Inc.",
+    "ticker": "TRIN"
+  },
+  {
     "issuer_cik": "1505732",
     "name": "Bankwell Financial Group, Inc.",
     "ticker": "BWFG"
@@ -298,11 +313,6 @@
     "issuer_cik": "1289340",
     "name": "Stereotaxis, Inc.",
     "ticker": "STXS"
-  },
-  {
-    "issuer_cik": "1786108",
-    "name": "Trinity Capital Inc.",
-    "ticker": "TRIN"
   },
   {
     "issuer_cik": "1928446",
@@ -345,6 +355,11 @@
     "ticker": "DRIO"
   },
   {
+    "issuer_cik": "31107",
+    "name": "EASTERN CO",
+    "ticker": "EML"
+  },
+  {
     "issuer_cik": "726854",
     "name": "CITY HOLDING CO",
     "ticker": "CHCO"
@@ -370,14 +385,14 @@
     "ticker": "GLXY"
   },
   {
-    "issuer_cik": "1465128",
-    "name": "STARWOOD PROPERTY TRUST, INC.",
-    "ticker": "STWD"
-  },
-  {
     "issuer_cik": "1551047",
     "name": "Bluerock Private Real Estate Fund",
     "ticker": "BPRE"
+  },
+  {
+    "issuer_cik": "1465128",
+    "name": "STARWOOD PROPERTY TRUST, INC.",
+    "ticker": "STWD"
   },
   {
     "issuer_cik": "1647639",
@@ -510,14 +525,14 @@
     "ticker": "XGPU"
   },
   {
-    "issuer_cik": "1502377",
-    "name": "Contango Silver & Gold Inc.",
-    "ticker": "CTGO"
-  },
-  {
     "issuer_cik": "40417",
     "name": "GENERAL AMERICAN INVESTORS CO INC",
     "ticker": "GAM"
+  },
+  {
+    "issuer_cik": "1502377",
+    "name": "Contango Silver & Gold Inc.",
+    "ticker": "CTGO"
   },
   {
     "issuer_cik": "826675",
@@ -545,6 +560,11 @@
     "ticker": "PED"
   },
   {
+    "issuer_cik": "2084261",
+    "name": "URSB Bancorp, Inc.",
+    "ticker": "URSB"
+  },
+  {
     "issuer_cik": "55242",
     "name": "KENNAMETAL INC",
     "ticker": "KMT"
@@ -553,6 +573,16 @@
     "issuer_cik": "1964333",
     "name": "Burke & Herbert Financial Services Corp.",
     "ticker": "BHRB"
+  },
+  {
+    "issuer_cik": "1801834",
+    "name": "PRF Technologies Ltd.",
+    "ticker": "PRFX"
+  },
+  {
+    "issuer_cik": "1878313",
+    "name": "MAIA Biotechnology, Inc.",
+    "ticker": "MAIA"
   },
   {
     "issuer_cik": "1420800",
@@ -565,11 +595,6 @@
     "ticker": "TLSI"
   },
   {
-    "issuer_cik": "1801834",
-    "name": "PRF Technologies Ltd.",
-    "ticker": "PRFX"
-  },
-  {
     "issuer_cik": "1004702",
     "name": "OCEANFIRST FINANCIAL CORP",
     "ticker": "OCFC"
@@ -578,11 +603,6 @@
     "issuer_cik": "1746109",
     "name": "Bank First Corp",
     "ticker": "BFC"
-  },
-  {
-    "issuer_cik": "1227500",
-    "name": "EQUITY BANCSHARES INC",
-    "ticker": "EQBK"
   },
   {
     "issuer_cik": "1334933",
@@ -608,6 +628,11 @@
     "issuer_cik": "929351",
     "name": "STARZ ENTERTAINMENT CORP /CN/",
     "ticker": "STRZ"
+  },
+  {
+    "issuer_cik": "1781730",
+    "name": "Third Coast Bancshares, Inc.",
+    "ticker": "TCBX"
   },
   {
     "issuer_cik": "1779128",

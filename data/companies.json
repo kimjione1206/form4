@@ -139,6 +139,11 @@
     "sic_description": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
     "summary": "수술 로봇을 만드는 회사"
   },
+  "1035443": {
+    "name": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
+  },
   "1035983": {
     "name": "COMFORT SYSTEMS USA INC",
     "sic_description": "Electrical Work",
@@ -479,6 +484,11 @@
     "sic_description": "State Commercial Banks",
     "summary": "지역 은행"
   },
+  "1093691": {
+    "name": "PLUG POWER INC",
+    "sic_description": "Electrical Industrial Apparatus",
+    "summary": null
+  },
   "1094285": {
     "name": "TELEDYNE TECHNOLOGIES INC",
     "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
@@ -594,6 +604,11 @@
     "sic_description": "Security & Commodity Brokers, Dealers, Exchanges & Services",
     "summary": "증권 거래소와 금융 기술을 운영하는 회사"
   },
+  "1121788": {
+    "name": "GARMIN LTD",
+    "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
+    "summary": null
+  },
   "1124524": {
     "name": "Cryoport, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -678,6 +693,11 @@
     "name": "COMSCORE, INC.",
     "sic_description": "Services-Business Services, NEC",
     "summary": "시청 데이터 측정·분석 회사"
+  },
+  "1158324": {
+    "name": "COGENT COMMUNICATIONS HOLDINGS, INC.",
+    "sic_description": "Communications Services, NEC",
+    "summary": null
   },
   "1159036": {
     "name": "HALOZYME THERAPEUTICS, INC.",
@@ -963,6 +983,11 @@
     "name": "Expedia Group, Inc.",
     "sic_description": "Transportation Services",
     "summary": "온라인 여행 예약 회사"
+  },
+  "1324948": {
+    "name": "RBC Bearings INC",
+    "sic_description": "Ball & Roller Bearings",
+    "summary": null
   },
   "1325670": {
     "name": "Primis Financial Corp.",
@@ -2779,6 +2804,11 @@
     "sic_description": "Surgical & Medical Instruments & Apparatus",
     "summary": "어깨 수술용 임플란트를 만드는 의료기기 회사"
   },
+  "1699963": {
+    "name": "Neutron Holdings, Inc.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1702750": {
     "name": "BYLINE BANCORP, INC.",
     "sic_description": "State Commercial Banks",
@@ -3089,6 +3119,11 @@
     "sic_description": "Transportation Services",
     "summary": "장기 이식용 운송·의료 서비스 회사"
   },
+  "1781730": {
+    "name": "Third Coast Bancshares, Inc.",
+    "sic_description": "Savings Institutions, Not Federally Chartered",
+    "summary": null
+  },
   "1782170": {
     "name": "Remitly Global, Inc.",
     "sic_description": "Services-Business Services, NEC",
@@ -3203,6 +3238,11 @@
     "name": "Chime Financial, Inc.",
     "sic_description": "Finance Services",
     "summary": "모바일 금융 서비스 회사"
+  },
+  "1796280": {
+    "name": "Oric Pharmaceuticals, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "1798562": {
     "name": "TMC the metals Co Inc.",
@@ -3804,6 +3844,11 @@
     "sic_description": "Surgical & Medical Instruments & Apparatus",
     "summary": "웨어러블 의료기기를 만드는 회사"
   },
+  "1878313": {
+    "name": "MAIA Biotechnology, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1883085": {
     "name": "Pagaya Technologies Ltd.",
     "sic_description": "Finance Services",
@@ -3873,6 +3918,11 @@
     "name": "Public Policy Holding Company, Inc.",
     "sic_description": "Services-Management Consulting Services",
     "summary": "정부 관계·홍보 컨설팅 회사"
+  },
+  "1915657": {
+    "name": "HF Sinclair Corp",
+    "sic_description": "Pipe Lines (No Natural Gas)",
+    "summary": null
   },
   "1918102": {
     "name": "DEEP FISSION, INC.",
@@ -4084,6 +4134,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "의약품 회사"
   },
+  "2004711": {
+    "name": "Bending Spoons S.p.A.",
+    "sic_description": "Services-Computer Programming, Data Processing, Etc.",
+    "summary": null
+  },
   "2007855": {
     "name": "Venture Global, Inc.",
     "sic_description": "Natural Gas Distribution",
@@ -4233,6 +4288,11 @@
     "name": "QumulusAI, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
     "summary": "컴퓨터 데이터 처리 서비스 회사"
+  },
+  "2084261": {
+    "name": "URSB Bancorp, Inc.",
+    "sic_description": "Savings Institutions, Not Federally Chartered",
+    "summary": null
   },
   "2089975": {
     "name": "HPS Real Assets Lending Co LP",
@@ -4584,6 +4644,11 @@
     "sic_description": "Finance Services",
     "summary": "신용카드와 결제 서비스를 제공하는 회사"
   },
+  "4977": {
+    "name": "AFLAC INC",
+    "sic_description": "Accident & Health Insurance",
+    "summary": null
+  },
   "50725": {
     "name": "GRIFFON CORP",
     "sic_description": "Metal Doors, Sash, Frames, Moldings & Trim",
@@ -4789,6 +4854,11 @@
     "sic_description": "Miscellaneous Manufacturing Industries",
     "summary": null
   },
+  "74260": {
+    "name": "OLD REPUBLIC INTERNATIONAL CORP",
+    "sic_description": "Surety Insurance",
+    "summary": null
+  },
   "744218": {
     "name": "Celldex Therapeutics, Inc.",
     "sic_description": "In Vitro & In Vivo Diagnostic Substances",
@@ -4853,6 +4923,11 @@
     "name": "CLEVELAND-CLIFFS INC.",
     "sic_description": "Metal Mining",
     "summary": "철강을 만드는 회사"
+  },
+  "766011": {
+    "name": "Caledonia Mining Corp Plc",
+    "sic_description": "Gold and Silver Ores",
+    "summary": null
   },
   "77543": {
     "name": "TUTOR PERINI CORP",
