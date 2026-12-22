@@ -25,11 +25,6 @@
     "ticker": "BBT"
   },
   {
-    "issuer_cik": "2012593",
-    "name": "Rapport Therapeutics, Inc.",
-    "ticker": "RAPP"
-  },
-  {
     "issuer_cik": "2094433",
     "name": "Suncrete, Inc.",
     "ticker": "RMIX"
@@ -48,6 +43,11 @@
     "issuer_cik": "1374690",
     "name": "Larimar Therapeutics, Inc.",
     "ticker": "LRMR"
+  },
+  {
+    "issuer_cik": "2012593",
+    "name": "Rapport Therapeutics, Inc.",
+    "ticker": "RAPP"
   },
   {
     "issuer_cik": "2080126",
@@ -198,11 +198,6 @@
     "issuer_cik": "1803914",
     "name": "Playboy, Inc.",
     "ticker": "PLBY"
-  },
-  {
-    "issuer_cik": "1468327",
-    "name": "Rent the Runway, Inc.",
-    "ticker": "RENT"
   },
   {
     "issuer_cik": "764065",
@@ -388,11 +383,6 @@
     "issuer_cik": "1859392",
     "name": "Galaxy Digital Inc.",
     "ticker": "GLXY"
-  },
-  {
-    "issuer_cik": "1551047",
-    "name": "Bluerock Private Real Estate Fund",
-    "ticker": "BPRE"
   },
   {
     "issuer_cik": "1465128",
@@ -693,11 +683,6 @@
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
-  },
-  {
-    "issuer_cik": "1339688",
-    "name": "Lion Copper Corp.",
-    "ticker": "LCGMD"
   },
   {
     "issuer_cik": "1449794",

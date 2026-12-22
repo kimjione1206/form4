@@ -1,11 +1,6 @@
 {
   "companies": [
     {
-      "cik": "1551047",
-      "name": "Bluerock Private Real Estate Fund",
-      "sic_description": ""
-    },
-    {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
       "sic_description": ""
@@ -24,11 +19,6 @@
       "cik": "1639920",
       "name": "Spotify Technology S.A.",
       "sic_description": "Radio Broadcasting Stations"
-    },
-    {
-      "cik": "1699963",
-      "name": "Neutron Holdings, Inc.",
-      "sic_description": "Services-Prepackaged Software"
     }
   ],
   "industries": [],

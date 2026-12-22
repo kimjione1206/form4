@@ -220,11 +220,6 @@
     "ticker": "NET"
   },
   {
-    "issuer_cik": "86312",
-    "name": "TRAVELERS COMPANIES, INC.",
-    "ticker": "TRV"
-  },
-  {
     "issuer_cik": "858877",
     "name": "CISCO SYSTEMS, INC.",
     "ticker": "CSCO"
@@ -413,6 +408,11 @@
     "issuer_cik": "1851112",
     "name": "RISKIFIED LTD.",
     "ticker": "RSKD"
+  },
+  {
+    "issuer_cik": "86312",
+    "name": "TRAVELERS COMPANIES, INC.",
+    "ticker": "TRV"
   },
   {
     "issuer_cik": "818686",
@@ -620,11 +620,6 @@
     "ticker": "BBNX"
   },
   {
-    "issuer_cik": "1764013",
-    "name": "Immunovant, Inc.",
-    "ticker": "IMVT"
-  },
-  {
     "issuer_cik": "1127537",
     "name": "Pulmonx Corp",
     "ticker": "LUNG"
@@ -785,11 +780,6 @@
     "ticker": "H"
   },
   {
-    "issuer_cik": "1100682",
-    "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-    "ticker": "CRL"
-  },
-  {
     "issuer_cik": "1378789",
     "name": "AerCap Holdings N.V.",
     "ticker": "AER"
@@ -885,11 +875,6 @@
     "ticker": "NFLX"
   },
   {
-    "issuer_cik": "1761312",
-    "name": "Palomar Holdings, Inc.",
-    "ticker": "PLMR"
-  },
-  {
     "issuer_cik": "1650164",
     "name": "Toast, Inc.",
     "ticker": "TOST"
@@ -913,6 +898,11 @@
     "issuer_cik": "2071778",
     "name": "Fermi Inc.",
     "ticker": "FRMI"
+  },
+  {
+    "issuer_cik": "1761312",
+    "name": "Palomar Holdings, Inc.",
+    "ticker": "PLMR"
   },
   {
     "issuer_cik": "1640428",
@@ -1008,6 +998,11 @@
     "issuer_cik": "1013857",
     "name": "PEGASYSTEMS INC",
     "ticker": "PEGA"
+  },
+  {
+    "issuer_cik": "1764013",
+    "name": "Immunovant, Inc.",
+    "ticker": "IMVT"
   },
   {
     "issuer_cik": "1703647",
@@ -1190,11 +1185,6 @@
     "ticker": "MAX"
   },
   {
-    "issuer_cik": "1783879",
-    "name": "Robinhood Markets, Inc.",
-    "ticker": "HOOD"
-  },
-  {
     "issuer_cik": "313616",
     "name": "DANAHER CORP /DE/",
     "ticker": "DHR"
@@ -1208,6 +1198,11 @@
     "issuer_cik": "1835963",
     "name": "Global-E Online Ltd.",
     "ticker": "GLBE"
+  },
+  {
+    "issuer_cik": "1100682",
+    "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+    "ticker": "CRL"
   },
   {
     "issuer_cik": "1710340",
@@ -1243,6 +1238,11 @@
     "issuer_cik": "27904",
     "name": "DELTA AIR LINES, INC.",
     "ticker": "DAL"
+  },
+  {
+    "issuer_cik": "1783879",
+    "name": "Robinhood Markets, Inc.",
+    "ticker": "HOOD"
   },
   {
     "issuer_cik": "1297989",
@@ -1295,19 +1295,9 @@
     "ticker": "STE"
   },
   {
-    "issuer_cik": "1585521",
-    "name": "Zoom Communications, Inc.",
-    "ticker": "ZM"
-  },
-  {
     "issuer_cik": "1720116",
     "name": "Red Violet, Inc.",
     "ticker": "RDVT"
-  },
-  {
-    "issuer_cik": "1877184",
-    "name": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
-    "ticker": "KMTS"
   },
   {
     "issuer_cik": "1835830",
@@ -1383,6 +1373,11 @@
     "issuer_cik": "59558",
     "name": "LINCOLN NATIONAL CORP",
     "ticker": "LNC"
+  },
+  {
+    "issuer_cik": "1877184",
+    "name": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
+    "ticker": "KMTS"
   },
   {
     "issuer_cik": "1107843",
@@ -1540,11 +1535,6 @@
     "ticker": "RELY"
   },
   {
-    "issuer_cik": "785786",
-    "name": "PLEXUS CORP",
-    "ticker": "PLXS"
-  },
-  {
     "issuer_cik": "1023024",
     "name": "ANI PHARMACEUTICALS INC",
     "ticker": "ANIP"
@@ -1583,6 +1573,11 @@
     "issuer_cik": "1516513",
     "name": "Doximity, Inc.",
     "ticker": "DOCS"
+  },
+  {
+    "issuer_cik": "785786",
+    "name": "PLEXUS CORP",
+    "ticker": "PLXS"
   },
   {
     "issuer_cik": "1288847",
@@ -2280,14 +2275,14 @@
     "ticker": "MTG"
   },
   {
-    "issuer_cik": "97210",
-    "name": "TERADYNE, INC",
-    "ticker": "TER"
-  },
-  {
     "issuer_cik": "1078271",
     "name": "EXTREME NETWORKS INC",
     "ticker": "EXTR"
+  },
+  {
+    "issuer_cik": "97210",
+    "name": "TERADYNE, INC",
+    "ticker": "TER"
   },
   {
     "issuer_cik": "19584",
@@ -2420,11 +2415,6 @@
     "ticker": "GFF"
   },
   {
-    "issuer_cik": "1049521",
-    "name": "MERCURY SYSTEMS INC",
-    "ticker": "MRCY"
-  },
-  {
     "issuer_cik": "1635327",
     "name": "Flutter Entertainment plc",
     "ticker": "FLUT"
@@ -2443,6 +2433,11 @@
     "issuer_cik": "822818",
     "name": "CLEAN HARBORS INC",
     "ticker": "CLH"
+  },
+  {
+    "issuer_cik": "1049521",
+    "name": "MERCURY SYSTEMS INC",
+    "ticker": "MRCY"
   },
   {
     "issuer_cik": "1506307",
@@ -2625,11 +2620,6 @@
     "ticker": "KEQU"
   },
   {
-    "issuer_cik": "88941",
-    "name": "SEMTECH CORP",
-    "ticker": "SMTC"
-  },
-  {
     "issuer_cik": "1866633",
     "name": "Consensus Cloud Solutions, Inc.",
     "ticker": "CCSI"
@@ -2643,6 +2633,11 @@
     "issuer_cik": "1823608",
     "name": "Amalgamated Financial Corp.",
     "ticker": "AMAL"
+  },
+  {
+    "issuer_cik": "88941",
+    "name": "SEMTECH CORP",
+    "ticker": "SMTC"
   },
   {
     "issuer_cik": "825542",
@@ -2695,11 +2690,6 @@
     "ticker": "SGHT"
   },
   {
-    "issuer_cik": "1345016",
-    "name": "YELP INC",
-    "ticker": "YELP"
-  },
-  {
     "issuer_cik": "1854587",
     "name": "Cellebrite DI Ltd.",
     "ticker": "CLBT"
@@ -2723,6 +2713,11 @@
     "issuer_cik": "1841925",
     "name": "indie Semiconductor, Inc.",
     "ticker": "INDI"
+  },
+  {
+    "issuer_cik": "1345016",
+    "name": "YELP INC",
+    "ticker": "YELP"
   },
   {
     "issuer_cik": "1810019",
