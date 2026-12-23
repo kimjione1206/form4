@@ -10,6 +10,11 @@
     "ticker": "UPBD"
   },
   {
+    "issuer_cik": "1108134",
+    "name": "Beacon Financial Corp",
+    "ticker": "BBT"
+  },
+  {
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
@@ -18,11 +23,6 @@
     "issuer_cik": "1526113",
     "name": "Global Net Lease, Inc.",
     "ticker": "GNL"
-  },
-  {
-    "issuer_cik": "1108134",
-    "name": "Beacon Financial Corp",
-    "ticker": "BBT"
   },
   {
     "issuer_cik": "2094433",
@@ -43,11 +43,6 @@
     "issuer_cik": "1374690",
     "name": "Larimar Therapeutics, Inc.",
     "ticker": "LRMR"
-  },
-  {
-    "issuer_cik": "2012593",
-    "name": "Rapport Therapeutics, Inc.",
-    "ticker": "RAPP"
   },
   {
     "issuer_cik": "2080126",
@@ -105,6 +100,11 @@
     "ticker": "SEI"
   },
   {
+    "issuer_cik": "1530804",
+    "name": "Tronox Holdings plc",
+    "ticker": "TROX"
+  },
+  {
     "issuer_cik": "1337298",
     "name": "FutureFuel Corp.",
     "ticker": "FF"
@@ -138,11 +138,6 @@
     "issuer_cik": "1318484",
     "name": "Citi Trends Inc",
     "ticker": "CTRN"
-  },
-  {
-    "issuer_cik": "1530804",
-    "name": "Tronox Holdings plc",
-    "ticker": "TROX"
   },
   {
     "issuer_cik": "1766478",
@@ -198,11 +193,6 @@
     "issuer_cik": "1803914",
     "name": "Playboy, Inc.",
     "ticker": "PLBY"
-  },
-  {
-    "issuer_cik": "764065",
-    "name": "CLEVELAND-CLIFFS INC.",
-    "ticker": "CLF"
   },
   {
     "issuer_cik": "1798562",
@@ -300,6 +290,11 @@
     "ticker": "NPCE"
   },
   {
+    "issuer_cik": "1334933",
+    "name": "URANIUM ENERGY CORP",
+    "ticker": "UEC"
+  },
+  {
     "issuer_cik": "1786108",
     "name": "Trinity Capital Inc.",
     "ticker": "TRIN"
@@ -390,6 +385,11 @@
     "ticker": "STWD"
   },
   {
+    "issuer_cik": "849395",
+    "name": "CRH PUBLIC LTD CO",
+    "ticker": "CRH"
+  },
+  {
     "issuer_cik": "1647639",
     "name": "Upstart Holdings, Inc.",
     "ticker": "UPST"
@@ -403,6 +403,11 @@
     "issuer_cik": "1980088",
     "name": "MACH NATURAL RESOURCES LP",
     "ticker": "MNR"
+  },
+  {
+    "issuer_cik": "764065",
+    "name": "CLEVELAND-CLIFFS INC.",
+    "ticker": "CLF"
   },
   {
     "issuer_cik": "1116942",
@@ -600,11 +605,6 @@
     "ticker": "BFC"
   },
   {
-    "issuer_cik": "1334933",
-    "name": "URANIUM ENERGY CORP",
-    "ticker": "UEC"
-  },
-  {
     "issuer_cik": "1547546",
     "name": "Lument Finance Trust, Inc.",
     "ticker": "LFT"
@@ -623,6 +623,11 @@
     "issuer_cik": "929351",
     "name": "STARZ ENTERTAINMENT CORP /CN/",
     "ticker": "STRZ"
+  },
+  {
+    "issuer_cik": "1979330",
+    "name": "NB Bancorp, Inc.",
+    "ticker": "NBBK"
   },
   {
     "issuer_cik": "1781730",
@@ -645,11 +650,6 @@
     "ticker": "KEEL"
   },
   {
-    "issuer_cik": "1979330",
-    "name": "NB Bancorp, Inc.",
-    "ticker": "NBBK"
-  },
-  {
     "issuer_cik": "1828536",
     "name": "Energy Vault Holdings, Inc.",
     "ticker": "NRGV"
@@ -663,6 +663,11 @@
     "issuer_cik": "1325670",
     "name": "Primis Financial Corp.",
     "ticker": "FRST"
+  },
+  {
+    "issuer_cik": "908311",
+    "name": "Creative Media & Community Trust Corp",
+    "ticker": "CMCT"
   },
   {
     "issuer_cik": "1460329",
@@ -705,8 +710,8 @@
     "ticker": "PHIO"
   },
   {
-    "issuer_cik": "908311",
-    "name": "Creative Media & Community Trust Corp",
-    "ticker": "CMCT"
+    "issuer_cik": "1156041",
+    "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+    "ticker": "AGIG"
   }
 ]

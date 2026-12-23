@@ -679,6 +679,11 @@
     "sic_description": "Investment Advice",
     "summary": "뮤추얼 펀드 운용 회사"
   },
+  "1156041": {
+    "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+    "sic_description": "Crude Petroleum & Natural Gas",
+    "summary": null
+  },
   "1156375": {
     "name": "CME GROUP INC.",
     "sic_description": "Security & Commodity Brokers, Dealers, Exchanges & Services",
@@ -1008,6 +1013,11 @@
     "name": "GameStop Corp.",
     "sic_description": "Retail-Computer & Computer Software Stores",
     "summary": "게임·수집품 소매 회사"
+  },
+  "1326732": {
+    "name": "Xencor Inc",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "1326801": {
     "name": "Meta Platforms, Inc.",
@@ -3114,6 +3124,11 @@
     "sic_description": "Real Estate",
     "summary": "주택담보대출 관련 자산에 투자하는 부동산 금융 회사"
   },
+  "1766502": {
+    "name": "Chewy, Inc.",
+    "sic_description": "Retail-Catalog & Mail-Order Houses",
+    "summary": null
+  },
   "1767042": {
     "name": "Kodiak Gas Services, Inc.",
     "sic_description": "Natural Gas Transmission",
@@ -3237,6 +3252,11 @@
   "1791145": {
     "name": "GBank Financial Holdings Inc.",
     "sic_description": "State Commercial Banks",
+    "summary": null
+  },
+  "1791706": {
+    "name": "Li Auto Inc.",
+    "sic_description": "Motor Vehicles & Passenger Car Bodies",
     "summary": null
   },
   "1792789": {
@@ -3778,6 +3798,11 @@
     "name": "EverCommerce Inc.",
     "sic_description": "Services-Prepackaged Software",
     "summary": "서비스업 사업자용 클라우드 소프트웨어 회사"
+  },
+  "1853717": {
+    "name": "Atour Lifestyle Holdings Ltd",
+    "sic_description": "Hotels & Motels",
+    "summary": null
   },
   "1853868": {
     "name": "Fervo Energy Co",
@@ -4374,6 +4399,11 @@
     "sic_description": "Services-Business Services, NEC",
     "summary": "기업 대상 서비스를 하는 회사"
   },
+  "2101698": {
+    "name": "Elmet Group Co.",
+    "sic_description": "Miscellaneous Fabricated Metal Products",
+    "summary": null
+  },
   "2105139": {
     "name": "ADI GLOBAL DISTRIBUTION INC.",
     "sic_description": "Wholesale-Hardware",
@@ -4869,6 +4899,11 @@
     "sic_description": "National Commercial Banks",
     "summary": "웨스트버지니아의 지역 은행 지주회사"
   },
+  "726958": {
+    "name": "CASEYS GENERAL STORES INC",
+    "sic_description": "Retail-Auto Dealers & Gasoline Stations",
+    "summary": null
+  },
   "72741": {
     "name": "EVERSOURCE ENERGY",
     "sic_description": "Electric Services",
@@ -5179,6 +5214,11 @@
     "sic_description": "Services-Business Services, NEC",
     "summary": "자산 경매·중개 서비스 회사"
   },
+  "849395": {
+    "name": "CRH PUBLIC LTD CO",
+    "sic_description": "Cement, Hydraulic",
+    "summary": null
+  },
   "849399": {
     "name": "Gen Digital Inc.",
     "sic_description": "Services-Prepackaged Software",
@@ -5298,6 +5338,11 @@
     "name": "INCYTE CORP",
     "sic_description": "Services-Commercial Physical & Biological Research",
     "summary": "신약을 연구·개발하는 제약 회사"
+  },
+  "879407": {
+    "name": "ARROWHEAD PHARMACEUTICALS, INC.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "88000": {
     "name": "Horizon Kinetics Holding Corp",

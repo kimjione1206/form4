@@ -1,6 +1,11 @@
 {
   "companies": [
     {
+      "cik": "849395",
+      "name": "CRH PUBLIC LTD CO",
+      "sic_description": "Cement, Hydraulic"
+    },
+    {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
       "sic_description": ""
@@ -16,12 +21,105 @@
       "sic_description": ""
     },
     {
+      "cik": "1156041",
+      "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+      "sic_description": "Crude Petroleum & Natural Gas"
+    },
+    {
+      "cik": "879407",
+      "name": "ARROWHEAD PHARMACEUTICALS, INC.",
+      "sic_description": "Pharmaceutical Preparations"
+    },
+    {
+      "cik": "726958",
+      "name": "CASEYS GENERAL STORES INC",
+      "sic_description": "Retail-Auto Dealers & Gasoline Stations"
+    },
+    {
+      "cik": "1853717",
+      "name": "Atour Lifestyle Holdings Ltd",
+      "sic_description": "Hotels & Motels"
+    },
+    {
+      "cik": "1791706",
+      "name": "Li Auto Inc.",
+      "sic_description": "Motor Vehicles & Passenger Car Bodies"
+    },
+    {
       "cik": "1639920",
       "name": "Spotify Technology S.A.",
       "sic_description": "Radio Broadcasting Stations"
+    },
+    {
+      "cik": "2101698",
+      "name": "Elmet Group Co.",
+      "sic_description": "Miscellaneous Fabricated Metal Products"
+    },
+    {
+      "cik": "1326732",
+      "name": "Xencor Inc",
+      "sic_description": "Pharmaceutical Preparations"
+    },
+    {
+      "cik": "1766502",
+      "name": "Chewy, Inc.",
+      "sic_description": "Retail-Catalog & Mail-Order Houses"
+    },
+    {
+      "cik": "1013488",
+      "name": "BJs RESTAURANTS INC",
+      "sic_description": "Retail-Eating  Places"
     }
   ],
-  "industries": [],
-  "names": [],
-  "titles": []
+  "industries": [
+    "Motor Vehicles & Passenger Car Bodies"
+  ],
+  "names": [
+    {
+      "n": "NELNET INC",
+      "t": "NNI"
+    },
+    {
+      "n": "NOV Inc.",
+      "t": "NOV"
+    },
+    {
+      "n": "Satellogic Inc.",
+      "t": "SATL"
+    },
+    {
+      "n": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+      "t": "AGIG"
+    },
+    {
+      "n": "Rezolute, Inc.",
+      "t": "RZLT"
+    },
+    {
+      "n": "iTonic Holdings Ltd",
+      "t": "ITOC"
+    },
+    {
+      "n": "Columbia Credit Income Opportunities Fund",
+      "t": "CCCZX"
+    },
+    {
+      "n": "Brainsway Ltd.",
+      "t": "BWAY"
+    }
+  ],
+  "titles": [
+    "CMO, SVP Science & Tech",
+    "Chief HR Officer",
+    "Chief Merch. Officer",
+    "Chief Merchant Officer",
+    "EVP - Talent Management",
+    "EVP, Dir Cons Lending & Pmts",
+    "Interim CEO, CFO",
+    "President, CEO and Chair of Bd",
+    "SR. VICE PRESIDENT & CSO",
+    "SVP Cust. Success/Bus. Effec.",
+    "SVP Emerging Innovations Group",
+    "SVP, Chief Procurement Officer"
+  ]
 }
