@@ -10,6 +10,11 @@
     "ticker": "UPBD"
   },
   {
+    "issuer_cik": "1526113",
+    "name": "Global Net Lease, Inc.",
+    "ticker": "GNL"
+  },
+  {
     "issuer_cik": "1108134",
     "name": "Beacon Financial Corp",
     "ticker": "BBT"
@@ -18,11 +23,6 @@
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
-  },
-  {
-    "issuer_cik": "1526113",
-    "name": "Global Net Lease, Inc.",
-    "ticker": "GNL"
   },
   {
     "issuer_cik": "2094433",
@@ -75,9 +75,9 @@
     "ticker": "FISI"
   },
   {
-    "issuer_cik": "1336706",
-    "name": "NORTHPOINTE BANCSHARES INC",
-    "ticker": "NPB"
+    "issuer_cik": "731653",
+    "name": "UNITED BANCORP INC /OH/",
+    "ticker": "UBCP"
   },
   {
     "issuer_cik": "2110117",
@@ -118,11 +118,6 @@
     "issuer_cik": "1384195",
     "name": "RING ENERGY, INC.",
     "ticker": "REI"
-  },
-  {
-    "issuer_cik": "94344",
-    "name": "STEWART INFORMATION SERVICES CORP",
-    "ticker": "STC"
   },
   {
     "issuer_cik": "1794783",
@@ -315,11 +310,6 @@
     "ticker": "GRNT"
   },
   {
-    "issuer_cik": "36029",
-    "name": "FIRST FINANCIAL BANKSHARES INC",
-    "ticker": "FFIN"
-  },
-  {
     "issuer_cik": "1633336",
     "name": "Crescent Capital BDC, Inc.",
     "ticker": "CCAP"
@@ -355,11 +345,6 @@
     "ticker": "EML"
   },
   {
-    "issuer_cik": "726854",
-    "name": "CITY HOLDING CO",
-    "ticker": "CHCO"
-  },
-  {
     "issuer_cik": "820318",
     "name": "COHERENT CORP.",
     "ticker": "COHR"
@@ -383,6 +368,11 @@
     "issuer_cik": "1465128",
     "name": "STARWOOD PROPERTY TRUST, INC.",
     "ticker": "STWD"
+  },
+  {
+    "issuer_cik": "1909747",
+    "name": "Jushi Holdings Inc.",
+    "ticker": "JUSH"
   },
   {
     "issuer_cik": "849395",
@@ -480,6 +470,11 @@
     "ticker": "BKD"
   },
   {
+    "issuer_cik": "1336706",
+    "name": "NORTHPOINTE BANCSHARES INC",
+    "ticker": "NPB"
+  },
+  {
     "issuer_cik": "1747777",
     "name": "Blue Owl Technology Finance Corp.",
     "ticker": "OTF"
@@ -510,11 +505,6 @@
     "ticker": "PICS"
   },
   {
-    "issuer_cik": "1506488",
-    "name": "NXG NextGen Infrastructure Income Fund",
-    "ticker": "NXG"
-  },
-  {
     "issuer_cik": "1755672",
     "name": "Corteva, Inc.",
     "ticker": "CTVA"
@@ -533,6 +523,16 @@
     "issuer_cik": "1502377",
     "name": "Contango Silver & Gold Inc.",
     "ticker": "CTGO"
+  },
+  {
+    "issuer_cik": "1873951",
+    "name": "Exzeo Group, Inc.",
+    "ticker": "XZO"
+  },
+  {
+    "issuer_cik": "712534",
+    "name": "FIRST MERCHANTS CORP",
+    "ticker": "FRME"
   },
   {
     "issuer_cik": "1708527",
@@ -620,9 +620,19 @@
     "ticker": "ETD"
   },
   {
+    "issuer_cik": "908311",
+    "name": "Creative Media & Community Trust Corp",
+    "ticker": "CMCT"
+  },
+  {
     "issuer_cik": "929351",
     "name": "STARZ ENTERTAINMENT CORP /CN/",
     "ticker": "STRZ"
+  },
+  {
+    "issuer_cik": "36029",
+    "name": "FIRST FINANCIAL BANKSHARES INC",
+    "ticker": "FFIN"
   },
   {
     "issuer_cik": "1979330",
@@ -663,11 +673,6 @@
     "issuer_cik": "1325670",
     "name": "Primis Financial Corp.",
     "ticker": "FRST"
-  },
-  {
-    "issuer_cik": "908311",
-    "name": "Creative Media & Community Trust Corp",
-    "ticker": "CMCT"
   },
   {
     "issuer_cik": "1460329",

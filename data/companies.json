@@ -2424,6 +2424,11 @@
     "sic_description": "Miscellaneous Electrical Machinery, Equipment & Supplies",
     "summary": "건전지·자동차용품을 만드는 회사"
   },
+  "1632970": {
+    "name": "American Healthcare REIT, Inc.",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
+  },
   "1633336": {
     "name": "Crescent Capital BDC, Inc.",
     "sic_description": "",
@@ -2613,6 +2618,11 @@
     "name": "Xometry, Inc.",
     "sic_description": "Services-Business Services, NEC",
     "summary": "맞춤 부품 제조 연결 플랫폼 회사"
+  },
+  "1657677": {
+    "name": "Parabilis Medicines, Inc.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
   },
   "1658551": {
     "name": "Amylyx Pharmaceuticals, Inc.",
@@ -3248,6 +3258,11 @@
     "name": "First Watch Restaurant Group, Inc.",
     "sic_description": "Retail-Eating  Places",
     "summary": "아침·브런치·점심 식당을 운영하는 회사"
+  },
+  "1789972": {
+    "name": "Cullinan Therapeutics, Inc.",
+    "sic_description": "Biological Products, (No Diagnostic Substances)",
+    "summary": null
   },
   "1791145": {
     "name": "GBank Financial Holdings Inc.",
@@ -3899,6 +3914,11 @@
     "sic_description": "Surgical & Medical Instruments & Apparatus",
     "summary": "당뇨 관리 의료기기 회사"
   },
+  "1873951": {
+    "name": "Exzeo Group, Inc.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
+  },
   "1876042": {
     "name": "Circle Internet Group, Inc.",
     "sic_description": "Finance Services",
@@ -3988,6 +4008,11 @@
     "name": "Public Policy Holding Company, Inc.",
     "sic_description": "Services-Management Consulting Services",
     "summary": "정부 관계·홍보 컨설팅 회사"
+  },
+  "1909747": {
+    "name": "Jushi Holdings Inc.",
+    "sic_description": "Medicinal Chemicals & Botanical Products",
+    "summary": null
   },
   "1915657": {
     "name": "HF Sinclair Corp",
@@ -4834,6 +4859,11 @@
     "sic_description": "Ophthalmic Goods",
     "summary": "콘택트렌즈·의료기기 회사"
   },
+  "712534": {
+    "name": "FIRST MERCHANTS CORP",
+    "sic_description": "National Commercial Banks",
+    "summary": null
+  },
   "712537": {
     "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
     "sic_description": "National Commercial Banks",
@@ -4922,6 +4952,11 @@
   "730464": {
     "name": "Covista Inc.",
     "sic_description": "Services-Educational Services",
+    "summary": null
+  },
+  "731653": {
+    "name": "UNITED BANCORP INC /OH/",
+    "sic_description": "State Commercial Banks",
     "summary": null
   },
   "73290": {

@@ -1,18 +1,18 @@
 {
   "companies": [
     {
-      "cik": "849395",
-      "name": "CRH PUBLIC LTD CO",
-      "sic_description": "Cement, Hydraulic"
+      "cik": "731653",
+      "name": "UNITED BANCORP INC /OH/",
+      "sic_description": "State Commercial Banks"
+    },
+    {
+      "cik": "1909747",
+      "name": "Jushi Holdings Inc.",
+      "sic_description": "Medicinal Chemicals & Botanical Products"
     },
     {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
-      "sic_description": ""
-    },
-    {
-      "cik": "1506488",
-      "name": "NXG NextGen Infrastructure Income Fund",
       "sic_description": ""
     },
     {
@@ -21,29 +21,19 @@
       "sic_description": ""
     },
     {
+      "cik": "1873951",
+      "name": "Exzeo Group, Inc.",
+      "sic_description": "Services-Prepackaged Software"
+    },
+    {
+      "cik": "712534",
+      "name": "FIRST MERCHANTS CORP",
+      "sic_description": "National Commercial Banks"
+    },
+    {
       "cik": "1156041",
       "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
       "sic_description": "Crude Petroleum & Natural Gas"
-    },
-    {
-      "cik": "879407",
-      "name": "ARROWHEAD PHARMACEUTICALS, INC.",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "726958",
-      "name": "CASEYS GENERAL STORES INC",
-      "sic_description": "Retail-Auto Dealers & Gasoline Stations"
-    },
-    {
-      "cik": "1853717",
-      "name": "Atour Lifestyle Holdings Ltd",
-      "sic_description": "Hotels & Motels"
-    },
-    {
-      "cik": "1791706",
-      "name": "Li Auto Inc.",
-      "sic_description": "Motor Vehicles & Passenger Car Bodies"
     },
     {
       "cik": "1639920",
@@ -51,75 +41,103 @@
       "sic_description": "Radio Broadcasting Stations"
     },
     {
-      "cik": "2101698",
-      "name": "Elmet Group Co.",
-      "sic_description": "Miscellaneous Fabricated Metal Products"
+      "cik": "1632970",
+      "name": "American Healthcare REIT, Inc.",
+      "sic_description": "Real Estate Investment Trusts"
     },
     {
-      "cik": "1326732",
-      "name": "Xencor Inc",
+      "cik": "1657677",
+      "name": "Parabilis Medicines, Inc.",
       "sic_description": "Pharmaceutical Preparations"
     },
     {
-      "cik": "1766502",
-      "name": "Chewy, Inc.",
-      "sic_description": "Retail-Catalog & Mail-Order Houses"
-    },
-    {
-      "cik": "1013488",
-      "name": "BJs RESTAURANTS INC",
-      "sic_description": "Retail-Eating  Places"
+      "cik": "1789972",
+      "name": "Cullinan Therapeutics, Inc.",
+      "sic_description": "Biological Products, (No Diagnostic Substances)"
     }
   ],
-  "industries": [
-    "Motor Vehicles & Passenger Car Bodies"
-  ],
+  "industries": [],
   "names": [
     {
-      "n": "NELNET INC",
-      "t": "NNI"
+      "n": "RoboStrategy, Inc.",
+      "t": "BOT"
     },
     {
-      "n": "NOV Inc.",
-      "t": "NOV"
+      "n": "AppLovin Corp",
+      "t": "APP"
     },
     {
-      "n": "Satellogic Inc.",
-      "t": "SATL"
+      "n": "FREQUENCY ELECTRONICS INC",
+      "t": "FEIM"
     },
     {
-      "n": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
-      "t": "AGIG"
+      "n": "Quantinuum Inc.",
+      "t": "QNT"
     },
     {
-      "n": "Rezolute, Inc.",
-      "t": "RZLT"
+      "n": "UNITED NATURAL FOODS INC",
+      "t": "UNFI"
     },
     {
-      "n": "iTonic Holdings Ltd",
-      "t": "ITOC"
+      "n": "ERock, Inc.",
+      "t": "EROC"
     },
     {
-      "n": "Columbia Credit Income Opportunities Fund",
-      "t": "CCCZX"
+      "n": "Exzeo Group, Inc.",
+      "t": "XZO"
     },
     {
-      "n": "Brainsway Ltd.",
-      "t": "BWAY"
+      "n": "GERMAN AMERICAN BANCORP, INC.",
+      "t": "GABC"
+    },
+    {
+      "n": "Postal Realty Trust, Inc.",
+      "t": "PSTL"
+    },
+    {
+      "n": "American Outdoor Brands, Inc.",
+      "t": "AOUT"
+    },
+    {
+      "n": "UNITED BANCORP INC /OH/",
+      "t": "UBCP"
+    },
+    {
+      "n": "Cognyte Software Ltd.",
+      "t": "CGNT"
+    },
+    {
+      "n": "BNB Standard Corp",
+      "t": "BNC"
+    },
+    {
+      "n": "Energy Services of America CORP",
+      "t": "ESOA"
+    },
+    {
+      "n": "DataMeds AI, Inc.",
+      "t": "MEDS"
+    },
+    {
+      "n": "SOLITARIO RESOURCES CORP.",
+      "t": "XPL"
+    },
+    {
+      "n": "Hagerty, Inc.",
+      "t": "HGTY"
+    },
+    {
+      "n": "Karyopharm Therapeutics Inc.",
+      "t": "KPTIQ"
     }
   ],
   "titles": [
-    "CMO, SVP Science & Tech",
-    "Chief HR Officer",
-    "Chief Merch. Officer",
-    "Chief Merchant Officer",
-    "EVP - Talent Management",
-    "EVP, Dir Cons Lending & Pmts",
-    "Interim CEO, CFO",
-    "President, CEO and Chair of Bd",
-    "SR. VICE PRESIDENT & CSO",
-    "SVP Cust. Success/Bus. Effec.",
-    "SVP Emerging Innovations Group",
-    "SVP, Chief Procurement Officer"
+    "EVP, Global Supply Chain",
+    "Interim Co-CEO",
+    "Pres, Life Sol Cust Sup & S.M.",
+    "President and Interim CEO",
+    "SVP CFO",
+    "SVP COO",
+    "Senior Vice President, BD"
   ]
 }
