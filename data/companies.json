@@ -2427,7 +2427,7 @@
   "1632970": {
     "name": "American Healthcare REIT, Inc.",
     "sic_description": "Real Estate Investment Trusts",
-    "summary": null
+    "summary": "의료·요양 시설을 보유한 리츠"
   },
   "1633336": {
     "name": "Crescent Capital BDC, Inc.",
@@ -2622,7 +2622,7 @@
   "1657677": {
     "name": "Parabilis Medicines, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": null
+    "summary": "의약품을 개발하는 회사"
   },
   "1658551": {
     "name": "Amylyx Pharmaceuticals, Inc.",
@@ -3262,7 +3262,7 @@
   "1789972": {
     "name": "Cullinan Therapeutics, Inc.",
     "sic_description": "Biological Products, (No Diagnostic Substances)",
-    "summary": null
+    "summary": "자가면역질환·암 치료제를 개발하는 회사"
   },
   "1791145": {
     "name": "GBank Financial Holdings Inc.",
@@ -3917,7 +3917,7 @@
   "1873951": {
     "name": "Exzeo Group, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": null
+    "summary": "손해보험사용 보험 소프트웨어 회사"
   },
   "1876042": {
     "name": "Circle Internet Group, Inc.",
@@ -4012,7 +4012,7 @@
   "1909747": {
     "name": "Jushi Holdings Inc.",
     "sic_description": "Medicinal Chemicals & Botanical Products",
-    "summary": null
+    "summary": "미국에서 대마를 재배·판매하는 회사"
   },
   "1915657": {
     "name": "HF Sinclair Corp",
@@ -4862,7 +4862,7 @@
   "712534": {
     "name": "FIRST MERCHANTS CORP",
     "sic_description": "National Commercial Banks",
-    "summary": null
+    "summary": "인디애나 등 중서부 은행지주회사"
   },
   "712537": {
     "name": "FIRST COMMONWEALTH FINANCIAL CORP /PA/",
@@ -4957,7 +4957,7 @@
   "731653": {
     "name": "UNITED BANCORP INC /OH/",
     "sic_description": "State Commercial Banks",
-    "summary": null
+    "summary": "오하이오 지역 은행지주회사"
   },
   "73290": {
     "name": "BIOMERICA INC",
