@@ -35,7 +35,7 @@ GitHub → Actions → backfill → Run workflow 를 두 번(각각 약 1~2시�
 
 ## 5. Claude 루틴
 1. https://claude.ai/code/routines → 새 루틴 → 이름 `form4 관리`
-2. 지시문: `ops/routine-prompt.md` 의 본문 붙여 넣기, 모델: Sonnet
+2. 지시문: `ops/routine-prompt.md` 의 본문 붙여 넣기, 모델: Sonnet 5.6(5.5는 쓰지 않는다)
 3. 저장소: kimjione1206/form4
 4. 환경: 편집 → 네트워크 접근 "사용자 지정" → 허용 도메인 `sec.gov`, `www.sec.gov`, `data.sec.gov` 추가, "기본 목록 함께 포함" 체크, 설정 스크립트 `command -v uv >/dev/null 2>&1 || pip install --quiet uv`
 5. 트리거: 예약 매일 06:37 + API 추가 → 저장 후 URL 복사, 토큰 생성 → 복사 (이 루틴이 06:38쯤 표를 올리면 사이트 갱신(daily)이 바로 이어서 시작돼요)
