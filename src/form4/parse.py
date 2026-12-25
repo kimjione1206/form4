@@ -4,20 +4,23 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import date
 
-# 시장 밖에서 산 매수: 회사에서 새 주식을 받은 것(공모·사모 등 증자)과 다른 주주·가족·신탁에게서 따로 산 것
+# 시장 밖 거래: 공모·사모 등 증자로 사거나 판 것과, 회사·다른 주주·가족·신탁과 따로 맺은 거래
 OFFERING_RE = re.compile(
-    r"public offering|private placement|underwritten|registered direct|\bIPO\b|\boffering\b"
-    r"|capital increase|subscription agreement|(securities|stock|share) purchase agreement|\bwarrants?\b"
+    r"public offering|private placement|directed share|underwrit|registered direct|\bIPO\b|\boffering\b"
+    r"|capital increase|subscription agreement|(securities|stock|share) purchase agreement"
     r"|privately[- ]negotiated (transaction|purchase|sale)|private (sale|purchase|transaction)|promissory note", re.I
 )
+WARRANT_RE = re.compile(r"\bwarrants?\b", re.I)  # 워런트와 묶어 산 주식은 회사에서 받은 것(판 것은 워런트 자체일 수 있어 안 본다)
 # 본인이 때를 골라 산 게 아닌 매수: 배당 재투자, 직원 주식 매수 제도(ESPP)·퇴직연금(401(k)), 스톡옵션 행사를 P로 적은 것
 DRIP_RE = re.compile(
     r"reinvest\w*\s+(of\s+)?(the\s+)?dividends?|dividends?\s+reinvest\w*|\bDRIP\b|dividend equivalent"
     r"|\bESPP\b|employee (stock|share) purchase plan|401\s?\(k\)|exercise of ([\w-]+ ){0,3}options?", re.I
 )
 PLAN_RE = re.compile(r"10b5-1", re.I)
-# 주식 보상(RSU 등)을 받을 때 생긴 세금을 내려고 판 매도(sell-to-cover). 예: "sold to satisfy ... tax withholding obligations"
-TAX_RE = re.compile(r"tax(es)?\s+withholding|withholding\s+tax|sell[- ]to[- ]cover", re.I)
+# 주식 보상(RSU 등)을 받을 때 생긴 세금을 내려고 판 매도(sell-to-cover). 예: "sold to satisfy ... tax withholding obligations",
+# "sold to cover taxes ... upon the vesting of restricted stock units"
+TAX_RE = re.compile(r"tax(es)?\s+withholding|withholding\s+tax|sell[- ]to[- ]cover"
+                    r"|\b(cover|satisf\w+|pay)\b[^.]{0,80}\btax\w*\b[^.]{0,120}\b(vest|settle|release)", re.I)
 RSU_RE = re.compile(r"restricted\s+stock\s+unit", re.I)
 # 신고자 이름에 이 단어가 있으면 사람이 아닌 법인(펀드·회사)으로 본다. 이름 자체는 저장하지 않는다.
 ENTITY_RE = re.compile(
@@ -125,7 +128,8 @@ def parse_form4(xml_text: str, accession: str, filed: date) -> list[dict]:
             "price": _f(tx, "transactionAmounts/transactionPricePerShare/value") or 0.0,
             "after": _f(tx, "postTransactionAmounts/sharesOwnedFollowingTransaction/value"),
             "direct": _t(tx, "ownershipNature/directOrIndirectOwnership/value") or "D",
-            "offering": any(OFFERING_RE.search(notes.get(i, "")) for i in ids),
+            "offering": any(OFFERING_RE.search(notes.get(i, "")) or (code == "P" and WARRANT_RE.search(notes.get(i, "")))
+                            for i in ids),
             "drip": any(DRIP_RE.search(notes.get(i, "")) for i in ids),
             "exercise": _t(tx, "transactionDate/value")[:10] in exercise_dates,
             "plan": any(PLAN_RE.search(notes.get(i, "")) for i in ids) if plan_by_note else doc_plan,

@@ -105,6 +105,13 @@ def test_collapsed_sale_allowlisted_ticker_keeps_high_price():
     assert row["value"] == 1_400_000.0 and "price_error" not in row
 
 
+def test_offering_sale_kept_apart_from_market_sale_within_filing():
+    ipo = make_rec("S1", code="S", date="2026-10-12", shares=100, price=20.0, after=300.0, offering=True)
+    market = make_rec("S1", code="S", date="2026-10-13", shares=10, price=22.0, after=290.0)
+    rows = sorted(store.merge([], [ipo, market]), key=lambda r: r["date"])
+    assert [(r.get("offering"), r["value"]) for r in rows] == [(True, 2_000.0), (None, 220.0)]  # 아닌 줄에는 적지 않는다
+
+
 def test_sale_split_by_plan_and_tax_within_filing():
     # 한 신고서에 세금 납부용 줄과 계획 매도 줄이 섞이면 이유별로 따로 남긴다(합쳐서 '계획 매도'로 보이지 않게).
     tax = make_rec("S1", code="S", date="2026-10-12", shares=100, price=10.0, after=300.0, tax=True)

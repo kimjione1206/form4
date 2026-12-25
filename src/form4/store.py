@@ -26,13 +26,13 @@ def bad_price(r: dict) -> bool:
 
 def _collapse_sales(records: list[dict]) -> list[dict]:
     """매도(S)는 신고서당 한 줄로 줄이고(수량·금액은 합계), 임원·이사가 낀 것만 남긴다.
-    한 신고서에 계획 매도·세금 납부용 매도가 섞이면 그 이유별로 한 줄씩 남긴다."""
+    한 신고서에 계획 매도·세금 납부용 매도·공모나 장외 매도가 섞이면 그 이유별로 한 줄씩 남긴다."""
     out, sales = [], defaultdict(list)
     for r in records:
         if r["code"] != "S":
             out.append(r)
         elif has_insider(r):
-            sales[(r["accession"], r["plan"], r.get("tax", False))].append(r)
+            sales[(r["accession"], r["plan"], r.get("tax", False), r.get("offering", False))].append(r)
     for lines in sales.values():
         last = max(enumerate(lines), key=lambda x: (x[1]["date"], x[0]))[1]  # 같은 날이면 뒤에 적힌 줄
         good = [r for r in lines if not bad_price(r)]
@@ -43,6 +43,7 @@ def _collapse_sales(records: list[dict]) -> list[dict]:
             "after": last["after"], "direct": last["direct"],
             "plan": last["plan"], "tax": last.get("tax", False),
             "exercise": any(r["exercise"] for r in lines),
+            **({"offering": True} if last.get("offering") else {}),
             **({"price_error": True} if len(good) < len(lines) else {}),
         })
     return out

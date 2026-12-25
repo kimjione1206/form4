@@ -112,10 +112,14 @@ def test_dividend_reinvestment_footnote_marked_drip():
     assert [r["drip"] for r in parse_form4(xml, "a", FILED)] == [True, False]
 
 
-def buy_with_note(note):
-    xml = form4_xml(txs=[{"code": "P", "date": "2026-09-30", "shares": 1, "price": 1, "after": 2,
+def buy_with_note(note, code="P"):
+    xml = form4_xml(txs=[{"code": code, "date": "2026-09-30", "shares": 1, "price": 1, "after": 2,
                           "footnotes": ["F1"]}], footnotes={"F1": note})
     return parse_form4(xml, "a", FILED)[0]
+
+
+def sale_with_note(note):
+    return buy_with_note(note, code="S")
 
 
 def test_purchases_made_outside_the_market_marked_offering():
@@ -131,6 +135,29 @@ def test_purchases_made_outside_the_market_marked_offering():
                  "Matched with a prior disposition in a privately negotiated exchange of Class A for Class B shares.",
                  "Purchased in an open market transaction during an open trading window."]:
         assert buy_with_note(note)["offering"] is False, note
+
+
+def test_sales_made_outside_the_market_marked_offering():
+    for note in ["Represents the sale price to the underwriters in the Issuer's initial public offering.",
+                 "The price at which the underwriter purchased the shares from the reporting persons.",
+                 "Shares sold by the Reporting Persons to the Issuer in the Directed Share Placement.",
+                 "Sold for cash in a privately negotiated transaction."]:
+        assert sale_with_note(note)["offering"] is True, note
+    for note in ["These warrants were sold in multiple transactions.",  # 워런트는 묶어 '산' 매수에서만 뜻이 있다
+                 "Sold in a broker-arranged block trade transaction."]:
+        assert sale_with_note(note)["offering"] is False, note
+
+
+def test_sales_to_pay_tax_on_vesting_marked_tax():
+    for note in ["Shares sold to cover tax obligations in connection with the vesting of Restricted Stock Units.",
+                 "Sold to satisfy the reporting person's tax obligations arising from the vesting of restricted shares.",
+                 "Shares sold to pay taxes due upon the release and settlement of the RSUs.",
+                 "Sold in satisfaction of the tax liability in connection with the settlement of the award."]:
+        assert sale_with_note(note)["tax"] is True, note
+    for note in ["The shares were sold for personal tax planning purposes.",
+                 "Directors use trading plans for reasons such as satisfying vesting-related income tax requirements.",
+                 "Sold to satisfy tax obligations. Unvested units remain outstanding."]:
+        assert sale_with_note(note)["tax"] is False, note
 
 
 def test_automatic_purchases_and_option_exercise_marked_drip():
