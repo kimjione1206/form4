@@ -450,9 +450,11 @@ def test_sitemap_and_robots(tmp_path):
     xml = (tmp_path / "sitemap.xml").read_text()
     assert xml.startswith('<?xml version="1.0" encoding="UTF-8"?>')
     assert '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' in xml
-    locs = re.findall(r"<url><loc>([^<]+)</loc><lastmod>2026-10-02</lastmod></url>", xml)
-    assert locs == [SITE + "/", SITE + "/sell/", SITE + "/criteria/", SITE + "/privacy/", SITE + "/companies/",
-                    SITE + "/week/", SITE + "/c/EXM/", SITE + "/c/TWO/"]
+    # 바뀐 날은 정말 바뀐 날만: 회사는 마지막 접수일, 날마다 바뀌지 않는 쪽은 적지 않는다
+    assert re.findall(r"<url><loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?</url>", xml) == [
+        (SITE + "/", "2026-10-02"), (SITE + "/sell/", "2026-10-02"), (SITE + "/companies/", "2026-10-02"),
+        (SITE + "/criteria/", ""), (SITE + "/privacy/", ""), (SITE + "/week/", ""),
+        (SITE + "/c/EXM/", "2026-10-01"), (SITE + "/c/TWO/", "2026-10-01")]
     assert xml.count("<url>") == 8
     assert (tmp_path / "robots.txt").read_text() == (
         "User-agent: *\nAllow: /\nSitemap: https://form4.jmheo.com/sitemap.xml\n")
@@ -1406,14 +1408,14 @@ def test_companies_page_links_every_company_page(tmp_path):
 
 
 def test_related_companies_with_same_last_trade_date(tmp_path):
-    a = result(ticker="AAA", slug="AAA", last_date="2026-09-29")
-    b = result(issuer_cik="901", name="BEE CO", ticker="BBB", slug="BBB", qualified=False, people=2,
-               last_date="2026-09-29")
+    a = result(ticker="AAA", slug="AAA")  # 9/29 매수
+    b = result(issuer_cik="901", name="BEE CO", ticker="BBB", slug="BBB", qualified=False, people=2)
+    # 1만 달러가 안 되는 매도만 있어 목록 계산에는 안 들어가는 회사도 기록에 보이는 날로 잇는다
     seller = result(issuer_cik="902", name="SEA CO", ticker="CCC", slug="CCC", qualified=False, people=0,
-                    total_usd=0.0, rows=[], top=None, last_date=None, sale_people=1, sale_usd=20_000.0,
-                    sale_rows=[SELL], sell_last_date="2026-09-29")
+                    total_usd=0.0, rows=[], top=None, last_date=None, sale_people=1, sale_usd=2_000.0,
+                    sale_rows=[{**SELL, "date": "2026-09-29", "value": 2_000.0}])
     other = result(issuer_cik="903", name="DEE CO", ticker="DDD", slug="DDD", qualified=False,
-                   last_date="2026-09-20")
+                   rows=[{**a["rows"][0], "date": "2026-09-20"}])
     render_site([a, b, seller, other], {"count": 1, "new": [], "dropped": [], "top": a}, META, {}, tmp_path,
                 {"BBB": "비비"})
     page = (tmp_path / "c" / "AAA" / "index.html").read_text()

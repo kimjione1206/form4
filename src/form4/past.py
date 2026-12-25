@@ -1,15 +1,14 @@
 """한 번이라도 만든 회사 페이지 기록(data/past_pages.json). 60일 안에 거래가 끊겨도 페이지 주소를 지우지 않으려고 쓴다."""
 
-from form4.rank import clean_ticker
+from form4.rank import clean_ticker, last_trade
 
 
 def remember(past: dict, profiles: list[dict]) -> dict:
-    """지금 페이지가 있는 회사를 기록에 더한다. last = 페이지에 보인 마지막 거래일(매수·매도 중 늦은 날).
+    """지금 페이지가 있는 회사를 기록에 더한다. last = 페이지에 보인 마지막 거래일.
     종목 코드가 바뀌어 주소가 달라진 회사는 옛 주소에 to = 지금 주소를 적는다."""
     out = dict(past)
     for c in profiles:
-        out[c["slug"]] = {"t": c["ticker"], "n": c["name"], "cik": c["issuer_cik"],
-                          "last": max(filter(None, [c["last_date"], c["sell_last_date"]]), default=None)}
+        out[c["slug"]] = {"t": c["ticker"], "n": c["name"], "cik": c["issuer_cik"], "last": last_trade(c)}
     now = {c["issuer_cik"]: c["slug"] for c in profiles}
     for slug, e in out.items():
         if now.get(e["cik"], slug) != slug:

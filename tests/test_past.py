@@ -3,7 +3,7 @@ from form4.past import gone, moved, remember
 
 def profile(slug, ticker=None, cik="900", name="EXAMPLE CORP", last="2026-09-29", sell_last=None):
     return {"slug": slug, "ticker": ticker or slug, "issuer_cik": cik, "name": name,
-            "last_date": last, "sell_last_date": sell_last}
+            "rows": [{"date": last}] if last else [], "sale_rows": [{"date": sell_last}] if sell_last else []}
 
 
 def test_remember_keeps_every_page_with_latest_trade_date():

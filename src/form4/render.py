@@ -14,6 +14,7 @@ from jinja2 import Environment, PackageLoader, select_autoescape
 
 from form4 import config, weekly
 from form4.briefing import recent
+from form4.rank import last_trade
 from form4.tables import company_line, korean_name
 
 TAG_RE = re.compile(r"<[^>]+>")
@@ -254,7 +255,7 @@ def related(profiles: list[dict], limit: int = 5) -> dict[str, list[dict]]:
     상위 몇 곳에만 링크가 몰리지 않고 같은 날 회사가 모두 서로 이어지게 하려는 것."""
     by_day: dict[str, list[dict]] = {}
     for c in profiles:
-        day = max(filter(None, [c["last_date"], c["sell_last_date"]]), default=None)
+        day = last_trade(c)
         if day:
             by_day.setdefault(day, []).append(c)
     for cs in by_day.values():
@@ -286,10 +287,14 @@ def feed(weeks: list[dict]) -> str:
 
 
 def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = (), weeks: list[dict] = ()) -> str:
-    paths = (["/", "/sell/", "/criteria/", "/privacy/", "/companies/", "/week/"]
-             + [f"/c/{c['slug']}/" for c in profiles]
-             + [f"/c/{g['slug']}/" for g in gone] + [f"/week/{weekly.slug(w)}/" for w in weeks])
-    urls = "".join(f"<url><loc>{config.SITE_URL}{p}</loc><lastmod>{as_of}</lastmod></url>\n" for p in paths)
+    """바뀐 날(lastmod)은 검색엔진이 다시 읽을 쪽을 고르게 정말 바뀐 날만 적는다(회사는 마지막 접수일). 모르면 비운다."""
+    pages = [("/", as_of), ("/sell/", as_of), ("/companies/", as_of), ("/criteria/", None), ("/privacy/", None),
+             ("/week/", weeks[0]["end"] if weeks else None)]
+    pages += [(f"/c/{c['slug']}/", max((r["filed"] for r in c["rows"] + c["sale_rows"]), default=None))
+              for c in profiles]
+    pages += [(f"/c/{g['slug']}/", None) for g in gone] + [(f"/week/{weekly.slug(w)}/", w["end"]) for w in weeks]
+    urls = "".join(f"<url><loc>{config.SITE_URL}{p}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n"
+                   for p, d in pages)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
 

@@ -315,6 +315,11 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
     }
 
 
+def last_trade(c: dict) -> str | None:
+    """회사 페이지의 매수·매도 기록에 보이는 마지막 거래일."""
+    return max((r["date"] for r in c["rows"] + c["sale_rows"]), default=None)
+
+
 def profiles(records: list[dict], as_of: date, titles: dict[str, str]) -> list[dict]:
     """임원·이사 거래가 있는 모든 회사. 조건 충족 회사가 먼저 와서 지금 목록의 주소(slug)가 그대로다."""
     start = (as_of - timedelta(days=config.WINDOW_DAYS - 1)).isoformat()
