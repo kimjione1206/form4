@@ -4,11 +4,16 @@ import re
 import xml.etree.ElementTree as ET
 from datetime import date
 
+# 시장 밖에서 산 매수: 회사에서 새 주식을 받은 것(공모·사모 등 증자)과 다른 주주·가족·신탁에게서 따로 산 것
 OFFERING_RE = re.compile(
-    r"public offering|private placement|underwritten|registered direct|\bIPO\b|\boffering\b", re.I
+    r"public offering|private placement|underwritten|registered direct|\bIPO\b|\boffering\b"
+    r"|capital increase|subscription agreement|(securities|stock|share) purchase agreement|\bwarrants?\b"
+    r"|privately[- ]negotiated (transaction|purchase|sale)|private (sale|purchase|transaction)|promissory note", re.I
 )
+# 본인이 때를 골라 산 게 아닌 매수: 배당 재투자, 직원 주식 매수 제도(ESPP)·퇴직연금(401(k)), 스톡옵션 행사를 P로 적은 것
 DRIP_RE = re.compile(
-    r"reinvest\w*\s+(of\s+)?(the\s+)?dividends?|dividends?\s+reinvest\w*|\bDRIP\b|dividend equivalent", re.I
+    r"reinvest\w*\s+(of\s+)?(the\s+)?dividends?|dividends?\s+reinvest\w*|\bDRIP\b|dividend equivalent"
+    r"|\bESPP\b|employee (stock|share) purchase plan|401\s?\(k\)|exercise of ([\w-]+ ){0,3}options?", re.I
 )
 PLAN_RE = re.compile(r"10b5-1", re.I)
 # 주식 보상(RSU 등)을 받을 때 생긴 세금을 내려고 판 매도(sell-to-cover). 예: "sold to satisfy ... tax withholding obligations"

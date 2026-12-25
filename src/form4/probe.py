@@ -14,8 +14,8 @@ STRICT = {"plan": PLAN_RE, "offering": OFFERING_RE, "drip": DRIP_RE, "tax": TAX_
 WIDE = {
     "plan": re.compile(r"trading (plan|arrangement)|rule\s*10b|pre-?arranged|pursuant to a (written )?plan"
                        r"|sales? plan", re.I),
-    "offering": re.compile(r"offering|placement|underwrit|subscription", re.I),
-    "drip": re.compile(r"reinvest", re.I),
+    "offering": re.compile(r"offering|placement|underwrit|subscri|private|negotiated|from the (issuer|company)", re.I),
+    "drip": re.compile(r"reinvest|payroll|401|employee.{0,20}(plan|program)|exercis\w*.{0,30}option", re.I),
     "tax": re.compile(r"withh[oe]ld|tax (obligation|liabilit)|satisf\w*.{0,40}tax", re.I),
 }
 TOP, EXTRA, DAYS = 30, 30, 30  # 금액 큰 순 30건 + 나머지에서 무작위 30건, 최근 30일 접수분
@@ -59,6 +59,8 @@ def wide_hits(xml_text: str) -> list[dict]:
             continue
         text = " ".join(notes.get(i, "") for i in sorted(_tx_note_ids(tx))).strip()
         for kind, wide in WIDE.items():
+            if kind == "drip" and code == "S":  # 옵션 행사 뒤 매도는 parse 가 따로 표시한다
+                continue
             m = wide.search(text)
             if m and not STRICT[kind].search(text):
                 hits.append({"kind": kind, "code": code, "word": m.group(0), "text": text[:600]})

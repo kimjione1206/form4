@@ -236,7 +236,7 @@ def _sell(sells: list[dict], titles: dict[str, str]) -> dict:
 
 def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
     """임원·이사 개인의 장내 매수·매도가 하나라도 있고 종목 코드가 있는 회사. 조건 충족이면 qualified."""
-    rs = [r for r in rs if not (r["code"] == "P" and r.get("drip"))]  # 배당 재투자는 아예 안 셈
+    rs = [r for r in rs if not (r["code"] == "P" and r.get("drip"))]  # 배당 재투자·직원 제도·옵션 행사는 아예 안 셈
     ticker = next((t for r in sorted(rs, key=lambda r: r["filed"], reverse=True)
                    if (t := clean_ticker(r["ticker"]))), "")
     if not ticker:
@@ -250,7 +250,7 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
     rs = [r for r in rs if not ((r["code"] == "P" and bad_price(r))
                                 or (r["code"] == "S" and r.get("price_error") and not r.get("shares")))]
     person_buys = [r for r in rs if r["code"] == "P" and _has_person(r)]
-    buys = [r for r in person_buys if not r["offering"]]  # 증자 참여는 시장 매수가 아님
+    buys = [r for r in person_buys if not r["offering"]]  # 증자 참여·장외 거래는 시장 매수가 아님
     sells = [r for r in rs if r["code"] == "S" and _has_person(r)]
     if not buys and not sells and not error_filings:
         return None
@@ -294,7 +294,7 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
         "sale_usd": sum(r.get("value", 0.0) for r in sells),
         "sale_rows": _sale_rows(sells, titles),
         "offering_usd": sum(_value(r) for r in person_buys if r["offering"]),
-        "ten_pct_usd": sum(_value(r) for r in rs if r["code"] == "P" and not _has_person(r)
+        "ten_pct_usd": sum(_value(r) for r in rs if r["code"] == "P" and not r["offering"] and not _has_person(r)
                            and any(_is_holder(o) for o in r["owners"])),
         "price_error_count": len(error_filings),
         "price_error_filings": sorted(error_filings.values(), key=lambda f: f["filed"], reverse=True),

@@ -179,7 +179,7 @@ def test_offering_not_counted_but_reported():
     fund_offer = make_rec("FO", owners=[fund("50")], offering=True, shares=1000, price=100.0)
     c = rank(buys(3) + [offer, fund_offer], AS_OF, TITLES)[0]
     assert c["people"] == 3 and c["total_usd"] == 60_000.0 and len(c["rows"]) == 3
-    assert c["offering_usd"] == 30_000.0 and c["ten_pct_usd"] == 100_000.0
+    assert c["offering_usd"] == 30_000.0 and c["ten_pct_usd"] == 0.0  # 대주주의 증자 참여도 '장내 매수'가 아님
     assert rank(buys(3), AS_OF, TITLES)[0]["offering_usd"] == 0.0
 
 

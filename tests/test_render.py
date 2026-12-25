@@ -83,13 +83,13 @@ def test_render_site_writes_pages(tmp_path):
 
 
 def test_offering_note_only_when_present(tmp_path):
-    note = "공모·사모 등 증자에 참여해 받은 매수"
+    note = "공모·사모 등 증자에 참여하거나 시장 밖에서 따로 거래한 매수"
     for offering_usd, shown in [(0.0, False), (250_000.0, True)]:
         c = result(offering_usd=offering_usd)
         render_site([c], {"count": 1, "new": [], "dropped": [], "top": c}, META, {}, tmp_path)
         detail = (tmp_path / "c" / "EXM" / "index.html").read_text()
         assert (note in detail) is shown
-    assert ("참고 · 같은 기간 임원·이사가 공모·사모 등 증자에 참여해 받은 매수 $250K는 시장에서 직접 산 게 "
+    assert ("참고 · 같은 기간 임원·이사가 공모·사모 등 증자에 참여하거나 시장 밖에서 따로 거래한 매수 $250K는 시장에서 직접 산 게 "
             "아니라서 위 인원·금액에 넣지 않았어요.") in re.sub(r"<[^>]+>", "", detail)
     assert "증자 참여</b>" not in detail
 
@@ -97,8 +97,9 @@ def test_offering_note_only_when_present(tmp_path):
 def test_criteria_lists_exclusions(tmp_path):
     render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path)
     page = (tmp_path / "criteria" / "index.html").read_text()
-    assert ("다음은 시장에서 직접 산 매수가 아니라서 세지 않아요: 각주에 배당 재투자로 적힌 매수, "
-            "공모·사모 등 증자 참여(상세 페이지에 참고로 표시), 종목 코드가 없는 비상장 회사.") in page
+    assert ("다음은 시장에서 직접 산 매수가 아니라서 세지 않아요: 각주에 배당 재투자·직원 주식 매수 제도·스톡옵션 행사로 "
+            "적힌 매수, 공모·사모 등 증자 참여와 시장 밖에서 따로 맺은 거래(상세 페이지에 참고로 표시), "
+            "종목 코드가 없는 비상장 회사.") in page
     assert "증자 참여 포함" not in page
 
 

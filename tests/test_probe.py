@@ -50,6 +50,16 @@ def test_wide_hits_only_look_at_buy_and_sell_lines():
     assert probe.wide_hits(xml) == []
 
 
+def test_wide_hits_look_for_purchases_that_were_not_market_choices():
+    def buy(note, code="P"):
+        return probe.wide_hits(form4_xml(txs=[{"code": code, "date": "2026-12-01", "shares": 10, "price": 5, "after": 1,
+                                               "footnotes": ["F1"]}], footnotes={"F1": note}))
+    assert [h["kind"] for h in buy("Shares bought directly from the Issuer.")] == ["offering"]
+    assert [h["kind"] for h in buy("Acquired through payroll deductions.")] == ["drip"]
+    assert [h["kind"] for h in buy("Purchased upon exercising an option.")] == ["drip"]
+    assert buy("Sold shares received upon exercising an option.", code="S") == []  # 옵션 행사 뒤 매도는 따로 표시한다
+
+
 class FakeSec:
     def __init__(self, pages):
         self.pages = pages

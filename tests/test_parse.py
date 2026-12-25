@@ -112,6 +112,36 @@ def test_dividend_reinvestment_footnote_marked_drip():
     assert [r["drip"] for r in parse_form4(xml, "a", FILED)] == [True, False]
 
 
+def buy_with_note(note):
+    xml = form4_xml(txs=[{"code": "P", "date": "2026-09-30", "shares": 1, "price": 1, "after": 2,
+                          "footnotes": ["F1"]}], footnotes={"F1": note})
+    return parse_form4(xml, "a", FILED)[0]
+
+
+def test_purchases_made_outside_the_market_marked_offering():
+    for note in ["Purchased pursuant to a securities purchase agreement dated November 3.",
+                 "Agreed to acquire in a privately negotiated transaction from another holder.",
+                 "Purchased from one shareholder in a private sale transaction.",
+                 "Each unit consists of one share and one-half of a warrant.",
+                 "Entered into a Share Subscription Agreement with the Issuer.",
+                 "Acquired in connection with a capital increase.",
+                 "Shares sold by the spouse in exchange for promissory notes."]:
+        assert buy_with_note(note)["offering"] is True, note
+    for note in ["The price reported in Column 4 is a weighted average price.",
+                 "Matched with a prior disposition in a privately negotiated exchange of Class A for Class B shares.",
+                 "Purchased in an open market transaction during an open trading window."]:
+        assert buy_with_note(note)["offering"] is False, note
+
+
+def test_automatic_purchases_and_option_exercise_marked_drip():
+    for note in ["Purchased by the administrator of the issuer's Employee Stock Purchase Plan on behalf of the filer.",
+                 "Shares were purchased as part of the Company's ESPP plan.",
+                 "Shares purchased through 401(k) plan.",
+                 "Effected in connection with a cashless exercise of vested stock options."]:
+        assert buy_with_note(note)["drip"] is True, note
+    assert buy_with_note("Transactions executed in accordance with 10b5-1 purchase plan")["drip"] is False
+
+
 def test_footnote_text_read_past_inner_elements():
     xml = form4_xml(txs=[{"code": "P", "date": "2026-09-30", "shares": 1, "price": 1, "after": 2,
                           "footnotes": ["F1"]}],
