@@ -20,6 +20,11 @@
     "ticker": "BBT"
   },
   {
+    "issuer_cik": "1046179",
+    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "ticker": "TSM"
+  },
+  {
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
@@ -28,11 +33,6 @@
     "issuer_cik": "2094433",
     "name": "Suncrete, Inc.",
     "ticker": "RMIX"
-  },
-  {
-    "issuer_cik": "1046179",
-    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "ticker": "TSM"
   },
   {
     "issuer_cik": "1062579",
@@ -58,6 +58,11 @@
     "issuer_cik": "1309402",
     "name": "Green Plains Inc.",
     "ticker": "GPRE"
+  },
+  {
+    "issuer_cik": "1318484",
+    "name": "Citi Trends Inc",
+    "ticker": "CTRN"
   },
   {
     "issuer_cik": "2105139",
@@ -128,11 +133,6 @@
     "issuer_cik": "1998768",
     "name": "Proficient Auto Logistics, Inc",
     "ticker": "PAL"
-  },
-  {
-    "issuer_cik": "1318484",
-    "name": "Citi Trends Inc",
-    "ticker": "CTRN"
   },
   {
     "issuer_cik": "1766478",
@@ -273,6 +273,11 @@
     "issuer_cik": "766011",
     "name": "Caledonia Mining Corp Plc",
     "ticker": "CMCL"
+  },
+  {
+    "issuer_cik": "712534",
+    "name": "FIRST MERCHANTS CORP",
+    "ticker": "FRME"
   },
   {
     "issuer_cik": "2080921",
@@ -465,6 +470,11 @@
     "ticker": "HPP"
   },
   {
+    "issuer_cik": "1357971",
+    "name": "Energy Services of America CORP",
+    "ticker": "ESOA"
+  },
+  {
     "issuer_cik": "1332349",
     "name": "Brookdale Senior Living Inc.",
     "ticker": "BKD"
@@ -478,6 +488,11 @@
     "issuer_cik": "1747777",
     "name": "Blue Owl Technology Finance Corp.",
     "ticker": "OTF"
+  },
+  {
+    "issuer_cik": "1620393",
+    "name": "NexPoint Residential Trust, Inc.",
+    "ticker": "NXRT"
   },
   {
     "issuer_cik": "1694028",
@@ -528,11 +543,6 @@
     "issuer_cik": "1873951",
     "name": "Exzeo Group, Inc.",
     "ticker": "XZO"
-  },
-  {
-    "issuer_cik": "712534",
-    "name": "FIRST MERCHANTS CORP",
-    "ticker": "FRME"
   },
   {
     "issuer_cik": "1708527",
@@ -688,6 +698,11 @@
     "issuer_cik": "1368265",
     "name": "Clean Energy Fuels Corp.",
     "ticker": "CLNE"
+  },
+  {
+    "issuer_cik": "1701758",
+    "name": "Lovesac Co",
+    "ticker": "LOVE"
   },
   {
     "issuer_cik": "838875",

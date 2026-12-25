@@ -1,19 +1,19 @@
 {
   "companies": [
     {
-      "cik": "731653",
-      "name": "UNITED BANCORP INC /OH/",
-      "sic_description": "State Commercial Banks"
-    },
-    {
-      "cik": "1909747",
-      "name": "Jushi Holdings Inc.",
-      "sic_description": "Medicinal Chemicals & Botanical Products"
-    },
-    {
       "cik": "1293613",
       "name": "Kayne Anderson Energy Infrastructure Fund, Inc.",
       "sic_description": ""
+    },
+    {
+      "cik": "1357971",
+      "name": "Energy Services of America CORP",
+      "sic_description": "Water, Sewer, Pipeline, Comm & Power Line Construction"
+    },
+    {
+      "cik": "1620393",
+      "name": "NexPoint Residential Trust, Inc.",
+      "sic_description": "Real Estate Investment Trusts"
     },
     {
       "cik": "40417",
@@ -21,14 +21,9 @@
       "sic_description": ""
     },
     {
-      "cik": "1873951",
-      "name": "Exzeo Group, Inc.",
-      "sic_description": "Services-Prepackaged Software"
-    },
-    {
-      "cik": "712534",
-      "name": "FIRST MERCHANTS CORP",
-      "sic_description": "National Commercial Banks"
+      "cik": "1701758",
+      "name": "Lovesac Co",
+      "sic_description": "Retail-Furniture Stores"
     },
     {
       "cik": "1156041",
@@ -36,108 +31,78 @@
       "sic_description": "Crude Petroleum & Natural Gas"
     },
     {
+      "cik": "1730168",
+      "name": "Broadcom Inc.",
+      "sic_description": "Semiconductors & Related Devices"
+    },
+    {
+      "cik": "1434647",
+      "name": "ZEVRA THERAPEUTICS, INC.",
+      "sic_description": "Pharmaceutical Preparations"
+    },
+    {
       "cik": "1639920",
       "name": "Spotify Technology S.A.",
       "sic_description": "Radio Broadcasting Stations"
     },
     {
-      "cik": "1632970",
-      "name": "American Healthcare REIT, Inc.",
-      "sic_description": "Real Estate Investment Trusts"
+      "cik": "1478242",
+      "name": "IQVIA HOLDINGS INC.",
+      "sic_description": "Services-Commercial Physical & Biological Research"
     },
     {
-      "cik": "1657677",
-      "name": "Parabilis Medicines, Inc.",
-      "sic_description": "Pharmaceutical Preparations"
-    },
-    {
-      "cik": "1789972",
-      "name": "Cullinan Therapeutics, Inc.",
-      "sic_description": "Biological Products, (No Diagnostic Substances)"
+      "cik": "896878",
+      "name": "INTUIT INC.",
+      "sic_description": "Services-Prepackaged Software"
     }
   ],
-  "industries": [],
+  "industries": [
+    "Retail-Furniture Stores"
+  ],
   "names": [
     {
-      "n": "RoboStrategy, Inc.",
-      "t": "BOT"
+      "n": "GOLAR LNG LTD",
+      "t": "GLNG"
     },
     {
-      "n": "AppLovin Corp",
-      "t": "APP"
+      "n": "Greenwich LifeSciences, Inc.",
+      "t": "GLSI"
     },
     {
-      "n": "FREQUENCY ELECTRONICS INC",
-      "t": "FEIM"
+      "n": "Full Truck Alliance Co. Ltd.",
+      "t": "YMM"
     },
     {
-      "n": "Quantinuum Inc.",
-      "t": "QNT"
+      "n": "Cipher Digital Inc.",
+      "t": "CIFR"
     },
     {
-      "n": "UNITED NATURAL FOODS INC",
-      "t": "UNFI"
+      "n": "RAVE RESTAURANT GROUP, INC.",
+      "t": "RAVE"
     },
     {
-      "n": "ERock, Inc.",
-      "t": "EROC"
+      "n": "MOVADO GROUP INC",
+      "t": "MOV"
     },
     {
-      "n": "Exzeo Group, Inc.",
-      "t": "XZO"
+      "n": "ACORN ENERGY, INC.",
+      "t": "ACFN"
     },
     {
-      "n": "GERMAN AMERICAN BANCORP, INC.",
-      "t": "GABC"
-    },
-    {
-      "n": "Postal Realty Trust, Inc.",
-      "t": "PSTL"
-    },
-    {
-      "n": "American Outdoor Brands, Inc.",
-      "t": "AOUT"
-    },
-    {
-      "n": "UNITED BANCORP INC /OH/",
-      "t": "UBCP"
-    },
-    {
-      "n": "Cognyte Software Ltd.",
-      "t": "CGNT"
-    },
-    {
-      "n": "BNB Standard Corp",
-      "t": "BNC"
-    },
-    {
-      "n": "Energy Services of America CORP",
-      "t": "ESOA"
-    },
-    {
-      "n": "DataMeds AI, Inc.",
-      "t": "MEDS"
-    },
-    {
-      "n": "SOLITARIO RESOURCES CORP.",
-      "t": "XPL"
-    },
-    {
-      "n": "Hagerty, Inc.",
-      "t": "HGTY"
-    },
-    {
-      "n": "Karyopharm Therapeutics Inc.",
-      "t": "KPTIQ"
+      "n": "PORTLAND GENERAL ELECTRIC CO /OR/",
+      "t": "POR"
     }
   ],
   "titles": [
-    "EVP, Global Supply Chain",
-    "Interim Co-CEO",
-    "Pres, Life Sol Cust Sup & S.M.",
-    "President and Interim CEO",
-    "SVP CFO",
-    "SVP COO",
-    "Senior Vice President, BD"
+    "CCO",
+    "CEO and CFO",
+    "Chief Legal & Corp Affairs Ofc",
+    "Co-President and COO",
+    "Exec VP, CFO & CAO",
+    "Interim President and CFO",
+    "President, SSG",
+    "SVP & Chief Medical Officer",
+    "SVP, Utility Operations",
+    "Vice Chairman & Co-President"
   ]
 }

@@ -1139,6 +1139,11 @@
     "sic_description": "Pharmaceutical Preparations",
     "summary": "바이오 의약품을 개발하는 회사"
   },
+  "1357971": {
+    "name": "Energy Services of America CORP",
+    "sic_description": "Water, Sewer, Pipeline, Comm & Power Line Construction",
+    "summary": null
+  },
   "1361658": {
     "name": "Travel & Leisure Co.",
     "sic_description": "Hotels & Motels",
@@ -1434,6 +1439,11 @@
     "sic_description": "Services-Prepackaged Software",
     "summary": "부동산 관리용 소프트웨어 회사"
   },
+  "1434647": {
+    "name": "ZEVRA THERAPEUTICS, INC.",
+    "sic_description": "Pharmaceutical Preparations",
+    "summary": null
+  },
   "1436425": {
     "name": "HOME BANCORP, INC.",
     "sic_description": "Savings Institutions, Not Federally Chartered",
@@ -1628,6 +1638,11 @@
     "name": "Sweetgreen, Inc.",
     "sic_description": "Retail-Eating  Places",
     "summary": "샐러드 등 건강식을 파는 식당 체인"
+  },
+  "1478242": {
+    "name": "IQVIA HOLDINGS INC.",
+    "sic_description": "Services-Commercial Physical & Biological Research",
+    "summary": null
   },
   "1478320": {
     "name": "Adaptive Biotechnologies Corp",
@@ -2354,6 +2369,11 @@
     "sic_description": "Retail-Eating  Places",
     "summary": "버거킹 등 패스트푸드 식당 브랜드를 운영하는 회사"
   },
+  "1620393": {
+    "name": "NexPoint Residential Trust, Inc.",
+    "sic_description": "Real Estate Investment Trusts",
+    "summary": null
+  },
   "1622229": {
     "name": "Cogent Biosciences, Inc.",
     "sic_description": "Pharmaceutical Preparations",
@@ -2854,6 +2874,11 @@
     "sic_description": "Services-Prepackaged Software",
     "summary": "소프트웨어 서비스를 하는 회사"
   },
+  "1701758": {
+    "name": "Lovesac Co",
+    "sic_description": "Retail-Furniture Stores",
+    "summary": null
+  },
   "1702750": {
     "name": "BYLINE BANCORP, INC.",
     "sic_description": "State Commercial Banks",
@@ -2993,6 +3018,11 @@
     "name": "Frontdoor, Inc.",
     "sic_description": "Services-To Dwellings & Other Buildings",
     "summary": "주택 관리 서비스 회사"
+  },
+  "1730168": {
+    "name": "Broadcom Inc.",
+    "sic_description": "Semiconductors & Related Devices",
+    "summary": null
   },
   "1730430": {
     "name": "Kiniksa Pharmaceuticals International, plc",
@@ -5483,6 +5513,11 @@
     "name": "Hyperscale Data, Inc.",
     "sic_description": "Oil & Gas Field Machinery & Equipment",
     "summary": "비트코인 채굴 데이터센터를 운영하는 회사"
+  },
+  "896878": {
+    "name": "INTUIT INC.",
+    "sic_description": "Services-Prepackaged Software",
+    "summary": null
   },
   "89800": {
     "name": "SHERWIN WILLIAMS CO",
