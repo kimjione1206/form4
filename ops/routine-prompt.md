@@ -7,20 +7,22 @@
 - 없으면 → **표 채우기 모드**.
 
 ## 표 채우기 모드
-1. `data/todo.json`을 읽는다. 네 목록(`companies`, `titles`, `names`, `industries`)이 모두 비었으면 2~6을 건너뛰고 7로 간다.
+1. `data/todo.json`을 읽는다. 네 목록(`companies`, `titles`, `names`, `industries`)이 모두 비었으면 2~5를 건너뛰고 6으로 간다.
 2. `companies`의 각 회사:
    - `https://data.sec.gov/submissions/CIK{cik 10자리}.json` 에서 가장 최근 `10-K`의 `primaryDocument`를 찾아 `https://www.sec.gov/Archives/edgar/data/{cik}/{접수번호 하이픈 제거}/{primaryDocument}` 를 받는다. 요청마다 헤더 `User-Agent: form4.jmheo.com form4@jmheo.com`, 요청 사이 0.2초 이상 쉰다.
    - "Item 1. Business" 첫머리를 근거로 **이 회사가 무엇을 하는지** 한국어 한 줄(40자 이하)로 쓴다. 예: "반도체 장비를 만드는 회사", "지역 은행".
    - 10-K가 없으면 같은 방법으로 다른 서류를 근거로 쓴다: 해외 회사는 `20-F`·`40-F`(회사 설명 부분), 갓 상장한 회사는 `S-1`·`F-1`, 펀드는 `N-CSR`·`N-2`(무엇에 투자하는지). 그것도 없으면 `sic_description`만 근거로 쓴다. 근거가 부족하면 쓰지 않는다(빈칸 유지).
    - 금지: 숫자, 평가하는 말(주목, 급등, 신호, 기회, 유망, 추천, 성장, 선도, 최고, 혁신 등), 주가·실적 언급.
    - `data/companies.json`의 그 회사 `summary`에 넣는다(다른 칸은 건드리지 않는다).
-3. `titles`의 각 영어 직함을 한국 회사 직급 표현으로 옮겨 `data/titles.json`에 추가한다(30자 이하, 숫자 금지, 약어는 괄호, 예: "재무이사(CFO)").
+3. `titles`의 각 영어 직함을 한국 회사 직급 표현으로 옮겨 `data/titles.json`에 추가한다(30자 이하, 숫자 금지, 약어는 괄호, 예: "재무이사(CFO)"). 직급은 늘 같은 말로 옮긴다: EVP(Executive Vice President)=부사장, SVP(Senior Vice President)=전무, VP(Vice President)=상무.
 4. `names`의 각 회사(`t` 종목 코드, `n` 영어 이름): 한국 경제 기사에서 한국어 이름으로 흔히 부르는 회사만(예: NVDA → "엔비디아", BMNR → "비트마인", ZM → "줌") `data/korean_names.json`에 `"종목 코드": "한국어 이름"`으로 추가한다(20자 이하, 숫자 금지). 널리 알려지지 않은 회사는 빈 문자열 `""`로 기록한다(영어 이름을 소리 나는 대로 옮겨 적지 않는다. 빈 문자열로 적어 두면 다음 할 일에 다시 오르지 않는다).
-   - 한국 날짜로 매달 1일에는(`TZ=Asia/Seoul date +%d` 가 `01`) 지금 목록에 있는데 이름이 `""`인 회사도 같은 기준으로 한 번 다시 본다. 회사 보기: `uv run python -c "import json; n=json.load(open('data/korean_names.json')); print(sorted({(c['ticker'], c['name']) for f in ('ranking_prev.json', 'ranking_prev_sell.json') for c in json.load(open('data/'+f)) if n.get(c['ticker'])==''}))"`
 5. `industries`의 각 영어 업종(SEC 업종 분류)을 짧고 쉬운 한국어 업종 이름으로 옮겨 `data/industries.json`에 `"영어 업종": "한국어 업종"`으로 추가한다(30자 이하, 숫자 금지, 평가하는 말 금지, 예: "State Commercial Banks" → "은행", "Pharmaceutical Preparations" → "의약품 제조").
-6. `uv run form4 check-tables` 가 0으로 끝날 때까지 고친다.
-7. `data/routine.log` 맨 끝에 오늘 한 일을 한 줄 더한다. 예: `2026-12-26 소개 3 · 직함 10 · 이름 8 · 업종 1`, 할 일이 없던 날은 `2026-12-27 할 일 없음`.
-8. `data/companies.json`, `data/titles.json`, `data/korean_names.json`, `data/industries.json`, `data/routine.log` 다섯 파일만 커밋해 **main 에 바로, 한 번에 푸시**한다. 메시지: `data: 회사 소개·직함 번역·한국어 이름·업종 (루틴)`. **할 일이 없던 날도 푸시한다**: 이 푸시가 사이트 갱신(daily)을 시작시킨다. 작업 갈래(`claude/…`)는 따로 푸시하지 않는다. `data/todo.json`은 건드리지 않는다(다음 daily가 다시 계산한다).
+6. 한국 날짜로 매달 1일에는(`TZ=Asia/Seoul date +%d` 가 `01`) 이미 있는 표도 한 번 다시 본다.
+   - 이름: 지금 목록에 있는데 이름이 `""`인 회사를 4의 기준으로 다시 본다. 회사 보기: `uv run python -c "import json; n=json.load(open('data/korean_names.json')); print(sorted({(c['ticker'], c['name']) for f in ('ranking_prev.json', 'ranking_prev_sell.json') for c in json.load(open('data/'+f)) if n.get(c['ticker'])==''}))"`
+   - 직함: EVP·SVP·VP(풀어 쓴 것 포함)가 든 직함의 번역을 3의 직급 말에 맞춘다.
+7. `uv run form4 check-tables` 가 0으로 끝날 때까지 고친다.
+8. `data/routine.log` 맨 끝에 오늘 한 일을 한 줄 더한다. 예: `2026-12-26 소개 3 · 직함 10 · 이름 8 · 업종 1`, 할 일이 없던 날은 `2026-12-27 할 일 없음`.
+9. `data/companies.json`, `data/titles.json`, `data/korean_names.json`, `data/industries.json`, `data/routine.log` 다섯 파일만 커밋해 **main 에 바로, 한 번에 푸시**한다. 메시지: `data: 회사 소개·직함 번역·한국어 이름·업종 (루틴)`. **할 일이 없던 날도 푸시한다**: 이 푸시가 사이트 갱신(daily)을 시작시킨다. 작업 갈래(`claude/…`)는 따로 푸시하지 않는다. `data/todo.json`은 건드리지 않는다(다음 daily가 다시 계산한다).
 
 ## 매달 각주 점검 (표 채우기 모드 끝에, 한국 날짜로 매달 1일에만)
 `TZ=Asia/Seoul date +%d` 가 `01`이 아니면 여기서 끝낸다. `01`이면:
