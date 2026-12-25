@@ -129,7 +129,8 @@ def test_purchases_made_outside_the_market_marked_offering():
                  "Each unit consists of one share and one-half of a warrant.",
                  "Entered into a Share Subscription Agreement with the Issuer.",
                  "Acquired in connection with a capital increase.",
-                 "Shares sold by the spouse in exchange for promissory notes."]:
+                 "Shares sold by the spouse in exchange for promissory notes.",
+                 "Purchased in the Issuer's underwritten public offering. The shares are subject to a lock-up."]:
         assert buy_with_note(note)["offering"] is True, note
     for note in ["The price reported in Column 4 is a weighted average price.",
                  "Matched with a prior disposition in a privately negotiated exchange of Class A for Class B shares.",
@@ -144,7 +145,13 @@ def test_sales_made_outside_the_market_marked_offering():
                  "Sold for cash in a privately negotiated transaction."]:
         assert sale_with_note(note)["offering"] is True, note
     for note in ["These warrants were sold in multiple transactions.",  # 워런트는 묶어 '산' 매수에서만 뜻이 있다
-                 "Sold in a broker-arranged block trade transaction."]:
+                 "Sold in a broker-arranged block trade transaction.",
+                 # 공모 이야기지만 이번 매도가 공모라는 뜻은 아닌 말
+                 "The sale consisted of shares he acquired prior to the Company's initial public offering in 2021.",
+                 "Sold under a permissible exception to the Lock-Up Agreement by and between the reporting person and "
+                 "the representatives of the several underwriters, in connection with a registered secondary offering.",
+                 "Effected under a plan adopted before a lock-up agreement entered into in connection with the "
+                 "underwritten secondary public offering by the principal stockholder."]:
         assert sale_with_note(note)["offering"] is False, note
 
 

@@ -10,6 +10,8 @@ OFFERING_RE = re.compile(
     r"|capital increase|subscription agreement|(securities|stock|share) purchase agreement"
     r"|privately[- ]negotiated (transaction|purchase|sale)|private (sale|purchase|transaction)|promissory note", re.I
 )
+# 공모 이야기지만 이번 거래가 공모라는 뜻은 아닌 말: 상장 전에 산 주식, 공모 때 맺은 매도 제한 약속(lock-up)
+NOT_OFFERING_RE = re.compile(r"\bprior to [^.]{0,40}\b(offering|IPO)\b|\block-?up\b[^.]*", re.I)
 WARRANT_RE = re.compile(r"\bwarrants?\b", re.I)  # 워런트와 묶어 산 주식은 회사에서 받은 것(판 것은 워런트 자체일 수 있어 안 본다)
 # 본인이 때를 골라 산 게 아닌 매수: 배당 재투자, 직원 주식 매수 제도(ESPP)·퇴직연금(401(k)), 스톡옵션 행사를 P로 적은 것
 DRIP_RE = re.compile(
@@ -73,6 +75,10 @@ def _tx_note_ids(tx) -> set[str]:
             for el in tx.findall(part) for f in el.iter("footnoteId")}
 
 
+def is_offering(note: str) -> bool:
+    return bool(OFFERING_RE.search(NOT_OFFERING_RE.sub("", note)))
+
+
 def parse_form4(xml_text: str, accession: str, filed: date) -> list[dict]:
     root = ET.fromstring(xml_text)
     issuer = root.find("issuer")
@@ -128,7 +134,7 @@ def parse_form4(xml_text: str, accession: str, filed: date) -> list[dict]:
             "price": _f(tx, "transactionAmounts/transactionPricePerShare/value") or 0.0,
             "after": _f(tx, "postTransactionAmounts/sharesOwnedFollowingTransaction/value"),
             "direct": _t(tx, "ownershipNature/directOrIndirectOwnership/value") or "D",
-            "offering": any(OFFERING_RE.search(notes.get(i, "")) or (code == "P" and WARRANT_RE.search(notes.get(i, "")))
+            "offering": any(is_offering(notes.get(i, "")) or (code == "P" and WARRANT_RE.search(notes.get(i, "")))
                             for i in ids),
             "drip": any(DRIP_RE.search(notes.get(i, "")) for i in ids),
             "exercise": _t(tx, "transactionDate/value")[:10] in exercise_dates,
