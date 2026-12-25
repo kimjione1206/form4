@@ -13,6 +13,7 @@ MAX_DAILY_DAYS = 5  # daily 한 번에 따라잡는 최대 영업일 수
 MAX_INDEX_WAIT = 3  # 새 일일 색인이 이만큼의 영업일째 안 올라오면 실패로 알린다
 MAX_PRICE_PER_SHARE = 20_000  # 주당 가격이 이보다 크면 신고서 원문 오류로 보고 계산에서 뺀다
 PRICE_CHECK_EXEMPT = {"BRK.A"}  # 실제로 주당 2만 달러가 넘는 종목
+MAX_PRICE_SPREAD = 3  # 매수 가격이 이보다 크게 벌어지면 다른 증권(보통주·ADR·우선주)이 섞인 것으로 보고 평균을 내지 않는다
 PLACEHOLDER_TICKERS = {"", "NONE", "N/A"}  # 종목 코드 칸에 코드 대신 적힌 값
 
 FORBIDDEN_WORDS = ("주목", "급등", "신호", "기회", "유망", "추천", "성장", "손절", "고점", "경고")

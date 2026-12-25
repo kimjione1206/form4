@@ -265,6 +265,8 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
     if not is_listed:
         counted_people = set(per_person)  # 목록 밖 회사는 기준 없이 있는 그대로 보여 준다
     counted = [r for r in buys if any(o["cik"] in counted_people for o in r["owners"])]
+    prices = [r["price"] for r in counted if r["price"]]
+    mixed = bool(prices) and max(prices) > min(prices) * config.MAX_PRICE_SPREAD
     rows = _rows(counted, counted_people, titles)
     tags = []
     if any(r["ceo"] for r in rows):
@@ -287,7 +289,7 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
         "people": len(counted_people),
         "total_usd": sum(_value(r) for r in counted),
         "avg_price": (sum(_value(r) for r in counted) / shares
-                      if (shares := sum(r["shares"] for r in counted)) else None),
+                      if not mixed and (shares := sum(r["shares"] for r in counted)) else None),
         "top_person": _top_person(counted, counted_people, info, titles),
         "bulk": bulk,
         "sale_people": len({o["cik"] for r in sells for o in r["owners"] if _is_insider(o)}),

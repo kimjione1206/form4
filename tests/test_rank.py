@@ -341,12 +341,19 @@ def test_buy_rows_shares_and_avg_price():
 
 
 def test_company_avg_price_weighted_by_shares():
-    recs = [make_rec("a", owners=[director("1")], shares=1000, price=10.0),
+    recs = [make_rec("a", owners=[director("1")], shares=1000, price=20.0),
             make_rec("b", owners=[director("2")], shares=3000, price=30.0),
             make_rec("c", owners=[director("3")], shares=1000, price=50.0)]
     c = rank(recs, AS_OF, TITLES)[0]
-    assert abs(c["avg_price"] - 30.0) < 1e-9  # 150,000 / 5,000
+    assert abs(c["avg_price"] - 32.0) < 1e-9  # 160,000 / 5,000
     assert profiles(sold("s", [director("1")], issuer="X", ticker="SEL"), AS_OF, TITLES)[0]["avg_price"] is None
+
+
+def test_no_company_avg_price_when_different_securities_are_mixed():
+    # 보통주와 예탁증서(ADR)·우선주처럼 주당 가격이 크게 다른 매수가 섞이면 평균이 뜻이 없다
+    recs = [make_rec(str(i), owners=[director(str(i))], shares=1000, price=p) for i, p in enumerate([70.0, 71.0, 357.0])]
+    c = rank(recs, AS_OF, TITLES)[0]
+    assert c["avg_price"] is None and [r["avg_price"] for r in c["rows"]] == [357.0, 71.0, 70.0]
 
 
 def test_sale_rows_shares_and_avg_price():
