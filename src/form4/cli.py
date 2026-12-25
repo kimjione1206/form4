@@ -146,13 +146,19 @@ def run(dates, as_of, now_utc, client, fx_client, data_dir: Path, dist_dir: Path
     sells = sell_list(all_profiles)  # 매도 조건 충족 목록
     listed = results + [c for c in sells if not c["qualified"]]  # 회사 정보·AI 할 일은 두 목록만(겹치지 않게)
     ensure_company_info(listed, companies, client)
-    brief = briefing(results, load_json(data_dir / "ranking_prev.json", None))
-    sell_brief = briefing(sells, load_json(data_dir / "ranking_prev_sell.json", None), total="sell_total_usd")
+    # 같은 기준일로 다시 돌리면 그날 처음 견준 목록을 그대로 쓴다('새로'·'빠짐'이 지워지지 않게)
+    base = load_json(data_dir / "ranking_base.json", {})
+    if base.get("as_of") != as_of.isoformat():
+        base = {"as_of": as_of.isoformat(), "new_filings": total,
+                "buy": load_json(data_dir / "ranking_prev.json", None),
+                "sell": load_json(data_dir / "ranking_prev_sell.json", None)}
+    brief = briefing(results, base["buy"])
+    sell_brief = briefing(sells, base["sell"], total="sell_total_usd")
     fx = current_rate(fx_client, state.get("fx"))
     meta = {
         "as_of_label": f"{as_of.month}/{as_of.day}", "as_of": as_of.isoformat(),
         "updated": now_utc.astimezone(SEOUL).strftime("%m/%d %H:%M"),
-        "fx_rate": fx["rate"], "fx_date": fx["date"], "new_filings": total,
+        "fx_rate": fx["rate"], "fx_date": fx["date"], "new_filings": base["new_filings"],
         "beacon_token": os.environ.get("FORM4_BEACON_TOKEN", ""),  # 쿠키 없는 방문 통계(비우면 안 넣음)
     }
     past_pages = past.remember(load_json(data_dir / "past_pages.json", {}), all_profiles)
@@ -166,6 +172,7 @@ def run(dates, as_of, now_utc, client, fx_client, data_dir: Path, dist_dir: Path
     save_json(data_dir / "past_pages.json", past_pages)
     save_json(data_dir / "todo.json", build_todo(listed, companies, titles, all_profiles, names,
                                                             industries))
+    save_json(data_dir / "ranking_base.json", base)
     save_json(data_dir / "ranking_prev.json", snapshot(results))
     save_json(data_dir / "ranking_prev_sell.json", snapshot(sells))
     (data_dir / "skipped.log").write_text("".join(s + "\n" for s in skipped))

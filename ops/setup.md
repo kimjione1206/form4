@@ -30,7 +30,7 @@
 GitHub → Actions → backfill → Run workflow 를 두 번(각각 약 1~2시간):
 - 1회차: start = 60일 전, end = 31일 전
 - 2회차: start = 30일 전, end 비움
-- 1회차 실행이 끝난(초록) 것을 확인한 뒤 2회차를 실행하고, 매일 06:07 자동 실행 시각과 겹치지 않게 해요. (같은 대기열에 둘이 들어가면 하나가 취소될 수 있어요.)
+- 1회차 실행이 끝난(초록) 것을 확인한 뒤 2회차를 실행하고, 매일 아침 자동 실행(06:38 무렵)과 겹치지 않게 해요. (같은 대기열에 둘이 들어가면 하나가 취소될 수 있어요.)
 (Claude가 `gh workflow run backfill -f start=... -f end=...` 로 대신 실행 가능)
 
 ## 5. Claude 루틴
@@ -38,7 +38,7 @@ GitHub → Actions → backfill → Run workflow 를 두 번(각각 약 1~2시�
 2. 지시문: `ops/routine-prompt.md` 의 본문 붙여 넣기, 모델: Sonnet
 3. 저장소: kimjione1206/form4
 4. 환경: 편집 → 네트워크 접근 "사용자 지정" → 허용 도메인 `sec.gov`, `www.sec.gov`, `data.sec.gov` 추가, "기본 목록 함께 포함" 체크, 설정 스크립트 `command -v uv >/dev/null 2>&1 || pip install --quiet uv`
-5. 트리거: 예약 매일 06:37 + API 추가 → 저장 후 URL 복사, 토큰 생성 → 복사
+5. 트리거: 예약 매일 06:37 + API 추가 → 저장 후 URL 복사, 토큰 생성 → 복사 (이 루틴이 06:38쯤 표를 올리면 사이트 갱신(daily)이 바로 이어서 시작돼요)
 6. 운영자가 직접:
    ```bash
    gh secret set ROUTINE_FIRE_URL -R kimjione1206/form4

@@ -343,8 +343,23 @@ def test_daily_sell_list_info_todo_and_prev_snapshot(tmp_path):
     assert "오늘 새로 오르거나 빠진 곳은 없어요." in sell and "+0" not in sell  # 처음 실행(이전 목록 없음)에는 '새로' 없음
     assert "매도 목록 (1곳)" in (dist / "index.html").read_text()
     (data / "ranking_prev_sell.json").write_text("[]")
+    (data / "ranking_base.json").unlink()
     cli.run([day], day, NOW, FakeSec(pages), fx(), data, dist, log=lambda m: None)
     assert "EXAMPLE CORP — 임원·이사 3명 장내 매도 (거래 9/30~9/30)" in (dist / "sell" / "index.html").read_text()
+
+
+def test_rerun_for_the_same_day_keeps_what_was_new(tmp_path):
+    data, dist, day = tmp_path / "data", tmp_path / "dist", date(2026, 10, 2)
+    seed(data)
+    (data / "ranking_prev.json").write_text("[]")  # 어제 목록은 비어 있었다
+    cli.run([day], day, NOW, FakeSec(site_pages()), fx(), data, dist, log=lambda m: None)
+    first = (dist / "index.html").read_text()
+    assert "EXAMPLE CORP — 임원·이사 3명 장내 매수" in first and "새로 들어온 신고가 없어요" not in first
+    cli.run([], day, NOW, FakeSec({}), fx(), data, dist, log=lambda m: None)  # 같은 기준일로 다시 돌림
+    assert (dist / "index.html").read_text() == first
+    cli.run([], date(2026, 10, 3), NOW, FakeSec({}), fx(), data, dist, log=lambda m: None)  # 다음 날(토요일)
+    home = (dist / "index.html").read_text()
+    assert "오늘 새로 오르거나 빠진 곳은 없어요." in home and "새로 들어온 신고가 없어요" in home
 
 
 def test_company_page_kept_after_trades_leave_the_window(tmp_path):
