@@ -1,0 +1,152 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-11",
+ "fx": 1334.75,
+ "buy_count": 203,
+ "sell_count": 432,
+ "buys": [
+  {
+   "t": "CTRN",
+   "n": "Citi Trends Inc",
+   "s": "CTRN",
+   "people": 5,
+   "usd": 371523.5
+  },
+  {
+   "t": "PLBY",
+   "n": "Playboy, Inc.",
+   "s": "PLBY",
+   "people": 4,
+   "usd": 1705928.8472
+  },
+  {
+   "t": "REI",
+   "n": "RING ENERGY, INC.",
+   "s": "REI",
+   "people": 4,
+   "usd": 351853.46390000003
+  },
+  {
+   "t": "BWFG",
+   "n": "Bankwell Financial Group, Inc.",
+   "s": "BWFG",
+   "people": 4,
+   "usd": 99750.93
+  },
+  {
+   "t": "ELWT",
+   "n": "Elauwit Connection, Inc.",
+   "s": "ELWT",
+   "people": 4,
+   "usd": 99362.56999999999
+  },
+  {
+   "t": "CLF",
+   "n": "CLEVELAND-CLIFFS INC.",
+   "s": "CLF",
+   "people": 3,
+   "usd": 2316501.0
+  },
+  {
+   "t": "MTDR",
+   "n": "Matador Resources Co",
+   "s": "MTDR",
+   "people": 3,
+   "usd": 358700.4
+  },
+  {
+   "t": "UEC",
+   "n": "URANIUM ENERGY CORP",
+   "s": "UEC",
+   "people": 3,
+   "usd": 252255.0
+  },
+  {
+   "t": "ETD",
+   "n": "ETHAN ALLEN INTERIORS INC",
+   "s": "ETD",
+   "people": 3,
+   "usd": 192910.325
+  },
+  {
+   "t": "USCB",
+   "n": "USCB FINANCIAL HOLDINGS, INC.",
+   "s": "USCB",
+   "people": 3,
+   "usd": 118620.0
+  }
+ ],
+ "sells": [
+  {
+   "t": "EW",
+   "n": "Edwards Lifesciences Corp",
+   "s": "EW",
+   "people": 8,
+   "usd": 7190773.997299999
+  },
+  {
+   "t": "ENTA",
+   "n": "ENANTA PHARMACEUTICALS INC",
+   "s": "ENTA",
+   "people": 7,
+   "usd": 129921.12
+  },
+  {
+   "t": "ESTC",
+   "n": "Elastic N.V.",
+   "s": "ESTC",
+   "people": 6,
+   "usd": 9426083.31
+  },
+  {
+   "t": "HPE",
+   "n": "Hewlett Packard Enterprise Co",
+   "s": "HPE",
+   "people": 6,
+   "usd": 9147955.7042
+  },
+  {
+   "t": "BATRK",
+   "n": "Atlanta Braves Holdings, Inc.",
+   "s": "BATRK",
+   "people": 6,
+   "usd": 8503949.67
+  },
+  {
+   "t": "FROG",
+   "n": "JFrog Ltd",
+   "s": "FROG",
+   "people": 5,
+   "usd": 14546457.84
+  },
+  {
+   "t": "INSW",
+   "n": "International Seaways, Inc.",
+   "s": "INSW",
+   "people": 5,
+   "usd": 5100212.7402
+  },
+  {
+   "t": "BBNX",
+   "n": "Beta Bionics, Inc.",
+   "s": "BBNX",
+   "people": 5,
+   "usd": 590671.7796
+  },
+  {
+   "t": "PLRZ",
+   "n": "Polyrizon Ltd.",
+   "s": "PLRZ",
+   "people": 5,
+   "usd": 238591.97
+  },
+  {
+   "t": "SOPH",
+   "n": "SOPHiA GENETICS SA",
+   "s": "SOPH",
+   "people": 5,
+   "usd": 168027.806
+  }
+ ]
+}

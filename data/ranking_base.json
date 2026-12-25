@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-23",
   "buy": [
     {
       "issuer_cik": "1520006",
@@ -20,11 +20,6 @@
       "issuer_cik": "1108134",
       "name": "Beacon Financial Corp",
       "ticker": "BBT"
-    },
-    {
-      "issuer_cik": "1046179",
-      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ticker": "TSM"
     },
     {
       "issuer_cik": "1884516",
@@ -50,6 +45,11 @@
       "issuer_cik": "2080126",
       "name": "Forgent Power Solutions, Inc.",
       "ticker": "FPS"
+    },
+    {
+      "issuer_cik": "1046179",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ticker": "TSM"
     },
     {
       "issuer_cik": "1842279",
@@ -527,11 +527,6 @@
       "ticker": "CTVA"
     },
     {
-      "issuer_cik": "1812727",
-      "name": "Reliance Global Group, Inc.",
-      "ticker": "XGPU"
-    },
-    {
       "issuer_cik": "40417",
       "name": "GENERAL AMERICAN INVESTORS CO INC",
       "ticker": "GAM"
@@ -737,7 +732,7 @@
       "ticker": "AGIG"
     }
   ],
-  "new_filings": 11768,
+  "new_filings": 13159,
   "sell": [
     {
       "issuer_cik": "898173",

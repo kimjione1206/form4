@@ -45,11 +45,6 @@
     "ticker": "FPS"
   },
   {
-    "issuer_cik": "1046179",
-    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "ticker": "TSM"
-  },
-  {
     "issuer_cik": "1842279",
     "name": "OPAL Fuels Inc.",
     "ticker": "OPAL"
@@ -83,6 +78,11 @@
     "issuer_cik": "731653",
     "name": "UNITED BANCORP INC /OH/",
     "ticker": "UBCP"
+  },
+  {
+    "issuer_cik": "1046179",
+    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "ticker": "TSM"
   },
   {
     "issuer_cik": "2110117",
@@ -173,11 +173,6 @@
     "issuer_cik": "910073",
     "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
     "ticker": "FLG"
-  },
-  {
-    "issuer_cik": "1715497",
-    "name": "Borr Drilling Ltd",
-    "ticker": "BORR"
   },
   {
     "issuer_cik": "1469395",
@@ -375,11 +370,6 @@
     "ticker": "STWD"
   },
   {
-    "issuer_cik": "1909747",
-    "name": "Jushi Holdings Inc.",
-    "ticker": "JUSH"
-  },
-  {
     "issuer_cik": "849395",
     "name": "CRH PUBLIC LTD CO",
     "ticker": "CRH"
@@ -568,6 +558,11 @@
     "issuer_cik": "2084261",
     "name": "URSB Bancorp, Inc.",
     "ticker": "URSB"
+  },
+  {
+    "issuer_cik": "1909747",
+    "name": "Jushi Holdings Inc.",
+    "ticker": "JUSH"
   },
   {
     "issuer_cik": "55242",
