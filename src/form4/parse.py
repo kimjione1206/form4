@@ -18,7 +18,7 @@ DRIP_RE = re.compile(
     r"reinvest\w*\s+(of\s+)?(the\s+)?dividends?|dividends?\s+reinvest\w*|\bDRIP\b|dividend equivalent"
     r"|\bESPP\b|employee (stock|share) purchase plan|401\s?\(k\)|exercise of ([\w-]+ ){0,3}options?", re.I
 )
-PLAN_RE = re.compile(r"10b5-1", re.I)
+PLAN_RE = re.compile(r"10b-?5|pre-?arranged", re.I)  # 10b5-1 계획. 신고서에 "10b-5 plan"·"pre-arranged trading plan"으로도 적힌다
 # 주식 보상(RSU 등)을 받을 때 생긴 세금을 내려고 판 매도(sell-to-cover). 예: "sold to satisfy ... tax withholding obligations",
 # "sold to cover taxes ... upon the vesting of restricted stock units"
 TAX_RE = re.compile(r"tax(es)?\s+withholding|withholding\s+tax|sell[- ]to[- ]cover"

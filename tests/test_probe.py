@@ -29,10 +29,10 @@ def test_pick_adds_values_of_all_lines_in_one_filing():
 def test_wide_hits_report_words_the_strict_check_missed():
     xml = form4_xml(txs=[{"code": "S", "date": "2026-12-01", "shares": 10, "price": 5, "after": 1,
                           "footnotes": ["F1"]}],
-                    footnotes={"F1": "Sold under a pre-arranged trading plan adopted in May."})
+                    footnotes={"F1": "Sold under a trading arrangement adopted in May."})
     hits = probe.wide_hits(xml)
-    assert hits == [{"kind": "plan", "code": "S", "word": "pre-arranged",
-                     "text": "Sold under a pre-arranged trading plan adopted in May."}]
+    assert hits == [{"kind": "plan", "code": "S", "word": "trading arrangement",
+                     "text": "Sold under a trading arrangement adopted in May."}]
 
 
 def test_wide_hits_ignore_notes_the_strict_check_already_caught_and_holding_notes():

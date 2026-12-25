@@ -247,6 +247,15 @@ def test_plan_falls_back_to_document_flag_without_plan_footnotes():
     assert parse_form4(form4_xml(txs=[sale], footnotes=plan_note), "a", FILED)[0]["plan"] is True
 
 
+def test_plan_wording_variants():
+    for note in ["Effected pursuant to a Rule 10b5-trading plan.",  # 실제 신고서의 오타
+                 "Sold pursuant to a Rule 10b-5 trading plan adopted on August 21.",
+                 "Made pursuant to a pre-arranged trading plan and executed in Japanese Yen.",
+                 "Effected pursuant to a pre-arranged, pre-scheduled order instruction."]:
+        assert sale_with_note(note)["plan"] is True, note
+    assert sale_with_note("Shares were sold in multiple transactions.")["plan"] is False
+
+
 def test_rsu_settlement_same_day_does_not_mark_exercise():
     sale = {"code": "S", "date": "2026-09-30", "shares": 10, "price": 5, "after": 90}
     vest = {"code": "M", "date": "2026-09-30", "shares": 10, "price": 0, "after": 100}
