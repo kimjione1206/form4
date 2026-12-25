@@ -34,7 +34,8 @@ def company_lines(c: dict, rate: float, as_of: str) -> list[str]:
             return none
         return f"{label} {people}명" + (f" · {fmt_krw_short(usd, rate)} 원" if usd > 0 else "")
     return [part("임원·이사 장내 매수", c["people"], c["total_usd"], "장내 매수 없음"),
-            part("장내 매도", c["sale_people"], c["sale_usd"], "장내 매도 없음"),
+            part("매도" if any("공모·장외 매도" in r["tags"] for r in c["sale_rows"]) else "장내 매도",
+                 c["sale_people"], c["sale_usd"], "장내 매도 없음"),
             f"최근 {config.WINDOW_DAYS}일 · {as_of} 기준"]
 
 

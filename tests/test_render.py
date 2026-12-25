@@ -594,6 +594,19 @@ def test_summary_planned_sale_share():
     assert text([], 0.0).endswith("같은 기간 장내 매도 신고는 없어요.")
 
 
+def test_summary_does_not_call_offering_sales_market_sales():
+    def text(rows, sale_usd):
+        return "".join(t for t, _ in summary_segments(
+            result(sale_people=1, sale_usd=sale_usd, sale_rows=rows), 1400))
+    outside = {**UNPLANNED, "value": 970_000.0, "tags": ["공모·장외 매도", "간접"]}
+    assert text([outside], 970_000.0).endswith(
+        "어치를 매도했어요. 매도 금액 중 약 100%는 공모 때 팔거나 시장 밖에서 따로 판 거예요. "
+        "미리 정한 계획(10b5-1) 매도 표시는 없어요.")
+    assert text([outside, {**SELL, "value": 30_000.0}], 1_000_000.0).endswith(
+        "어치를 매도했어요. 매도 금액 중 약 97%는 공모 때 팔거나 시장 밖에서 따로 판 거예요. "
+        "매도 금액 중 약 3%는 미리 정한 계획(10b5-1)에 따른 매도예요.")
+
+
 def test_criteria_window_reason_and_about(tmp_path):
     render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path)
     page = (tmp_path / "criteria" / "index.html").read_text()

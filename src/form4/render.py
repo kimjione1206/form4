@@ -110,21 +110,31 @@ def summary_segments(c: dict, rate: float) -> list[tuple[str, bool]]:
 
 def _sale_segments(c: dict, rate: float) -> list[tuple[str, bool]]:
     if c["sale_people"]:
-        text = f"같은 기간 임원·이사 {c['sale_people']}명이 {fmt_krw(c['sale_usd'], rate)}어치를 장내 매도했어요."
+        outside = _sale_share(c, "공모·장외 매도")
+        text = (f"같은 기간 임원·이사 {c['sale_people']}명이 {fmt_krw(c['sale_usd'], rate)}어치를 "
+                f"{'' if outside else '장내 '}매도했어요.")
+        if outside:
+            text += f" 매도 금액 중 {outside} 공모 때 팔거나 시장 밖에서 따로 판 거예요."
         if c["sale_usd"] > 0:
             text += " " + _planned_sale_sentence(c)
         return [(text, False)]
     return [("같은 기간 장내 매도 신고는 없어요.", False)]
 
 
+def _sale_share(c: dict, tag: str) -> str:
+    """매도 금액 중 그 꼬리표가 붙은 매도의 비율("약 3%는"), 없으면 빈 문자열. 저장된 매도 줄의 표시·금액만 쓴다."""
+    tagged = sum(r["value"] for r in c["sale_rows"] if tag in r["tags"])
+    if not tagged:
+        return ""
+    share = tagged / c["sale_usd"] * 100
+    return "1% 미만은" if share < 1 else f"약 {round(share)}%는"
+
+
 def _planned_sale_sentence(c: dict) -> str:
-    """매도 금액 중 미리 정한 계획(10b5-1) 매도의 비율. 저장된 매도 줄의 계획 표시·금액만 쓴다."""
-    planned = sum(r["value"] for r in c["sale_rows"] if "계획 매도" in r["tags"])
-    share = planned / c["sale_usd"] * 100
-    if share == 0:
-        return "미리 정한 계획(10b5-1) 매도 표시는 없어요."
-    part = "1% 미만은" if share < 1 else f"약 {round(share)}%는"
-    return f"매도 금액 중 {part} 미리 정한 계획(10b5-1)에 따른 매도예요."
+    """미리 정한 계획(10b5-1) 매도의 비율."""
+    part = _sale_share(c, "계획 매도")
+    return (f"매도 금액 중 {part} 미리 정한 계획(10b5-1)에 따른 매도예요." if part
+            else "미리 정한 계획(10b5-1) 매도 표시는 없어요.")
 
 
 def company_description(c: dict, k: str, rate: float) -> str:

@@ -19,6 +19,8 @@ def test_counts_and_company_lines():
     assert og.company_lines(sold, 1400.0, "2026-10-02")[:2] == ["장내 매수 없음", "장내 매도 4명 · 28억 원"]
     no_price = result(sale_people=2, sale_usd=0.0)
     assert og.company_lines(no_price, 1400.0, "2026-10-02")[1] == "장내 매도 2명"
+    outside = result(sale_people=1, sale_usd=2_000_000.0, sale_rows=[{"tags": ["공모·장외 매도"]}])
+    assert og.company_lines(outside, 1400.0, "2026-10-02")[1] == "매도 1명 · 28억 원"
 
 
 def test_card_text_is_neutral():
