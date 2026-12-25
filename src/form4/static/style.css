@@ -142,7 +142,7 @@ a { color: var(--accent); } a:hover { color: #142660; }
   .band-note { width: min(1200px, 100% - 48px); margin: 0 auto; }
   .band-search { margin-top: 10px; max-width: 520px; }
   .search input, .search button { min-height: 40px; }
-  .c-search { width: min(1200px, 100% - 48px); margin: 0 auto; }
+  .c-search, .popular { width: min(1200px, 100% - 48px); margin: 0 auto; }
   /* 회사 페이지 검색: 한 줄(입력 + 찾기 + 안내), 결과는 아래 줄 */
   .search-compact { display: grid; grid-template-columns: minmax(0, 520px) auto; justify-content: start; align-items: center; gap: 6px 16px; }
   .search-compact .search-row, .search-compact .search-note { grid-row: 1; }
@@ -197,6 +197,9 @@ a { color: var(--accent); } a:hover { color: #142660; }
 
 /* 첫 화면 '많이 찾는 종목'·전체 회사 목록·같은 날 거래 회사 (외딴 회사 페이지를 잇는 링크) */
 .popular { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; }
+@media (max-width: 1023px) {  /* 휴대폰은 한 줄로 두고 옆으로 민다(목록이 첫 화면에 더 오도록) */
+  .popular { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
+}
 .popular a, .letters a, .company-list a { display: inline-flex; align-items: center; min-height: 44px; }
 .letters { display: flex; flex-wrap: wrap; gap: 0 12px; }
 .company-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 16px; }
