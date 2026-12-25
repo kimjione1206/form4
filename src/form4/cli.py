@@ -14,11 +14,11 @@ import httpx
 from form4 import config, past, probe, store, weekly
 from form4.briefing import briefing, snapshot
 from form4.fx import current_rate
-from form4.index import parse_company_index
+from form4.index import parse_company_index, parse_listing
 from form4.parse import extract_xml, parse_form4
 from form4.rank import profiles, sell_list
 from form4.render import render_site
-from form4.sec import SecClient, SecError, index_url
+from form4.sec import SecClient, SecError, index_url, listing_url
 from form4.tables import (build_todo, check_tables, ensure_company_info, load_json,
                           save_json)
 
@@ -68,6 +68,40 @@ def us_federal_holidays(year: int) -> set[date]:
     return {d for d in days if d.year == year}
 
 
+def posted_dates(dates, as_of, client, log):
+    """SEC 폴더 목록을 보고 색인이 없는 평일을 가려낸다 → (모을 날, 기준일).
+    뒤 날짜 색인이 이미 있으면 SEC가 쉰 날(12/24처럼 공휴일 표에 없는 휴무)이라 빼고,
+    뒤에도 없으면 쉰 날인지 늦는 날인지 모르니 전날까지만 반영한다(다음 실행 때 다시 본다)."""
+    need = [d for d in dates if d not in us_federal_holidays(d.year)]
+    listed = {}
+    for url in dict.fromkeys(listing_url(d) for d in need):
+        try:
+            days = parse_listing(client.get_text(url) or "")
+        except SecError:
+            days = {}
+        if not days:
+            return dates, as_of  # 목록을 못 읽으면 색인을 바로 요청한다(없으면 collect 가 실패로 알린다)
+        listed |= days
+    closed = set()
+    for i, d in enumerate(need):
+        kinds = listed.get(d, set())
+        if "company" in kinds:
+            continue
+        if kinds - {"index"}:  # 쉰 날에는 아무것도 없거나 빈 index 만 있다
+            raise RuntimeError(f"{d}: company 색인이 없고 SEC 폴더에는 {', '.join(sorted(kinds))} 색인만 있음"
+                               "(SEC가 색인 방식을 바꿨을 수 있음)")
+        if any(later > d and "company" in k for later, k in listed.items()):
+            log(f"{d}: SEC가 쉰 날(색인 없음), 건너뜀")
+            closed.add(d)
+            continue
+        if len(need) - i >= config.MAX_INDEX_WAIT:
+            raise RuntimeError(f"{d}부터 영업일 {len(need) - i}일째 SEC 일일 색인이 올라오지 않음")
+        log(f"{d}: 색인이 아직 없음, 전날까지만 반영")
+        dates, as_of = [x for x in dates if x < d], d - timedelta(days=1)
+        break
+    return [d for d in dates if d not in closed], as_of
+
+
 def collect(dates, client, log):
     new, skipped, total = [], [], 0
     for d in dates:
@@ -99,6 +133,7 @@ def collect(dates, client, log):
 def run(dates, as_of, now_utc, client, fx_client, data_dir: Path, dist_dir: Path, log=print):
     state = load_json(data_dir / "state.json", {"last_date": None, "fx": None})
     records = store.load(data_dir / "transactions.jsonl")
+    dates, as_of = posted_dates(dates, as_of, client, log)
     new, skipped, total = collect(dates, client, log)
     records = store.prune(store.merge(records, new), as_of, config.WINDOW_DAYS)
 

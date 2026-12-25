@@ -10,6 +10,7 @@ SAME_DAY_TOLERANCE = 1.2
 BULK_MIN_PEOPLE = 10  # 같은 거래일에 이만큼 이상이 사면 '하루 N명 일괄 매수' 꼬리표
 MAX_FAIL_RATIO = 0.05
 MAX_DAILY_DAYS = 5  # daily 한 번에 따라잡는 최대 영업일 수
+MAX_INDEX_WAIT = 3  # 새 일일 색인이 이만큼의 영업일째 안 올라오면 실패로 알린다
 MAX_PRICE_PER_SHARE = 20_000  # 주당 가격이 이보다 크면 신고서 원문 오류로 보고 계산에서 뺀다
 PRICE_CHECK_EXEMPT = {"BRK.A"}  # 실제로 주당 2만 달러가 넘는 종목
 PLACEHOLDER_TICKERS = {"", "NONE", "N/A"}  # 종목 코드 칸에 코드 대신 적힌 값

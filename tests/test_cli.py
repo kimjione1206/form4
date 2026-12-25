@@ -5,7 +5,7 @@ import httpx
 import pytest
 
 from form4 import cli
-from form4.sec import SecError, index_url
+from form4.sec import SecError, index_url, listing_url
 from helpers import form4_xml, submission
 
 NOW = datetime(2026, 10, 3, 21, 7, tzinfo=timezone.utc)  # 한국 10/4 06:07
@@ -127,6 +127,80 @@ def test_collect_skips_holiday_without_requesting_index():
 def test_collect_weekday_without_index_raises():
     with pytest.raises(RuntimeError, match="일일 색인 없음"):
         cli.collect([date(2026, 10, 2)], FakeSec({}), log=lambda m: None)
+
+
+def listing(**days):
+    """SEC 일일 색인 폴더 목록. 예: listing(d20261223="company master")"""
+    return json.dumps({"directory": {"item": [
+        {"name": f"{kind}.{day[1:]}.idx"} for day, kinds in days.items() for kind in kinds.split()]}})
+
+
+XMAS = date(2026, 12, 24)  # 목요일. 공휴일 표에는 없지만 대통령 명령으로 SEC가 쉬어 색인이 없는 날
+
+
+def test_sec_closure_outside_holiday_table_is_skipped(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    pages = site_pages(day=date(2026, 12, 28))
+    pages[listing_url(XMAS)] = listing(d20261223="company master", d20261224="index", d20261228="company master")
+    sec, logs = RecordingSec(pages), []
+    cli.run([XMAS, date(2026, 12, 25), date(2026, 12, 28)], date(2026, 12, 28), NOW, sec, fx(), data, dist,
+            log=logs.append)
+    assert "2026-12-24: SEC가 쉰 날(색인 없음), 건너뜀" in logs
+    assert index_url(XMAS) not in sec.calls  # 없는 색인은 요청하지 않는다
+    assert json.loads((data / "state.json").read_text())["last_date"] == "2026-12-28"
+    assert "미국 12/28 접수분까지" in (dist / "index.html").read_text()
+
+
+def test_index_not_posted_yet_keeps_previous_day_and_retries_later(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    (data / "state.json").write_text('{"last_date": "2026-12-23", "fx": null}')
+    sec = FakeSec({listing_url(XMAS): listing(d20261222="company", d20261223="company")})
+    # 12/27(일)에 돌아도 뒤 날짜 색인이 없으니 쉰 날인지 늦는 날인지 모른다 → 12/23까지만 반영하고 다음에 다시 본다
+    cli.run([XMAS, date(2026, 12, 25)], date(2026, 12, 26), NOW, sec, fx(), data, dist, log=lambda m: None)
+    assert json.loads((data / "state.json").read_text())["last_date"] == "2026-12-23"
+    home = (dist / "index.html").read_text()
+    assert "미국 12/23 접수분까지" in home and "새로 들어온 신고가 없어요" in home
+
+
+def test_posted_days_before_a_missing_one_are_still_collected(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    pages = site_pages(day=date(2026, 12, 23))
+    pages[listing_url(XMAS)] = listing(d20261223="company")
+    logs = []
+    cli.run([date(2026, 12, 23), XMAS], XMAS, NOW, FakeSec(pages), fx(), data, dist, log=logs.append)
+    assert "2026-12-23: 신고서 3건, 건너뜀 0건" in logs
+    assert json.loads((data / "state.json").read_text())["last_date"] == "2026-12-23"
+
+
+def test_no_new_index_for_three_business_days_raises():
+    days = [date(2026, 12, 28), date(2026, 12, 29), date(2026, 12, 30)]
+    sec = FakeSec({listing_url(XMAS): listing(d20261223="company")})
+    assert cli.posted_dates(days[:2], days[1], sec, log=lambda m: None) == ([], date(2026, 12, 27))
+    with pytest.raises(RuntimeError, match="2026-12-28부터 영업일 3일째"):
+        cli.posted_dates(days, days[2], sec, log=lambda m: None)
+
+
+def test_changed_index_kind_raises_with_what_sec_has():
+    sec = FakeSec({listing_url(XMAS): listing(d20261228="form master", d20261229="company form")})
+    with pytest.raises(RuntimeError, match="2026-12-28: company 색인이 없고 SEC 폴더에는 form, master"):
+        cli.posted_dates([date(2026, 12, 28)], date(2026, 12, 28), sec, log=lambda m: None)
+
+
+def test_unreadable_listing_falls_back_to_requesting_the_index():
+    days = [date(2026, 10, 2)]
+    for sec in (FakeSec({}), FakeSec({listing_url(days[0]): "<html>"}), FlakySec({}, listing_url(days[0]))):
+        assert cli.posted_dates(days, days[0], sec, log=lambda m: None) == (days, days[0])
+
+
+def test_listing_is_not_requested_on_weekends_and_holidays():
+    sec = RecordingSec({})
+    assert cli.posted_dates([], date(2026, 12, 26), sec, log=lambda m: None) == ([], date(2026, 12, 26))
+    assert cli.posted_dates([date(2026, 12, 25)], date(2026, 12, 25), sec, log=lambda m: None) == (
+        [date(2026, 12, 25)], date(2026, 12, 25))
+    assert sec.calls == []
 
 
 def test_check_tables_exit_code(tmp_path, monkeypatch):

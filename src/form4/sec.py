@@ -13,12 +13,18 @@ class SecError(RuntimeError):
     pass
 
 
-def index_url(d: date) -> str:
+def _index_dir(d: date) -> str:
     quarter = (d.month - 1) // 3 + 1
-    return (
-        f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{quarter}/"
-        f"company.{d:%Y%m%d}.idx"
-    )
+    return f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{quarter}/"
+
+
+def index_url(d: date) -> str:
+    return _index_dir(d) + f"company.{d:%Y%m%d}.idx"
+
+
+def listing_url(d: date) -> str:
+    """그 날짜가 든 분기 폴더의 파일 목록(어떤 날짜 색인이 올라와 있는지)."""
+    return _index_dir(d) + "index.json"
 
 
 def submissions_url(cik: str) -> str:

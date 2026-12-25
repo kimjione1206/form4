@@ -25,6 +25,7 @@ class FilingRef:
         return "https://www.sec.gov/Archives/" + self.path
 
 
+LISTED = re.compile(r'"name":\s*"(\w+)\.(\d{8})\.')
 LINE = re.compile(r"^.*\S\s+(?P<form>\S+)\s+\d+\s+(?P<filed>\d{8})\s+(?P<path>edgar/\S+)\s*$")
 
 
@@ -42,3 +43,11 @@ def parse_company_index(text: str) -> list[FilingRef]:
         filed = datetime.strptime(m["filed"], "%Y%m%d").date()
         refs.append(FilingRef(accession, m["form"], filed, path))
     return refs
+
+
+def parse_listing(text: str) -> dict[date, set[str]]:
+    """SEC 일일 색인 폴더의 파일 목록(index.json) → 날짜별로 올라와 있는 색인 종류."""
+    days = {}
+    for kind, day in LISTED.findall(text):
+        days.setdefault(datetime.strptime(day, "%Y%m%d").date(), set()).add(kind)
+    return days

@@ -1,6 +1,6 @@
 from datetime import date
 
-from form4.index import parse_company_index
+from form4.index import parse_company_index, parse_listing
 
 SAMPLE = """Description:           Daily Index of EDGAR Dissemination Feed by Company Name
 Last Data Received:    Dec 7, 2026
@@ -34,3 +34,11 @@ def test_keeps_only_form4_and_dedupes_by_accession():
 
 def test_header_lines_are_ignored():
     assert parse_company_index(SAMPLE.split("-----")[0]) == []
+
+
+def test_parse_listing_gives_index_kinds_per_day():
+    text = ('{"directory":{"item":[{"last-modified":"12\\/23\\/2026 10:08:15 PM","name":"company.20261223.idx","size":"7 KB"},'
+            '{"name":"master.20261223.idx"},{"name":"index.20261224.json"},{"name":"company.zip"}],'
+            '"name":"daily-index\\/2026\\/QTR4\\/"}}')
+    assert parse_listing(text) == {date(2026, 12, 23): {"company", "master"}, date(2026, 12, 24): {"index"}}
+    assert parse_listing("<html>") == {}

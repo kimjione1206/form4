@@ -3,7 +3,7 @@ from datetime import date
 import httpx
 import pytest
 
-from form4.sec import SecClient, SecError, index_url, submissions_url
+from form4.sec import SecClient, SecError, index_url, listing_url, submissions_url
 
 
 def test_index_url_uses_quarter():
@@ -11,6 +11,10 @@ def test_index_url_uses_quarter():
         "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/company.20261002.idx"
     )
     assert "/QTR1/" in index_url(date(2026, 3, 31))
+
+
+def test_listing_url_is_the_quarter_folder():
+    assert listing_url(date(2026, 12, 24)) == "https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/index.json"
 
 
 def test_submissions_url_pads_cik():
