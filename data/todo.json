@@ -61,8 +61,40 @@
   ],
   "names": [
     {
+      "n": "BIO-RAD LABORATORIES, INC.",
+      "t": "BIO"
+    },
+    {
+      "n": "Light & Wonder, Inc.",
+      "t": "LNW"
+    },
+    {
       "n": "GOLAR LNG LTD",
       "t": "GLNG"
+    },
+    {
+      "n": "WATSCO INC",
+      "t": "WSO"
+    },
+    {
+      "n": "VTEX",
+      "t": "VTEX"
+    },
+    {
+      "n": "CALIX, INC",
+      "t": "CALX"
+    },
+    {
+      "n": "ZILLOW GROUP, INC.",
+      "t": "Z"
+    },
+    {
+      "n": "Service Properties Trust",
+      "t": "SVC"
+    },
+    {
+      "n": "MOOG INC.",
+      "t": "MOGA"
     },
     {
       "n": "Greenwich LifeSciences, Inc.",
@@ -75,6 +107,22 @@
     {
       "n": "Cipher Digital Inc.",
       "t": "CIFR"
+    },
+    {
+      "n": "SIRIUS XM HOLDINGS INC.",
+      "t": "SIRI"
+    },
+    {
+      "n": "KILROY REALTY CORP",
+      "t": "KRC"
+    },
+    {
+      "n": "CRAWFORD & CO",
+      "t": "CRDA"
+    },
+    {
+      "n": "GREIF, INC",
+      "t": "GEF"
     },
     {
       "n": "RAVE RESTAURANT GROUP, INC.",

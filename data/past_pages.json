@@ -793,7 +793,7 @@
   },
   "ALMS": {
     "cik": "1847367",
-    "last": null,
+    "last": "2026-11-02",
     "n": "ALUMIS INC.",
     "t": "ALMS"
   },
@@ -901,7 +901,7 @@
   },
   "AMCR": {
     "cik": "1748790",
-    "last": null,
+    "last": "2026-12-03",
     "n": "Amcor plc",
     "t": "AMCR"
   },
@@ -1339,7 +1339,7 @@
   },
   "ARDT": {
     "cik": "1756655",
-    "last": null,
+    "last": "2026-12-04",
     "n": "Ardent Health, Inc.",
     "t": "ARDT"
   },
@@ -1447,7 +1447,7 @@
   },
   "ARVN": {
     "cik": "1655759",
-    "last": null,
+    "last": "2026-11-09",
     "n": "ARVINAS, INC.",
     "t": "ARVN"
   },
@@ -1593,7 +1593,8 @@
     "cik": "750004",
     "last": "2026-11-29",
     "n": "Light & Wonder, Inc.",
-    "t": "ASX:LNW"
+    "t": "ASX:LNW",
+    "to": "LNW"
   },
   "ASYS": {
     "cik": "720500",
@@ -1639,7 +1640,7 @@
   },
   "ATHM": {
     "cik": "1527636",
-    "last": null,
+    "last": "2026-12-17",
     "n": "Autohome Inc.",
     "t": "ATHM"
   },
@@ -2067,7 +2068,8 @@
     "cik": "1130713",
     "last": "2026-08-12",
     "n": "BED BATH & BEYOND, INC.",
-    "t": "BBBY"
+    "t": "BBBY",
+    "to": "NXH"
   },
   "BBCI": {
     "cik": "1986694",
@@ -2107,7 +2109,7 @@
   },
   "BBOT": {
     "cik": "1869105",
-    "last": null,
+    "last": "2026-11-18",
     "n": "BridgeBio Oncology Therapeutics, Inc.",
     "t": "BBOT"
   },
@@ -2411,11 +2413,18 @@
     "n": "BILL Holdings, Inc.",
     "t": "BILL"
   },
+  "BIO": {
+    "cik": "12208",
+    "last": "2026-12-14",
+    "n": "BIO-RAD LABORATORIES, INC.",
+    "t": "BIO"
+  },
   "BIOBIO.B": {
     "cik": "12208",
     "last": "2026-12-14",
     "n": "BIO-RAD LABORATORIES, INC.",
-    "t": "BIO BIO.B"
+    "t": "BIO BIO.B",
+    "to": "BIO"
   },
   "BIOF": {
     "cik": "1549145",
@@ -2449,7 +2458,7 @@
   },
   "BJDX": {
     "cik": "1704287",
-    "last": null,
+    "last": "2026-12-10",
     "n": "Bluejay Diagnostics, Inc.",
     "t": "BJDX"
   },
@@ -2805,7 +2814,8 @@
     "cik": "1067983",
     "last": "2026-09-28",
     "n": "BERKSHIRE HATHAWAY INC",
-    "t": "BRK.A"
+    "t": "BRK.A",
+    "to": "BRK.B"
   },
   "BRK.B": {
     "cik": "1067983",
@@ -2959,7 +2969,7 @@
   },
   "BTT": {
     "cik": "1528437",
-    "last": null,
+    "last": "2026-12-15",
     "n": "BlackRock Municipal 2030 Target Term Trust",
     "t": "BTT"
   },
@@ -3043,7 +3053,7 @@
   },
   "BWAY": {
     "cik": "1505065",
-    "last": null,
+    "last": "2026-12-17",
     "n": "Brainsway Ltd.",
     "t": "BWAY"
   },
@@ -3189,7 +3199,7 @@
     "cik": "1406666",
     "last": "2026-11-06",
     "n": "CALIX, INC",
-    "t": "(CALX)"
+    "t": "CALX"
   },
   "CALY": {
     "cik": "837465",
@@ -3211,7 +3221,7 @@
   },
   "CANG": {
     "cik": "1725123",
-    "last": null,
+    "last": "2026-12-07",
     "n": "Cango Inc.",
     "t": "CANG"
   },
@@ -3307,7 +3317,7 @@
   },
   "CBFV": {
     "cik": "1605301",
-    "last": "2026-11-24",
+    "last": "2026-12-07",
     "n": "CB Financial Services, Inc.",
     "t": "CBFV"
   },
@@ -3913,7 +3923,7 @@
   },
   "CLSK": {
     "cik": "827876",
-    "last": null,
+    "last": "2026-12-04",
     "n": "CLEANSPARK, INC.",
     "t": "CLSK"
   },
@@ -4069,7 +4079,7 @@
   },
   "CNC": {
     "cik": "1071739",
-    "last": null,
+    "last": "2026-11-24",
     "n": "CENTENE CORP",
     "t": "CNC"
   },
@@ -4147,7 +4157,7 @@
   },
   "CODX": {
     "cik": "1692415",
-    "last": null,
+    "last": "2026-11-23",
     "n": "Co-Diagnostics, Inc.",
     "t": "CODX"
   },
@@ -4373,11 +4383,18 @@
     "n": "Cricut, Inc.",
     "t": "CRCT"
   },
+  "CRDA": {
+    "cik": "25475",
+    "last": "2026-12-07",
+    "n": "CRAWFORD & CO",
+    "t": "CRDA"
+  },
   "CRDACRDB": {
     "cik": "25475",
     "last": "2026-12-07",
     "n": "CRAWFORD & CO",
-    "t": "CRDA CRDB"
+    "t": "CRDA CRDB",
+    "to": "CRDA"
   },
   "CRDO": {
     "cik": "1807794",
@@ -4975,7 +4992,7 @@
   },
   "DARE": {
     "cik": "1401914",
-    "last": null,
+    "last": "2026-11-19",
     "n": "Dare Bioscience, Inc.",
     "t": "DARE"
   },
@@ -5305,7 +5322,7 @@
   },
   "DNA": {
     "cik": "1830214",
-    "last": null,
+    "last": "2026-12-14",
     "n": "Ginkgo Bioworks Holdings, Inc.",
     "t": "DNA"
   },
@@ -5353,7 +5370,7 @@
   },
   "DOLE": {
     "cik": "1857475",
-    "last": null,
+    "last": "2026-11-10",
     "n": "Dole plc",
     "t": "DOLE"
   },
@@ -5601,7 +5618,8 @@
     "cik": "1478454",
     "last": "2026-11-20",
     "n": "Eagle Bancorp Montana, Inc.",
-    "t": "EBMT"
+    "t": "EBMT",
+    "to": "OBMT"
   },
   "EBS": {
     "cik": "1367644",
@@ -5755,7 +5773,7 @@
   },
   "EGHT": {
     "cik": "1023731",
-    "last": "2026-11-05",
+    "last": "2026-11-23",
     "n": "8X8 INC /DE/",
     "t": "EGHT"
   },
@@ -5773,7 +5791,7 @@
   },
   "EHLD": {
     "cik": "2032779",
-    "last": null,
+    "last": "2026-10-26",
     "n": "Euroholdings Ltd.",
     "t": "EHLD"
   },
@@ -5923,7 +5941,7 @@
   },
   "ENBP": {
     "cik": "1437479",
-    "last": null,
+    "last": "2026-11-24",
     "n": "ENB Financial Corp",
     "t": "ENBP"
   },
@@ -5947,7 +5965,7 @@
   },
   "ENOV": {
     "cik": "1420800",
-    "last": "2026-11-19",
+    "last": "2026-11-24",
     "n": "Enovis CORP",
     "t": "ENOV"
   },
@@ -6331,7 +6349,7 @@
   },
   "EXFY": {
     "cik": "1476840",
-    "last": null,
+    "last": "2026-11-09",
     "n": "Expensify, Inc.",
     "t": "EXFY"
   },
@@ -6517,7 +6535,7 @@
   },
   "FCEL": {
     "cik": "886128",
-    "last": null,
+    "last": "2026-12-22",
     "n": "FUELCELL ENERGY INC",
     "t": "FCEL"
   },
@@ -7427,11 +7445,18 @@
     "n": "GENERAL ELECTRIC CO",
     "t": "GE"
   },
+  "GEF": {
+    "cik": "43920",
+    "last": "2026-12-10",
+    "n": "GREIF, INC",
+    "t": "GEF"
+  },
   "GEFGEF-B": {
     "cik": "43920",
     "last": "2026-12-10",
     "n": "GREIF, INC",
-    "t": "GEF, GEF-B"
+    "t": "GEF, GEF-B",
+    "to": "GEF"
   },
   "GEMI": {
     "cik": "2055592",
@@ -7951,7 +7976,7 @@
   },
   "GTM": {
     "cik": "1794515",
-    "last": null,
+    "last": "2026-11-03",
     "n": "ZoomInfo Technologies Inc.",
     "t": "GTM"
   },
@@ -8155,7 +8180,7 @@
   },
   "HGBL": {
     "cik": "849145",
-    "last": null,
+    "last": "2026-12-01",
     "n": "Heritage Global Inc.",
     "t": "HGBL"
   },
@@ -8209,7 +8234,7 @@
   },
   "HIT": {
     "cik": "2019505",
-    "last": null,
+    "last": "2026-12-08",
     "n": "Health In Tech, Inc.",
     "t": "HIT"
   },
@@ -8599,7 +8624,7 @@
   },
   "HYPR": {
     "cik": "1833769",
-    "last": null,
+    "last": "2026-11-24",
     "n": "Hyperfine, Inc.",
     "t": "HYPR"
   },
@@ -8623,7 +8648,7 @@
   },
   "IBATF": {
     "cik": "1786318",
-    "last": null,
+    "last": "2026-11-03",
     "n": "INTERNATIONAL BATTERY METALS LTD.",
     "t": "IBATF"
   },
@@ -8767,7 +8792,7 @@
   },
   "IEX": {
     "cik": "832101",
-    "last": null,
+    "last": "2026-10-31",
     "n": "IDEX CORP /DE/",
     "t": "IEX"
   },
@@ -9001,7 +9026,7 @@
   },
   "INTZ": {
     "cik": "736012",
-    "last": null,
+    "last": "2026-11-17",
     "n": "INTRUSION INC",
     "t": "INTZ"
   },
@@ -9013,7 +9038,7 @@
   },
   "INVX": {
     "cik": "1042893",
-    "last": "2026-11-12",
+    "last": "2026-11-16",
     "n": "Innovex International, Inc.",
     "t": "INVX"
   },
@@ -9079,7 +9104,7 @@
   },
   "IPSC": {
     "cik": "1850119",
-    "last": null,
+    "last": "2026-12-14",
     "n": "Century Therapeutics, Inc.",
     "t": "IPSC"
   },
@@ -9295,7 +9320,7 @@
   },
   "JBI": {
     "cik": "1839839",
-    "last": null,
+    "last": "2026-11-25",
     "n": "Janus International Group, Inc.",
     "t": "JBI"
   },
@@ -9619,7 +9644,7 @@
   },
   "KNDI": {
     "cik": "1720250",
-    "last": null,
+    "last": "2026-12-11",
     "n": "Kandi Technologies Group, Inc.",
     "t": "KNDI"
   },
@@ -9675,11 +9700,12 @@
     "cik": "1503802",
     "last": null,
     "n": "Karyopharm Therapeutics Inc.",
-    "t": "KPTI"
+    "t": "KPTI",
+    "to": "KPTIQ"
   },
   "KPTIQ": {
     "cik": "1503802",
-    "last": null,
+    "last": "2026-12-18",
     "n": "Karyopharm Therapeutics Inc.",
     "t": "KPTIQ"
   },
@@ -9688,6 +9714,12 @@
     "last": "2026-12-07",
     "n": "KROGER CO",
     "t": "KR"
+  },
+  "KRC": {
+    "cik": "1025996",
+    "last": "2026-10-27",
+    "n": "KILROY REALTY CORP",
+    "t": "KRC"
   },
   "KRG": {
     "cik": "1286043",
@@ -9937,7 +9969,7 @@
   },
   "LBSR": {
     "cik": "1172178",
-    "last": null,
+    "last": "2026-12-10",
     "n": "LIBERTY STAR URANIUM & METALS CORP.",
     "t": "LBSR"
   },
@@ -9955,7 +9987,7 @@
   },
   "LCID": {
     "cik": "1811210",
-    "last": null,
+    "last": "2026-12-01",
     "n": "Lucid Group, Inc.",
     "t": "LCID"
   },
@@ -9981,7 +10013,8 @@
     "cik": "1339688",
     "last": "2026-10-23",
     "n": "Lion Copper Corp.",
-    "t": "LCU"
+    "t": "LCU",
+    "to": "LCGMD"
   },
   "LCUT": {
     "cik": "874396",
@@ -10289,6 +10322,12 @@
     "n": "ALLIANT ENERGY CORP",
     "t": "LNT"
   },
+  "LNW": {
+    "cik": "750004",
+    "last": "2026-11-29",
+    "n": "Light & Wonder, Inc.",
+    "t": "LNW"
+  },
   "LOAN": {
     "cik": "1080340",
     "last": "2026-11-12",
@@ -10501,7 +10540,7 @@
   },
   "LVWR": {
     "cik": "1898795",
-    "last": null,
+    "last": "2026-12-11",
     "n": "LiveWire Group, Inc.",
     "t": "LVWR"
   },
@@ -10549,7 +10588,7 @@
   },
   "LYEL": {
     "cik": "1806952",
-    "last": null,
+    "last": "2026-12-10",
     "n": "Lyell Immunopharma, Inc.",
     "t": "LYEL"
   },
@@ -10795,7 +10834,7 @@
   },
   "MCRB": {
     "cik": "1609809",
-    "last": null,
+    "last": "2026-11-16",
     "n": "Seres Therapeutics, Inc.",
     "t": "MCRB"
   },
@@ -10903,7 +10942,7 @@
   },
   "MERC": {
     "cik": "1333274",
-    "last": null,
+    "last": "2026-11-25",
     "n": "MERCER INTERNATIONAL INC.",
     "t": "MERC"
   },
@@ -10993,7 +11032,7 @@
   },
   "MHD": {
     "cik": "1034665",
-    "last": null,
+    "last": "2026-12-15",
     "n": "BLACKROCK MUNIHOLDINGS FUND, INC.",
     "t": "MHD"
   },
@@ -11201,11 +11240,18 @@
     "n": "Modular Medical, Inc.",
     "t": "MODD"
   },
+  "MOGA": {
+    "cik": "67887",
+    "last": "2026-11-11",
+    "n": "MOOG INC.",
+    "t": "MOGA"
+  },
   "MOGAMOGB": {
     "cik": "67887",
     "last": "2026-11-11",
     "n": "MOOG INC.",
-    "t": "MOGA/MOGB"
+    "t": "MOGA/MOGB",
+    "to": "MOGA"
   },
   "MOH": {
     "cik": "1179929",
@@ -11269,7 +11315,7 @@
   },
   "MPT": {
     "cik": "1287865",
-    "last": null,
+    "last": "2026-11-17",
     "n": "MEDICAL PROPERTIES TRUST INC",
     "t": "MPT"
   },
@@ -11293,7 +11339,7 @@
   },
   "MQY": {
     "cik": "890196",
-    "last": null,
+    "last": "2026-12-15",
     "n": "BLACKROCK MUNIYIELD QUALITY FUND, INC.",
     "t": "MQY"
   },
@@ -11509,7 +11555,7 @@
   },
   "MUA": {
     "cik": "901243",
-    "last": null,
+    "last": "2026-12-15",
     "n": "BLACKROCK MUNIASSETS FUND, INC.",
     "t": "MUA"
   },
@@ -11625,7 +11671,8 @@
     "cik": "945394",
     "last": "2026-12-14",
     "n": "Service Properties Trust",
-    "t": "NASDAQ:SVC"
+    "t": "NASDAQ:SVC",
+    "to": "SVC"
   },
   "NAT": {
     "cik": "1000177",
@@ -11671,7 +11718,7 @@
   },
   "NBP": {
     "cik": "1778016",
-    "last": "2026-12-04",
+    "last": "2026-12-18",
     "n": "NovaBridge Biosciences",
     "t": "NBP"
   },
@@ -12057,7 +12104,8 @@
     "cik": "1759546",
     "last": "2026-08-28",
     "n": "Stark Novus Financial Inc.",
-    "t": "NRDE"
+    "t": "NRDE",
+    "to": "SNFI"
   },
   "NRDY": {
     "cik": "1819404",
@@ -12295,7 +12343,7 @@
   },
   "NVNO": {
     "cik": "1661053",
-    "last": null,
+    "last": "2026-12-22",
     "n": "enVVeno Medical Corp",
     "t": "NVNO"
   },
@@ -12349,7 +12397,7 @@
   },
   "NWN": {
     "cik": "1733998",
-    "last": "2026-12-18",
+    "last": "2026-12-21",
     "n": "Northwest Natural Holding Co",
     "t": "NWN"
   },
@@ -12447,13 +12495,15 @@
     "cik": "910073",
     "last": "2026-11-20",
     "n": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
-    "t": "NYSE:FLG"
+    "t": "NYSE:FLG",
+    "to": "FLG"
   },
   "NYSEKRC": {
     "cik": "1025996",
     "last": "2026-10-27",
     "n": "KILROY REALTY CORP",
-    "t": "NYSE: KRC"
+    "t": "NYSE: KRC",
+    "to": "KRC"
   },
   "NYSETRN": {
     "cik": "99780",
@@ -12465,7 +12515,8 @@
     "cik": "1793663",
     "last": "2026-12-16",
     "n": "VTEX",
-    "t": "NYSE: VTEX"
+    "t": "NYSE: VTEX",
+    "to": "VTEX"
   },
   "O": {
     "cik": "726728",
@@ -12565,7 +12616,7 @@
   },
   "OFIX": {
     "cik": "884624",
-    "last": null,
+    "last": "2026-12-01",
     "n": "Orthofix Medical Inc.",
     "t": "OFIX"
   },
@@ -12631,7 +12682,7 @@
   },
   "OKUR": {
     "cik": "1637715",
-    "last": null,
+    "last": "2026-12-21",
     "n": "OnKure Therapeutics, Inc.",
     "t": "OKUR"
   },
@@ -13171,7 +13222,7 @@
   },
   "PCAR": {
     "cik": "75362",
-    "last": null,
+    "last": "2026-11-04",
     "n": "PACCAR INC",
     "t": "PCAR"
   },
@@ -13405,7 +13456,7 @@
   },
   "PGC": {
     "cik": "1050743",
-    "last": "2026-11-10",
+    "last": "2026-11-30",
     "n": "PEAPACK GLADSTONE FINANCIAL CORP",
     "t": "PGC"
   },
@@ -13441,7 +13492,7 @@
   },
   "PHI": {
     "cik": "78150",
-    "last": "2026-11-27",
+    "last": "2026-12-16",
     "n": "PLDT Inc.",
     "t": "PHI"
   },
@@ -13699,7 +13750,7 @@
   },
   "PNTG": {
     "cik": "1766400",
-    "last": null,
+    "last": "2026-11-17",
     "n": "Pennant Group, Inc.",
     "t": "PNTG"
   },
@@ -13795,7 +13846,7 @@
   },
   "PRCT": {
     "cik": "1588978",
-    "last": "2026-11-06",
+    "last": "2026-12-08",
     "n": "PROCEPT BioRobotics Corp",
     "t": "PRCT"
   },
@@ -13909,7 +13960,7 @@
   },
   "PRZO": {
     "cik": "1916241",
-    "last": null,
+    "last": "2026-12-14",
     "n": "ParaZero Technologies Ltd.",
     "t": "PRZO"
   },
@@ -14521,7 +14572,7 @@
   },
   "RF": {
     "cik": "1281761",
-    "last": null,
+    "last": "2026-11-13",
     "n": "REGIONS FINANCIAL CORP",
     "t": "RF"
   },
@@ -14683,7 +14734,7 @@
   },
   "RLYB": {
     "cik": "1739410",
-    "last": null,
+    "last": "2026-10-27",
     "n": "Rallybio Corp",
     "t": "RLYB"
   },
@@ -15091,7 +15142,7 @@
   },
   "SARO": {
     "cik": "2025410",
-    "last": null,
+    "last": "2026-12-11",
     "n": "StandardAero, Inc.",
     "t": "SARO"
   },
@@ -15265,7 +15316,7 @@
   },
   "SEAT": {
     "cik": "1856031",
-    "last": null,
+    "last": "2026-12-14",
     "n": "Vivid Seats Inc.",
     "t": "SEAT"
   },
@@ -15277,7 +15328,7 @@
   },
   "SEER": {
     "cik": "1726445",
-    "last": null,
+    "last": "2026-11-18",
     "n": "Seer, Inc.",
     "t": "SEER"
   },
@@ -15519,7 +15570,7 @@
     "cik": "908937",
     "last": "2026-11-27",
     "n": "SIRIUS XM HOLDINGS INC.",
-    "t": "(SIRI)"
+    "t": "SIRI"
   },
   "SITC": {
     "cik": "894315",
@@ -15649,7 +15700,7 @@
   },
   "SLNH": {
     "cik": "64463",
-    "last": null,
+    "last": "2026-12-01",
     "n": "Soluna Holdings, Inc",
     "t": "SLNH"
   },
@@ -15657,7 +15708,8 @@
     "cik": "64463",
     "last": "2026-08-28",
     "n": "Soluna Holdings, Inc",
-    "t": "SLNHP"
+    "t": "SLNHP",
+    "to": "SLNH"
   },
   "SLQT": {
     "cik": "1794783",
@@ -15763,7 +15815,7 @@
   },
   "SMSI": {
     "cik": "948708",
-    "last": null,
+    "last": "2026-12-09",
     "n": "SMITH MICRO SOFTWARE, INC.",
     "t": "SMSI"
   },
@@ -15919,7 +15971,7 @@
   },
   "SOUN": {
     "cik": "1840856",
-    "last": "2026-12-15",
+    "last": "2026-12-22",
     "n": "SOUNDHOUND AI, INC.",
     "t": "SOUN"
   },
@@ -15997,7 +16049,7 @@
   },
   "SPPL": {
     "cik": "1948697",
-    "last": null,
+    "last": "2026-11-04",
     "n": "SIMPPLE LTD.",
     "t": "SPPL"
   },
@@ -16243,7 +16295,7 @@
   },
   "STOK": {
     "cik": "1623526",
-    "last": "2026-11-02",
+    "last": "2026-12-02",
     "n": "Stoke Therapeutics, Inc.",
     "t": "STOK"
   },
@@ -16330,6 +16382,12 @@
     "last": "2026-11-23",
     "n": "Sunrise Realty Trust, Inc.",
     "t": "SUNS"
+  },
+  "SVC": {
+    "cik": "945394",
+    "last": "2026-12-14",
+    "n": "Service Properties Trust",
+    "t": "SVC"
   },
   "SVCO": {
     "cik": "1943289",
@@ -16945,7 +17003,7 @@
   },
   "TNYA": {
     "cik": "1858848",
-    "last": null,
+    "last": "2026-11-17",
     "n": "Tenaya Therapeutics, Inc.",
     "t": "TNYA"
   },
@@ -17557,7 +17615,7 @@
   },
   "UPB": {
     "cik": "2022626",
-    "last": null,
+    "last": "2026-12-16",
     "n": "Upstream Bio, Inc.",
     "t": "UPB"
   },
@@ -17703,7 +17761,8 @@
     "cik": "102109",
     "last": "2026-09-30",
     "n": "UNIVERSAL SAFETY PRODUCTS, INC.",
-    "t": "UUU"
+    "t": "UUU",
+    "to": "DCM"
   },
   "UVE": {
     "cik": "891166",
@@ -17953,7 +18012,7 @@
   },
   "VJET": {
     "cik": "1716621",
-    "last": null,
+    "last": "2026-12-08",
     "n": "Flyte Aviation, Inc.",
     "t": "VJET"
   },
@@ -18061,7 +18120,7 @@
   },
   "VRRM": {
     "cik": "1682745",
-    "last": null,
+    "last": "2026-11-09",
     "n": "VERRA MOBILITY Corp",
     "t": "VRRM"
   },
@@ -18148,6 +18207,12 @@
     "last": "2026-12-01",
     "n": "Victoria's Secret & Co.",
     "t": "VSXY"
+  },
+  "VTEX": {
+    "cik": "1793663",
+    "last": "2026-12-16",
+    "n": "VTEX",
+    "t": "VTEX"
   },
   "VTIX": {
     "cik": "1606242",
@@ -18545,11 +18610,18 @@
     "n": "WILLIAMS SONOMA INC",
     "t": "WSM"
   },
+  "WSO": {
+    "cik": "105016",
+    "last": "2026-12-15",
+    "n": "WATSCO INC",
+    "t": "WSO"
+  },
   "WSOWSOB": {
     "cik": "105016",
     "last": "2026-12-15",
     "n": "WATSCO INC",
-    "t": "WSO; WSOB"
+    "t": "WSO; WSOB",
+    "to": "WSO"
   },
   "WST": {
     "cik": "105770",
@@ -18775,7 +18847,7 @@
   },
   "XPON": {
     "cik": "1894954",
-    "last": null,
+    "last": "2026-12-14",
     "n": "Expion Energy, Inc.",
     "t": "XPON"
   },
@@ -18893,11 +18965,18 @@
     "n": "Yum China Holdings, Inc.",
     "t": "YUMC"
   },
+  "Z": {
+    "cik": "1617640",
+    "last": "2026-12-11",
+    "n": "ZILLOW GROUP, INC.",
+    "t": "Z"
+  },
   "ZANDZG": {
     "cik": "1617640",
     "last": "2026-12-11",
     "n": "ZILLOW GROUP, INC.",
-    "t": "Z AND ZG"
+    "t": "Z AND ZG",
+    "to": "Z"
   },
   "ZBH": {
     "cik": "1136869",
