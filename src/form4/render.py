@@ -290,13 +290,15 @@ def sitemap(profiles: list[dict], as_of: str, gone: list[dict] = (), weeks: list
 def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, out_dir: Path,
                 names: dict | None = None, industries: dict | None = None,
                 sells: list[dict] | None = None, sell_brief: dict | None = None,
-                gone: list[dict] | None = None, weeks: list[dict] | None = None) -> None:
+                gone: list[dict] | None = None, weeks: list[dict] | None = None,
+                moved: dict[str, str] | None = None) -> None:
     """profiles: 회사 페이지를 만들 모든 회사. 그중 qualified 인 것이 첫 화면 목록(순서 그대로).
     names: 종목 코드 → 한국어 회사 이름 표(data/korean_names.json).
     industries: SEC 영어 업종 → 한국어 업종 표(data/industries.json).
     sells: 매도 목록(rank.sell_list 순서 그대로), sell_brief: 매도 목록의 '오늘의 정리'.
     gone: 전에 페이지가 있었지만 지금 60일 안에 거래가 없는 회사(past.gone). 주소를 지우지 않고 '거래 없음' 페이지로 남긴다.
-    weeks: 저장된 주간 정리(weekly.update, 최신 순). 주마다 바뀌지 않는 페이지와 알림 주소(feed.xml)를 만든다."""
+    weeks: 저장된 주간 정리(weekly.update, 최신 순). 주마다 바뀌지 않는 페이지와 알림 주소(feed.xml)를 만든다.
+    moved: 종목 코드가 바뀐 회사의 옛 주소 → 새 주소(past.moved). Cloudflare 가 읽는 _redirects 파일로 잇는다."""
     env = _env()
     results = [c for c in profiles if c["qualified"]]
     sells = sells or []
@@ -366,6 +368,9 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
         json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     (out_dir / "sitemap.xml").write_text(sitemap(profiles, meta["as_of"], gone, weeks))
     (out_dir / "feed.xml").write_text(feed(weeks))
+    # 코드가 되돌아갈 수도 있어서(BRK.A ↔ BRK.B) 브라우저가 기억하지 않는 임시 이동(302)
+    (out_dir / "_redirects").write_text("".join(
+        f"/c/{old}{end} /c/{new}/ 302\n" for old, new in (moved or {}).items() for end in ("", "/")))
     (out_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {config.SITE_URL}/sitemap.xml\n")
     static = files("form4") / "static"
     for name in ("style.css", "typing.js", "search.js", "share.js", "sort.js"):

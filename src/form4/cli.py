@@ -159,7 +159,7 @@ def run(dates, as_of, now_utc, client, fx_client, data_dir: Path, dist_dir: Path
     weeks = weekly.update(data_dir / "weeks", records, as_of, titles, fx["rate"],
                           {c["issuer_cik"]: c["slug"] for c in all_profiles})
     render_site(all_profiles, brief, meta, companies, dist_dir, names, industries, sells, sell_brief,
-                past.gone(past_pages, all_profiles), weeks)
+                past.gone(past_pages, all_profiles), weeks, past.moved(past_pages))
 
     store.save(data_dir / "transactions.jsonl", records)
     save_json(data_dir / "companies.json", companies)

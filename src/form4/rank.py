@@ -16,8 +16,9 @@ from form4.tables import guard_text
 CEO_RE = re.compile(r"chief executive|\bceo\b", re.I)
 VP_RE = re.compile(r"vice[\s-]*president|\b[se]?vp\b", re.I)
 REMARKS_RE = re.compile(r"^\s*see\s+remarks?\s*$", re.I)  # 직함 칸에 "비고 참조"만 적은 신고
-SLUG_RE = re.compile(r"[^A-Z0-9.-]")
-ALNUM_RE = re.compile(r"[A-Z0-9]")
+CODE_RE = re.compile(r"[A-Z0-9.-]+")
+LETTER_RE = re.compile(r"[A-Z]")
+EXCHANGES = {"NYSE", "NASDAQ", "AMEX", "OTC", "OTCQB", "OTCQX", "TSX", "TSXV", "ASX", "CSE", "LSE"}
 
 
 def _is_insider(o: dict) -> bool:
@@ -48,8 +49,16 @@ def owner_label(o: dict, titles: dict[str, str]) -> str:
     return "대주주"
 
 
-def _slug(ticker: str) -> str:
-    return SLUG_RE.sub("", ticker.upper())
+def clean_ticker(raw: str) -> str:
+    """신고서 종목 코드 칸에서 첫 코드만 꺼낸다: "(CALX)"→CALX, "NYSE: KRC"→KRC, "HEI, HEI.A"→HEI.
+    코드가 없으면(빈칸·NONE·숫자만 적힌 회사 등록 번호) 빈 문자열."""
+    raw = raw.upper().strip(" ()[]")
+    if raw in config.PLACEHOLDER_TICKERS:
+        return ""
+    codes = CODE_RE.findall(raw)
+    if len(codes) > 1 and codes[0] in EXCHANGES:
+        codes = codes[1:]
+    return codes[0] if codes and LETTER_RE.search(codes[0]) else ""
 
 
 def _value(r: dict) -> float:
@@ -228,9 +237,9 @@ def _sell(sells: list[dict], titles: dict[str, str]) -> dict:
 def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
     """임원·이사 개인의 장내 매수·매도가 하나라도 있고 종목 코드가 있는 회사. 조건 충족이면 qualified."""
     rs = [r for r in rs if not (r["code"] == "P" and r.get("drip"))]  # 배당 재투자는 아예 안 셈
-    ticker = next((r["ticker"] for r in sorted(rs, key=lambda r: r["filed"], reverse=True)
-                   if r["ticker"]), "")
-    if ticker.strip().upper() in config.PLACEHOLDER_TICKERS or not ALNUM_RE.search(ticker.upper()):
+    ticker = next((t for r in sorted(rs, key=lambda r: r["filed"], reverse=True)
+                   if (t := clean_ticker(r["ticker"]))), "")
+    if not ticker:
         return None  # 종목 코드가 없는 비상장 펀드·BDC는 방문자가 살 수 없음
     latest = max(rs, key=lambda r: (r["filed"], r["accession"]))
     # 주당 가격이 비정상적으로 큰 매수 줄·매도 신고는 원문 오류로 보고 뺀다(매도는 저장할 때 이미 해당 줄을 뺐음)
@@ -273,7 +282,7 @@ def _company(cik: str, rs: list[dict], titles: dict[str, str]) -> dict | None:
         "issuer_cik": cik,
         "name": latest["issuer_name"],
         "ticker": ticker,
-        "slug": _slug(ticker),
+        "slug": ticker,
         "qualified": is_listed,
         "people": len(counted_people),
         "total_usd": sum(_value(r) for r in counted),

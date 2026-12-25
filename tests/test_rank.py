@@ -1,7 +1,7 @@
 from datetime import date
 
 from form4 import store
-from form4.rank import owner_label, profiles, rank
+from form4.rank import clean_ticker, owner_label, profiles, rank
 from helpers import director, entity_director, fund, make_rec, officer
 
 AS_OF = date(2026, 10, 2)
@@ -121,6 +121,23 @@ def test_company_without_ticker_excluded():
     for ticker in ["-", "..", " . "]:
         assert rank(buys(3, ticker=ticker), AS_OF, TITLES) == []
     assert rank(buys(3, ticker="EXM"), AS_OF, TITLES)[0]["ticker"] == "EXM"
+
+
+def test_clean_ticker_takes_first_real_code():
+    for raw, code in {"(CALX)": "CALX", "NYSE: KRC": "KRC", "NYSE/TRN": "TRN", "NASDAQ:SVC": "SVC", "ASX:LNW": "LNW",
+                      "ASX": "ASX", "HEI, HEI.A": "HEI", "BIO BIO.B": "BIO", "MOGA/MOGB": "MOGA", "WSO; WSOB": "WSO",
+                      "Z AND ZG": "Z", " brk.b ": "BRK.B", "GEF-B": "GEF-B"}.items():
+        assert clean_ticker(raw) == code, raw
+    for raw in ["", "NONE", "[NONE]", " n/a ", "(N/A)", "1314152", "-", " . "]:  # 숫자만 있으면 회사 등록 번호를 적은 것
+        assert clean_ticker(raw) == "", raw
+
+
+def test_company_ticker_and_slug_cleaned():
+    c = rank(buys(3, ticker="NYSE: KRC"), AS_OF, TITLES)[0]
+    assert (c["ticker"], c["slug"]) == ("KRC", "KRC")
+    assert rank(buys(3, ticker="1314152"), AS_OF, TITLES) == []
+    late = make_rec("late", owners=[director("9")], filed="2026-10-02", ticker="[NONE]")
+    assert rank(buys(3, ticker="EXM") + [late], AS_OF, TITLES)[0]["ticker"] == "EXM"  # 최근 신고에 코드가 없으면 앞 신고 것
 
 
 def test_slug_same_ticker_later_gets_cik_suffix():

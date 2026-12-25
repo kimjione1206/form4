@@ -1342,6 +1342,17 @@ def test_page_kept_for_company_without_trades_in_window(tmp_path):
     assert {"t": "GEO", "n": "GEO GROUP INC", "k": "지오 그룹", "s": "GEO", "q": False, "qs": False} in entries
 
 
+def test_moved_addresses_redirect_and_leave_search_and_sitemap(tmp_path):
+    listed = result(ticker="FLG", slug="FLG")
+    render_site([listed], {"count": 1, "new": [], "dropped": [], "top": listed}, META, {}, tmp_path,
+                moved={"NYSEFLG": "FLG", "BRK.A": "BRK.B"})
+    assert (tmp_path / "_redirects").read_text() == (
+        "/c/NYSEFLG /c/FLG/ 302\n/c/NYSEFLG/ /c/FLG/ 302\n"
+        "/c/BRK.A /c/BRK.B/ 302\n/c/BRK.A/ /c/BRK.B/ 302\n")
+    assert "NYSEFLG" not in (tmp_path / "sitemap.xml").read_text()
+    assert "NYSEFLG" not in (tmp_path / "search.json").read_text()
+
+
 def test_kept_page_without_korean_name_or_date(tmp_path):
     render_site([], {"count": 0, "new": [], "dropped": [], "top": None}, META, {}, tmp_path,
                 gone=[{**GEO_GONE, "last": None}])

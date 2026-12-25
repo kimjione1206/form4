@@ -362,6 +362,16 @@ def test_company_page_kept_after_trades_leave_the_window(tmp_path):
     assert json.loads((data / "past_pages.json").read_text())["EXM"]["last"] == "2026-09-30"
 
 
+def test_old_company_address_redirects_to_the_current_one(tmp_path):
+    data, dist = tmp_path / "data", tmp_path / "dist"
+    seed(data)
+    (data / "past_pages.json").write_text(json.dumps(
+        {"NYSEEXM": {"t": "NYSE: EXM", "n": "EXAMPLE CORP", "cik": "900", "last": "2026-09-01"}}))
+    cli.run([date(2026, 10, 2)], date(2026, 10, 2), NOW, FakeSec(site_pages()), fx(), data, dist, log=lambda m: None)
+    assert "/c/NYSEEXM/ /c/EXM/ 302" in (dist / "_redirects").read_text()
+    assert not (dist / "c" / "NYSEEXM").exists()
+
+
 def test_daily_saves_finished_week_and_renders_it(tmp_path):
     data, dist = tmp_path / "data", tmp_path / "dist"
     seed(data)
