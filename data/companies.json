@@ -112,7 +112,7 @@
   "1023512": {
     "name": "DRDGOLD LTD",
     "sic_description": "Gold and Silver Ores",
-    "summary": "금광을 운영하는 회사"
+    "summary": "광산 찌꺼기에서 금을 뽑아내는 회사"
   },
   "1023731": {
     "name": "8X8 INC /DE/",
@@ -187,7 +187,7 @@
   "1044777": {
     "name": "OneSpan Inc.",
     "sic_description": "Services-Computer Integrated Systems Design",
-    "summary": "컴퓨터 시스템 설계 서비스 회사"
+    "summary": "본인 인증과 전자 계약 소프트웨어 회사"
   },
   "1045810": {
     "name": "NVIDIA CORP",
@@ -297,7 +297,7 @@
   "1061736": {
     "name": "MEXICAN ECONOMIC DEVELOPMENT INC",
     "sic_description": "Bottled & Canned Soft Drinks & Carbonated Waters",
-    "summary": "청량음료를 만드는 회사"
+    "summary": "편의점과 코카콜라 음료 사업을 하는 멕시코 회사"
   },
   "1061983": {
     "name": "CYTOKINETICS INC",
@@ -307,7 +307,7 @@
   "1062579": {
     "name": "AMDOCS LTD",
     "sic_description": "Services-Computer Programming Services",
-    "summary": "컴퓨터 소프트웨어 서비스를 하는 회사"
+    "summary": "통신사에 소프트웨어와 서비스를 공급하는 회사"
   },
   "1063761": {
     "name": "SIMON PROPERTY GROUP INC.",
@@ -392,7 +392,7 @@
   "1078075": {
     "name": "NETSCOUT SYSTEMS INC",
     "sic_description": "Services-Computer Integrated Systems Design",
-    "summary": "컴퓨터 시스템 설계 서비스 회사"
+    "summary": "통신망 감시와 보안 제품을 만드는 회사"
   },
   "1078271": {
     "name": "EXTREME NETWORKS INC",
@@ -497,17 +497,17 @@
   "1094366": {
     "name": "RADWARE LTD",
     "sic_description": "Services-Business Services, NEC",
-    "summary": "기업 대상 서비스를 하는 회사"
+    "summary": "인터넷 서비스 보안 제품을 만드는 회사"
   },
   "1094972": {
     "name": "ULTRAPAR HOLDINGS INC",
     "sic_description": "Natural Gas Distribution",
-    "summary": "천연가스를 공급하는 회사"
+    "summary": "브라질의 연료·가스 유통과 물류 회사"
   },
   "1095435": {
     "name": "Alpha Compute Corp",
     "sic_description": "Finance Services",
-    "summary": "금융 서비스를 하는 회사"
+    "summary": "AI용 컴퓨팅 장비(GPU)를 운영하는 회사"
   },
   "1095565": {
     "name": "HEALTHSTREAM INC",
@@ -562,7 +562,7 @@
   "1109138": {
     "name": "CAMTEK LTD",
     "sic_description": "Optical Instruments & Lenses",
-    "summary": "광학 검사 장비를 만드는 회사"
+    "summary": "반도체 검사·계측 장비를 만드는 회사"
   },
   "1110803": {
     "name": "ILLUMINA, INC.",
@@ -1087,7 +1087,7 @@
   "1338940": {
     "name": "Perion Network Ltd.",
     "sic_description": "Services-Computer Programming Services",
-    "summary": "소프트웨어 개발 서비스 회사"
+    "summary": "디지털 광고 기술 회사"
   },
   "1339005": {
     "name": "FEMASYS INC",
@@ -1157,7 +1157,7 @@
   "1365767": {
     "name": "Allot Ltd.",
     "sic_description": "Computer Communications Equipment",
-    "summary": "컴퓨터 통신 장비를 만드는 회사"
+    "summary": "통신사용 네트워크 보안 제품을 만드는 회사"
   },
   "1366868": {
     "name": "Globalstar, Inc.",
@@ -1227,7 +1227,7 @@
   "1378789": {
     "name": "AerCap Holdings N.V.",
     "sic_description": "Services-Equipment Rental & Leasing, NEC",
-    "summary": "장비를 임대·리스하는 회사"
+    "summary": "항공기를 빌려주는 회사"
   },
   "1378950": {
     "name": "CarParts.com, Inc.",
@@ -1582,7 +1582,7 @@
   "1468642": {
     "name": "Aura Minerals Inc.",
     "sic_description": "Metal Mining",
-    "summary": "금속 광산 회사"
+    "summary": "금과 구리를 캐는 광산 회사"
   },
   "1469367": {
     "name": "Sunrun Inc.",
@@ -1657,7 +1657,7 @@
   "1483934": {
     "name": "Scorpio Tankers Inc.",
     "sic_description": "Deep Sea Foreign Transportation of  Freight",
-    "summary": "원양 화물을 운송하는 해운 회사"
+    "summary": "석유제품을 실어 나르는 유조선 회사"
   },
   "1484612": {
     "name": "Outset Medical, Inc.",
@@ -1702,7 +1702,7 @@
   "1494259": {
     "name": "CarGurus, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
-    "summary": "컴퓨터 데이터 처리 서비스 회사"
+    "summary": "온라인 자동차 거래 장터를 운영하는 회사"
   },
   "1496443": {
     "name": "Paysign, Inc.",
@@ -1787,7 +1787,7 @@
   "1513845": {
     "name": "Nebius Group N.V.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": "컴퓨터 프로그래밍·데이터 처리 서비스 회사"
+    "summary": "AI용 클라우드 컴퓨팅 서비스 회사"
   },
   "1514416": {
     "name": "Bandwidth Inc.",
@@ -1867,7 +1867,7 @@
   "1527636": {
     "name": "Autohome Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
-    "summary": "컴퓨터 데이터 처리 서비스 회사"
+    "summary": "중국의 자동차 정보·거래 사이트를 운영하는 회사"
   },
   "1527753": {
     "name": "Personalis, Inc.",
@@ -1887,7 +1887,7 @@
   "1529192": {
     "name": "Vipshop Holdings Ltd",
     "sic_description": "Retail-Catalog & Mail-Order Houses",
-    "summary": "온라인 소매 회사"
+    "summary": "중국의 온라인 할인 쇼핑몰을 운영하는 회사"
   },
   "1529628": {
     "name": "Smart Sand, Inc.",
@@ -1982,7 +1982,7 @@
   "1540171": {
     "name": "Avalyn Pharma Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품을 만드는 회사"
+    "summary": "희귀 호흡기 질환용 흡입 치료제를 개발하는 회사"
   },
   "1547546": {
     "name": "Lument Finance Trust, Inc.",
@@ -2222,7 +2222,7 @@
   "1590955": {
     "name": "Paycom Software, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어를 만드는 회사"
+    "summary": "인사·급여 관리 소프트웨어를 만드는 회사"
   },
   "1591588": {
     "name": "Gold.com, Inc.",
@@ -2517,7 +2517,7 @@
   "1639877": {
     "name": "Ferroglobe PLC",
     "sic_description": "Metal Mining",
-    "summary": "금속을 채굴·생산하는 회사"
+    "summary": "실리콘 금속과 합금철을 만드는 회사"
   },
   "1639920": {
     "name": "Spotify Technology S.A.",
@@ -2612,7 +2612,7 @@
   "1653242": {
     "name": "Bank of N.T. Butterfield & Son Ltd",
     "sic_description": "Commercial Banks, NEC",
-    "summary": "상업은행"
+    "summary": "버뮤다의 은행·자산 관리 회사"
   },
   "1653384": {
     "name": "Runway Growth Finance Corp.",
@@ -2782,7 +2782,7 @@
   "1684693": {
     "name": "Sol-Gel Technologies Ltd.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품을 개발하는 회사"
+    "summary": "피부 질환 치료제를 개발하는 회사"
   },
   "1687932": {
     "name": "J.Jill, Inc.",
@@ -2872,7 +2872,7 @@
   "1699963": {
     "name": "Neutron Holdings, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어 서비스를 하는 회사"
+    "summary": "전동 킥보드·자전거를 빌려주는 회사"
   },
   "1701758": {
     "name": "Lovesac Co",
@@ -2982,7 +2982,7 @@
   "1720116": {
     "name": "Red Violet, Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어 서비스 회사"
+    "summary": "신원 확인용 정보 분석 서비스 회사"
   },
   "1720420": {
     "name": "IBEX Ltd",
@@ -3087,7 +3087,7 @@
   "1745201": {
     "name": "Viking Holdings Ltd",
     "sic_description": "Water Transportation",
-    "summary": "선박을 이용한 수상 운송 사업을 하는 회사"
+    "summary": "강과 바다의 크루즈 여행을 운영하는 회사"
   },
   "1746109": {
     "name": "Bank First Corp",
@@ -3147,7 +3147,7 @@
   "1762301": {
     "name": "Fiverr International Ltd.",
     "sic_description": "Services-Business Services, NEC",
-    "summary": "비즈니스 서비스 회사"
+    "summary": "프리랜서와 고객을 잇는 온라인 장터 회사"
   },
   "1764013": {
     "name": "Immunovant, Inc.",
@@ -3302,7 +3302,7 @@
   "1791706": {
     "name": "Li Auto Inc.",
     "sic_description": "Motor Vehicles & Passenger Car Bodies",
-    "summary": "자동차를 만드는 회사"
+    "summary": "중국의 전기차 회사"
   },
   "1792789": {
     "name": "DoorDash, Inc.",
@@ -3322,7 +3322,7 @@
   "1793663": {
     "name": "VTEX",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어를 만드는 회사"
+    "summary": "온라인 쇼핑몰용 소프트웨어를 만드는 회사"
   },
   "1794515": {
     "name": "ZoomInfo Technologies Inc.",
@@ -3372,7 +3372,7 @@
   "1801834": {
     "name": "PRF Technologies Ltd.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품을 만드는 회사"
+    "summary": "수술 후 통증을 줄이는 약을 개발하는 회사"
   },
   "1802255": {
     "name": "Guardian Pharmacy Services, Inc.",
@@ -3567,7 +3567,7 @@
   "1826168": {
     "name": "TIM S.A.",
     "sic_description": "Telephone Communications (No Radiotelephone)",
-    "summary": "전화·통신 서비스를 하는 회사"
+    "summary": "브라질의 이동통신 회사"
   },
   "1826667": {
     "name": "TriSalus Life Sciences, Inc.",
@@ -3652,7 +3652,7 @@
   "1834489": {
     "name": "Genius Sports Ltd",
     "sic_description": "Services-Miscellaneous Amusement & Recreation",
-    "summary": "오락·여가 분야 서비스를 하는 회사"
+    "summary": "스포츠 경기 데이터와 기술을 공급하는 회사"
   },
   "1834622": {
     "name": "Hayward Holdings, Inc.",
@@ -3677,7 +3677,7 @@
   "1835963": {
     "name": "Global-E Online Ltd.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어를 만드는 회사"
+    "summary": "온라인 쇼핑몰의 해외 판매를 돕는 플랫폼 회사"
   },
   "1836833": {
     "name": "Planet Labs PBC",
@@ -3717,7 +3717,7 @@
   "1839970": {
     "name": "BlossomHill Therapeutics, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품을 개발하는 회사"
+    "summary": "항암제를 개발하는 회사"
   },
   "1840572": {
     "name": "Lucky Strike Entertainment Corp",
@@ -3737,7 +3737,7 @@
   "1841644": {
     "name": "PicS N.V.",
     "sic_description": "Personal Credit Institutions",
-    "summary": "개인 대출 등 신용 서비스를 하는 회사"
+    "summary": "브라질의 디지털 지갑·금융 앱 회사"
   },
   "1841761": {
     "name": "Grove Collaborative Holdings, Inc.",
@@ -3762,7 +3762,7 @@
   "1842827": {
     "name": "Kanzhun Ltd",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": "컴퓨터 데이터 처리 서비스 회사"
+    "summary": "중국의 온라인 채용 플랫폼 회사"
   },
   "1843162": {
     "name": "Chicago Atlantic BDC, Inc.",
@@ -3817,7 +3817,7 @@
   "1849396": {
     "name": "Nexxen International Ltd.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": "소프트웨어 개발·데이터 처리 서비스 회사"
+    "summary": "온라인·TV 광고 기술 회사"
   },
   "1849853": {
     "name": "Stevanato Group S.p.A.",
@@ -3827,7 +3827,7 @@
   "1850351": {
     "name": "Liftoff Mobile, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
-    "summary": "컴퓨터 데이터 처리 서비스를 하는 회사"
+    "summary": "모바일 앱 광고 기술 회사"
   },
   "1851112": {
     "name": "RISKIFIED LTD.",
@@ -3852,7 +3852,7 @@
   "1853868": {
     "name": "Fervo Energy Co",
     "sic_description": "Electric Services",
-    "summary": "전력을 공급하는 회사"
+    "summary": "지열 발전소를 짓고 운영하는 회사"
   },
   "1854587": {
     "name": "Cellebrite DI Ltd.",
@@ -3887,7 +3887,7 @@
   "1859690": {
     "name": "Arqit Quantum Inc.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어를 만드는 회사"
+    "summary": "암호 보안 소프트웨어를 만드는 회사"
   },
   "1861107": {
     "name": "Ceribell, Inc.",
@@ -3957,7 +3957,7 @@
   "1876431": {
     "name": "Prenetics Global Ltd",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품 관련 제품을 다루는 회사"
+    "summary": "건강기능식품 브랜드를 운영하는 회사"
   },
   "1877184": {
     "name": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
@@ -4007,12 +4007,12 @@
   "1893645": {
     "name": "Polyrizon Ltd.",
     "sic_description": "Surgical & Medical Instruments & Apparatus",
-    "summary": "의료기기를 개발하는 회사"
+    "summary": "코에 뿌리는 의료기기를 개발하는 회사"
   },
   "1898718": {
     "name": "GMR Solutions Inc.",
     "sic_description": "Transportation Services",
-    "summary": "운송 서비스 회사"
+    "summary": "구급 이송과 응급의료 서비스를 하는 회사"
   },
   "1899287": {
     "name": "Amprius Technologies, Inc.",
@@ -4022,7 +4022,7 @@
   "1901279": {
     "name": "Nayax Ltd.",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어 회사"
+    "summary": "자판기 등 무인 판매용 결제 장비와 서비스 회사"
   },
   "1901637": {
     "name": "USCB FINANCIAL HOLDINGS, INC.",
@@ -4102,7 +4102,7 @@
   "1938865": {
     "name": "Nexpu Ltd.",
     "sic_description": "Services-Business Services, NEC",
-    "summary": "기업 대상 서비스를 하는 회사"
+    "summary": "중국 기업에 교육과 컨설팅을 하는 회사"
   },
   "1943896": {
     "name": "Rubrik, Inc.",
@@ -4162,12 +4162,12 @@
   "1969302": {
     "name": "Pony AI Inc.",
     "sic_description": "Services-Computer Integrated Systems Design",
-    "summary": "컴퓨터 시스템 설계 서비스 회사"
+    "summary": "중국의 자율주행 기술 회사"
   },
   "1969373": {
     "name": "Vesta Real Estate Corporation, S.A.B. de C.V.",
     "sic_description": "Real Estate",
-    "summary": "부동산 회사"
+    "summary": "멕시코의 산업용 부동산을 임대하는 회사"
   },
   "1971213": {
     "name": "Sinclair, Inc.",
@@ -4187,7 +4187,7 @@
   "1976443": {
     "name": "Silynxcom Ltd.",
     "sic_description": "Household Audio & Video Equipment",
-    "summary": "음향·영상 기기를 만드는 회사"
+    "summary": "군·경찰용 통신 헤드셋을 만드는 회사"
   },
   "1978954": {
     "name": "BBB FOODS INC",
@@ -4267,7 +4267,7 @@
   "2004711": {
     "name": "Bending Spoons S.p.A.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": "컴퓨터 프로그래밍·데이터 처리 서비스 회사"
+    "summary": "앱 등 디지털 사업을 인수해 운영하는 회사"
   },
   "2007855": {
     "name": "Venture Global, Inc.",
@@ -4317,7 +4317,7 @@
   "2021728": {
     "name": "Cerebras Systems Inc.",
     "sic_description": "Semiconductors & Related Devices",
-    "summary": "반도체를 설계하는 회사"
+    "summary": "AI용 반도체를 설계하는 회사"
   },
   "2023554": {
     "name": "Sandisk Corp",
@@ -4417,7 +4417,7 @@
   "2084026": {
     "name": "QumulusAI, Inc.",
     "sic_description": "Services-Computer Processing & Data Preparation",
-    "summary": "컴퓨터 데이터 처리 서비스 회사"
+    "summary": "AI용 클라우드 컴퓨팅 서비스 회사"
   },
   "2084261": {
     "name": "URSB Bancorp, Inc.",
@@ -4452,27 +4452,27 @@
   "2099039": {
     "name": "Wise Group plc",
     "sic_description": "Services-Business Services, NEC",
-    "summary": "기업 대상 서비스를 하는 회사"
+    "summary": "해외 송금·환전 서비스를 하는 회사"
   },
   "2101698": {
     "name": "Elmet Group Co.",
     "sic_description": "Miscellaneous Fabricated Metal Products",
-    "summary": "금속 가공 제품을 만드는 회사"
+    "summary": "텅스텐 등 특수 금속 부품을 만드는 회사"
   },
   "2105139": {
     "name": "ADI GLOBAL DISTRIBUTION INC.",
     "sic_description": "Wholesale-Hardware",
-    "summary": "철물류를 도매하는 회사"
+    "summary": "보안·음향·영상 장비를 도매하는 회사"
   },
   "2105398": {
     "name": "Csquare, Inc.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
-    "summary": "컴퓨터 프로그래밍·데이터 처리 서비스 회사"
+    "summary": "기업용 데이터센터를 운영하는 회사"
   },
   "2110117": {
     "name": "ITG, Inc./DE/",
     "sic_description": "Water, Sewer, Pipeline, Comm & Power Line Construction",
-    "summary": "상하수도·송유관·전력선 등을 건설하는 회사"
+    "summary": "통신망 등 기반시설을 짓고 관리하는 회사"
   },
   "2114459": {
     "name": "Cascade Real Assets Fund",
@@ -4487,17 +4487,17 @@
   "2130357": {
     "name": "Anthropic, PBC",
     "sic_description": "Services-Prepackaged Software",
-    "summary": "소프트웨어를 만드는 회사"
+    "summary": "AI 모델 클로드를 만드는 회사"
   },
   "2131524": {
     "name": "Braveheart Bio, Inc.",
     "sic_description": "Pharmaceutical Preparations",
-    "summary": "의약품을 개발하는 회사"
+    "summary": "심장 질환 치료제를 개발하는 회사"
   },
   "2132582": {
     "name": "Lyntris Inc.",
     "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
-    "summary": "항법·탐지 장비를 만드는 회사"
+    "summary": "군용 통신·탐지 장비를 만드는 회사"
   },
   "21344": {
     "name": "COCA COLA CO",
@@ -4577,7 +4577,7 @@
   "313838": {
     "name": "Sony Group Corp",
     "sic_description": "Household Audio & Video Equipment",
-    "summary": "가정용 영상·음향기기를 만드는 회사"
+    "summary": "게임·음악·영화·전자제품 회사"
   },
   "313927": {
     "name": "CHURCH & DWIGHT CO INC /DE/",
@@ -4587,7 +4587,7 @@
   "314590": {
     "name": "SASOL LTD",
     "sic_description": "Crude Petroleum & Natural Gas",
-    "summary": "원유와 천연가스를 다루는 회사"
+    "summary": "남아프리카공화국의 에너지·화학 회사"
   },
   "314808": {
     "name": "Valaris Ltd",
