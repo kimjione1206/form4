@@ -20,11 +20,6 @@
     "ticker": "BBT"
   },
   {
-    "issuer_cik": "1046179",
-    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-    "ticker": "TSM"
-  },
-  {
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
@@ -48,6 +43,11 @@
     "issuer_cik": "2080126",
     "name": "Forgent Power Solutions, Inc.",
     "ticker": "FPS"
+  },
+  {
+    "issuer_cik": "1046179",
+    "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+    "ticker": "TSM"
   },
   {
     "issuer_cik": "1842279",
@@ -523,11 +523,6 @@
     "issuer_cik": "1755672",
     "name": "Corteva, Inc.",
     "ticker": "CTVA"
-  },
-  {
-    "issuer_cik": "1812727",
-    "name": "Reliance Global Group, Inc.",
-    "ticker": "XGPU"
   },
   {
     "issuer_cik": "40417",

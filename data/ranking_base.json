@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "buy": [
     {
       "issuer_cik": "1520006",
@@ -737,7 +737,7 @@
       "ticker": "AGIG"
     }
   ],
-  "new_filings": 0,
+  "new_filings": 11768,
   "sell": [
     {
       "issuer_cik": "898173",
@@ -942,7 +942,7 @@
     {
       "issuer_cik": "1617640",
       "name": "ZILLOW GROUP, INC.",
-      "ticker": "Z AND ZG"
+      "ticker": "Z"
     },
     {
       "issuer_cik": "1530979",
@@ -1402,7 +1402,7 @@
     {
       "issuer_cik": "12208",
       "name": "BIO-RAD LABORATORIES, INC.",
-      "ticker": "BIO BIO.B"
+      "ticker": "BIO"
     },
     {
       "issuer_cik": "1635088",
@@ -1762,7 +1762,7 @@
     {
       "issuer_cik": "1793663",
       "name": "VTEX",
-      "ticker": "NYSE: VTEX"
+      "ticker": "VTEX"
     },
     {
       "issuer_cik": "1384101",
