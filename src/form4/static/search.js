@@ -12,14 +12,15 @@
     }
     return list;
   }
-  // 종목 코드가 딱 맞으면 그것만. 아니면 종목 코드 앞부분이 맞는 회사(GOOG → GOOGL) 먼저, 이름에 든 회사를 뒤에, 겹치지 않게.
+  // 띄어쓰기와 점·붙임표는 빼고 견준다: 버크셔해서웨이 = 버크셔 해서웨이, BRKB = BRK.B
+  function flat(s) { return (s || "").toUpperCase().replace(/[\s.,'·-]/g, ""); }
+  // 종목 코드가 딱 맞으면 그것만. 아니면 종목 코드 앞부분이 맞는 회사(GOOG → GOOGL) 먼저, 이름(영어·한국어·다른 이름)에 든 회사를 뒤에, 겹치지 않게.
   function find(entries, q) {
-    var hits = entries.filter(function (e) { return e.t.toUpperCase() === q; });
+    var hits = entries.filter(function (e) { return flat(e.t) === q; });
     if (hits.length) return hits;
-    var prefix = entries.filter(function (e) { return e.t.toUpperCase().indexOf(q) === 0; });
+    var prefix = entries.filter(function (e) { return flat(e.t).indexOf(q) === 0; });
     var named = entries.filter(function (e) {
-      return prefix.indexOf(e) === -1 &&
-        (e.n.toUpperCase().indexOf(q) !== -1 || (e.k || "").toUpperCase().indexOf(q) !== -1);
+      return prefix.indexOf(e) === -1 && [e.n, e.k, e.a].some(function (s) { return flat(s).indexOf(q) !== -1; });
     });
     return prefix.concat(named);
   }
@@ -33,7 +34,7 @@
     var out = form.querySelector("[data-search-out]");
     form.addEventListener("submit", function (ev) {
       ev.preventDefault();
-      var q = input.value.trim().toUpperCase();
+      var q = flat(input.value);
       if (!q) return;
       load().then(function (entries) {
         var hits = find(entries, q);

@@ -369,7 +369,7 @@ def test_korean_name_shown_first(tmp_path):
     index = {e["t"]: e for e in json.loads((tmp_path / "search.json").read_text())}
     assert index["NVDA"]["k"] == "엔비디아" and index["OTH"]["k"] == ""
     js = (tmp_path / "search.js").read_text()
-    assert '(e.k || "")' in js  # 예전 search.json(k 없음)이 캐시돼 있어도 검색이 깨지지 않게
+    assert '(s || "")' in js  # 예전 search.json(k 없음)이 캐시돼 있어도 검색이 깨지지 않게
 
 
 SITE = "https://form4.jmheo.com"
@@ -939,6 +939,18 @@ def test_criteria_sell_section(tmp_path):
         assert word not in page
 
 
+def test_search_understands_other_names_and_spacing(tmp_path):
+    ps = [result(ticker="GOOGL", slug="GOOGL"), result(issuer_cik="901", ticker="ZZZ", slug="ZZZ"),
+          result(issuer_cik="902", ticker="BRK.B", slug="BRK.B")]
+    render_site(ps, {"count": 3, "new": [], "dropped": [], "top": None}, META, {}, tmp_path, {"GOOGL": "알파벳"},
+                moved={"BRK.A": "BRK.B"})
+    index = {e["t"]: e for e in json.loads((tmp_path / "search.json").read_text())}
+    assert "구글" in index["GOOGL"]["a"] and "a" not in index["ZZZ"]  # 다른 이름은 있는 회사에만 붙인다
+    assert index["BRK.B"]["a"] == "BRK.A"  # 옛 종목 코드로도 찾는다
+    js = (tmp_path / "search.js").read_text()
+    assert "flat(input.value)" in js and "[e.n, e.k, e.a]" in js  # 띄어쓰기·기호를 빼고 견준다
+
+
 def test_search_index_sell_flag_and_chips(tmp_path):
     render_with_sells(tmp_path)
     index = {e["t"]: e for e in json.loads((tmp_path / "search.json").read_text())}
@@ -1342,7 +1354,7 @@ def test_page_kept_for_company_without_trades_in_window(tmp_path):
     assert {"t": "GEO", "n": "GEO GROUP INC", "k": "지오 그룹", "s": "GEO", "q": False, "qs": False} in entries
 
 
-def test_moved_addresses_redirect_and_leave_search_and_sitemap(tmp_path):
+def test_moved_addresses_redirect_to_the_current_page(tmp_path):
     listed = result(ticker="FLG", slug="FLG")
     render_site([listed], {"count": 1, "new": [], "dropped": [], "top": listed}, META, {}, tmp_path,
                 moved={"NYSEFLG": "FLG", "BRK.A": "BRK.B"})
@@ -1350,7 +1362,7 @@ def test_moved_addresses_redirect_and_leave_search_and_sitemap(tmp_path):
         "/c/NYSEFLG /c/FLG/ 302\n/c/NYSEFLG/ /c/FLG/ 302\n"
         "/c/BRK.A /c/BRK.B/ 302\n/c/BRK.A/ /c/BRK.B/ 302\n")
     assert "NYSEFLG" not in (tmp_path / "sitemap.xml").read_text()
-    assert "NYSEFLG" not in (tmp_path / "search.json").read_text()
+    assert [e["s"] for e in json.loads((tmp_path / "search.json").read_text())] == ["FLG"]
 
 
 def test_kept_page_without_korean_name_or_date(tmp_path):

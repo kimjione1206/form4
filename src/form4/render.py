@@ -224,12 +224,19 @@ def _env() -> Environment:
     return env
 
 
-def search_index(profiles: list[dict], knames: dict, gone: list[dict] = (), gone_knames: dict | None = None) -> list[dict]:
-    return sorted([*({"t": c["ticker"], "n": c["name"], "k": knames[c["issuer_cik"]], "s": c["slug"],
-                      "q": c["qualified"], "qs": c["sell_qualified"]} for c in profiles),
-                   *({"t": g["t"], "n": g["n"], "k": (gone_knames or {})[g["slug"]], "s": g["slug"],
-                      "q": False, "qs": False} for g in gone)],
-                  key=lambda e: (e["t"], e["s"]))
+def search_index(profiles: list[dict], knames: dict, gone: list[dict] = (), gone_knames: dict | None = None,
+                 moved: dict[str, str] | None = None) -> list[dict]:
+    """검색 목록. a = 함께 알아듣는 다른 이름(config.SEARCH_ALIASES)과 옛 종목 코드, 있는 회사에만."""
+    index = sorted([*({"t": c["ticker"], "n": c["name"], "k": knames[c["issuer_cik"]], "s": c["slug"],
+                       "q": c["qualified"], "qs": c["sell_qualified"]} for c in profiles),
+                    *({"t": g["t"], "n": g["n"], "k": (gone_knames or {})[g["slug"]], "s": g["slug"],
+                       "q": False, "qs": False} for g in gone)],
+                   key=lambda e: (e["t"], e["s"]))
+    for e in index:
+        others = [config.SEARCH_ALIASES.get(e["t"]), *(old for old, new in (moved or {}).items() if new == e["s"])]
+        if any(others):
+            e["a"] = "/".join(filter(None, others))
+    return index
 
 
 def letter_groups(entries: list[dict]) -> list[tuple[str, str, list[dict]]]:
@@ -311,7 +318,7 @@ def render_site(profiles: list[dict], brief: dict, meta: dict, companies: dict, 
                                                        last="sell_last_date", people="sell_people")
     gone = gone or []
     gone_knames = {g["slug"]: korean_name(g["t"], names or {}) for g in gone}
-    index = search_index(profiles, knames, gone, gone_knames)
+    index = search_index(profiles, knames, gone, gone_knames, moved)
     by_ticker = {}
     for e in index:
         by_ticker.setdefault(e["t"], e)

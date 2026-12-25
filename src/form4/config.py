@@ -34,6 +34,15 @@ CRITERIA_HISTORY = [
 # 첫 화면 '많이 찾는 종목' 바로가기(한국 투자자가 많이 가진 미국 종목, 페이지가 있는 것만 보인다)
 POPULAR_TICKERS = ("NVDA", "TSLA", "PLTR", "AAPL", "MSFT", "GOOGL", "AMZN", "META", "AVGO", "IONQ")
 
+# 검색에서 함께 알아듣는 다른 이름('/'로 구분). 한국어 이름 표에는 한 회사에 이름이 하나뿐이거나 비어 있어서 따로 둔다
+SEARCH_ALIASES = {
+    "GOOGL": "구글", "GOOG": "구글", "META": "페이스북", "TSM": "대만반도체", "JNJ": "존슨앤존슨/J&J",
+    "PG": "피앤지/P&G", "CVX": "셰브론", "CEG": "컨스텔레이션", "MSTR": "마이크로스트래티지", "JPM": "제이피모건/JP모간",
+    "MS": "모간스탠리", "DIS": "월트디즈니", "MMM": "쓰리엠", "ZM": "줌", "ANT": "앤트로픽", "CBRS": "세레브라스",
+    "IOT": "삼사라", "BMNR": "비트마인", "SBET": "샤프링크", "CLSK": "클린스파크", "APLD": "어플라이드 디지털",
+    "DOCN": "디지털오션", "LUNR": "인튜이티브 머신스", "RDW": "레드와이어", "NNE": "나노 뉴클리어", "INFQ": "인플렉션",
+}
+
 REPO_URL = "https://github.com/kimjione1206/form4"
 SITE_URL = "https://form4.jmheo.com"
 
