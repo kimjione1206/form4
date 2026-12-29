@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-28",
   "buy": [
     {
       "issuer_cik": "1520006",
@@ -47,11 +47,6 @@
       "ticker": "FPS"
     },
     {
-      "issuer_cik": "1046179",
-      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "ticker": "TSM"
-    },
-    {
       "issuer_cik": "1842279",
       "name": "OPAL Fuels Inc.",
       "ticker": "OPAL"
@@ -85,6 +80,11 @@
       "issuer_cik": "731653",
       "name": "UNITED BANCORP INC /OH/",
       "ticker": "UBCP"
+    },
+    {
+      "issuer_cik": "1046179",
+      "name": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "ticker": "TSM"
     },
     {
       "issuer_cik": "2110117",
@@ -175,11 +175,6 @@
       "issuer_cik": "910073",
       "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
       "ticker": "FLG"
-    },
-    {
-      "issuer_cik": "1715497",
-      "name": "Borr Drilling Ltd",
-      "ticker": "BORR"
     },
     {
       "issuer_cik": "1469395",
@@ -377,11 +372,6 @@
       "ticker": "STWD"
     },
     {
-      "issuer_cik": "1909747",
-      "name": "Jushi Holdings Inc.",
-      "ticker": "JUSH"
-    },
-    {
       "issuer_cik": "849395",
       "name": "CRH PUBLIC LTD CO",
       "ticker": "CRH"
@@ -572,6 +562,11 @@
       "ticker": "URSB"
     },
     {
+      "issuer_cik": "1909747",
+      "name": "Jushi Holdings Inc.",
+      "ticker": "JUSH"
+    },
+    {
       "issuer_cik": "55242",
       "name": "KENNAMETAL INC",
       "ticker": "KMT"
@@ -732,7 +727,7 @@
       "ticker": "AGIG"
     }
   ],
-  "new_filings": 13159,
+  "new_filings": 415,
   "sell": [
     {
       "issuer_cik": "898173",

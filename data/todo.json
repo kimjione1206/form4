@@ -1,6 +1,75 @@
 {
-  "companies": [],
+  "companies": [
+    {
+      "cik": "2036272",
+      "name": "TCW Private Asset Income Fund",
+      "sic_description": ""
+    },
+    {
+      "cik": "1857475",
+      "name": "Dole plc",
+      "sic_description": "Agricultural Production-Crops"
+    },
+    {
+      "cik": "1027664",
+      "name": "ELBIT SYSTEMS LTD",
+      "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC"
+    },
+    {
+      "cik": "940944",
+      "name": "DARDEN RESTAURANTS INC",
+      "sic_description": "Retail-Eating  Places"
+    }
+  ],
   "industries": [],
-  "names": [],
-  "titles": []
+  "names": [
+    {
+      "n": "ELBIT SYSTEMS LTD",
+      "t": "ESLT"
+    },
+    {
+      "n": "Tencent Music Entertainment Group",
+      "t": "TME"
+    },
+    {
+      "n": "TPG Mortgage Investment Trust, Inc.",
+      "t": "MITT"
+    },
+    {
+      "n": "COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO-SABESP",
+      "t": "SBS"
+    },
+    {
+      "n": "CEVA INC",
+      "t": "CEVA"
+    },
+    {
+      "n": "CADIZ INC",
+      "t": "CDZI"
+    },
+    {
+      "n": "FrontView REIT, Inc.",
+      "t": "FVR"
+    },
+    {
+      "n": "Fitness Champs Holdings Ltd",
+      "t": "FCHL"
+    },
+    {
+      "n": "Spark I Acquisition Corp",
+      "t": "SPKLU"
+    }
+  ],
+  "titles": [
+    "CHIEF COMMERCIAL OFFICER",
+    "EVP, New Product Development",
+    "EVP, Store Operations",
+    "Eng. and Operations Officer",
+    "GENERAL MANAGER, ENLIGHT EU",
+    "Pres. Americas",
+    "President, CMC",
+    "President, LongHorn Steakhouse",
+    "SVP, Chief Supply Chain Ofcr",
+    "VP, GENERAL COUNSEL"
+  ]
 }

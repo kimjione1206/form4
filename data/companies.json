@@ -124,6 +124,11 @@
     "sic_description": "Measuring & Controlling Devices, NEC",
     "summary": "산업 자동화 장비·소프트웨어 회사"
   },
+  "1027664": {
+    "name": "ELBIT SYSTEMS LTD",
+    "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC",
+    "summary": null
+  },
   "1031308": {
     "name": "BENTLEY SYSTEMS INC",
     "sic_description": "Services-Prepackaged Software",
@@ -3874,6 +3879,11 @@
     "sic_description": "Services-Prepackaged Software",
     "summary": "신원 인증 서비스 회사"
   },
+  "1857475": {
+    "name": "Dole plc",
+    "sic_description": "Agricultural Production-Crops",
+    "summary": null
+  },
   "1857816": {
     "name": "GigaCloud Technology Inc",
     "sic_description": "Retail-Catalog & Mail-Order Houses",
@@ -4343,6 +4353,11 @@
     "name": "Amrize Ltd",
     "sic_description": "Cement, Hydraulic",
     "summary": "북미 시멘트·건축 자재 회사"
+  },
+  "2036272": {
+    "name": "TCW Private Asset Income Fund",
+    "sic_description": "",
+    "summary": null
   },
   "2040127": {
     "name": "Karman Holdings Inc.",
@@ -5738,6 +5753,11 @@
     "name": "STATE STREET CORP",
     "sic_description": "State Commercial Banks",
     "summary": "기관투자자 대상 금융 서비스 은행"
+  },
+  "940944": {
+    "name": "DARDEN RESTAURANTS INC",
+    "sic_description": "Retail-Eating  Places",
+    "summary": null
   },
   "94344": {
     "name": "STEWART INFORMATION SERVICES CORP",

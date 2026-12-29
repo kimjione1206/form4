@@ -15,11 +15,6 @@
     "ticker": "GNL"
   },
   {
-    "issuer_cik": "1108134",
-    "name": "Beacon Financial Corp",
-    "ticker": "BBT"
-  },
-  {
     "issuer_cik": "1884516",
     "name": "Drilling Tools International Corp",
     "ticker": "DTI"
@@ -155,6 +150,11 @@
     "ticker": "HAWK"
   },
   {
+    "issuer_cik": "1108134",
+    "name": "Beacon Financial Corp",
+    "ticker": "BBT"
+  },
+  {
     "issuer_cik": "1537435",
     "name": "TECOGEN INC.",
     "ticker": "TGEN"
@@ -168,11 +168,6 @@
     "issuer_cik": "2063863",
     "name": "Elauwit Connection, Inc.",
     "ticker": "ELWT"
-  },
-  {
-    "issuer_cik": "910073",
-    "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
-    "ticker": "FLG"
   },
   {
     "issuer_cik": "1469395",
@@ -355,6 +350,11 @@
     "ticker": "BBTX"
   },
   {
+    "issuer_cik": "910073",
+    "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+    "ticker": "FLG"
+  },
+  {
     "issuer_cik": "1999001",
     "name": "Six Flags Entertainment Corporation/NEW",
     "ticker": "FUN"
@@ -393,11 +393,6 @@
     "issuer_cik": "764065",
     "name": "CLEVELAND-CLIFFS INC.",
     "ticker": "CLF"
-  },
-  {
-    "issuer_cik": "1116942",
-    "name": "TTM TECHNOLOGIES INC",
-    "ticker": "TTMI"
   },
   {
     "issuer_cik": "1048268",
@@ -470,11 +465,6 @@
     "ticker": "BKD"
   },
   {
-    "issuer_cik": "1336706",
-    "name": "NORTHPOINTE BANCSHARES INC",
-    "ticker": "NPB"
-  },
-  {
     "issuer_cik": "1747777",
     "name": "Blue Owl Technology Finance Corp.",
     "ticker": "OTF"
@@ -483,11 +473,6 @@
     "issuer_cik": "1620393",
     "name": "NexPoint Residential Trust, Inc.",
     "ticker": "NXRT"
-  },
-  {
-    "issuer_cik": "1694028",
-    "name": "Liberty Energy Inc.",
-    "ticker": "LBRT"
   },
   {
     "issuer_cik": "1712189",
@@ -570,11 +555,6 @@
     "ticker": "KMT"
   },
   {
-    "issuer_cik": "1964333",
-    "name": "Burke & Herbert Financial Services Corp.",
-    "ticker": "BHRB"
-  },
-  {
     "issuer_cik": "1801834",
     "name": "PRF Technologies Ltd.",
     "ticker": "PRFX"
@@ -600,9 +580,9 @@
     "ticker": "OCFC"
   },
   {
-    "issuer_cik": "1746109",
-    "name": "Bank First Corp",
-    "ticker": "BFC"
+    "issuer_cik": "1964333",
+    "name": "Burke & Herbert Financial Services Corp.",
+    "ticker": "BHRB"
   },
   {
     "issuer_cik": "1547546",
@@ -630,29 +610,14 @@
     "ticker": "STRZ"
   },
   {
-    "issuer_cik": "36029",
-    "name": "FIRST FINANCIAL BANKSHARES INC",
-    "ticker": "FFIN"
-  },
-  {
     "issuer_cik": "1979330",
     "name": "NB Bancorp, Inc.",
     "ticker": "NBBK"
   },
   {
-    "issuer_cik": "1781730",
-    "name": "Third Coast Bancshares, Inc.",
-    "ticker": "TCBX"
-  },
-  {
     "issuer_cik": "1779128",
     "name": "Strata Critical Medical, Inc.",
     "ticker": "SRTA"
-  },
-  {
-    "issuer_cik": "1976443",
-    "name": "Silynxcom Ltd.",
-    "ticker": "SYNX"
   },
   {
     "issuer_cik": "1812477",
@@ -695,6 +660,11 @@
     "ticker": "LOVE"
   },
   {
+    "issuer_cik": "2036272",
+    "name": "TCW Private Asset Income Fund",
+    "ticker": "TPYTX"
+  },
+  {
     "issuer_cik": "838875",
     "name": "WILLAMETTE VALLEY VINEYARDS INC",
     "ticker": "WVVI"
@@ -723,5 +693,10 @@
     "issuer_cik": "1156041",
     "name": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
     "ticker": "AGIG"
+  },
+  {
+    "issuer_cik": "1857475",
+    "name": "Dole plc",
+    "ticker": "DOLE"
   }
 ]

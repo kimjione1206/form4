@@ -1,0 +1,152 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-25",
+ "fx": 1331.27,
+ "buy_count": 79,
+ "sell_count": 247,
+ "buys": [
+  {
+   "t": "UBCP",
+   "n": "UNITED BANCORP INC /OH/",
+   "s": "UBCP",
+   "people": 6,
+   "usd": 153105.0
+  },
+  {
+   "t": "BRNX",
+   "n": "BRENX LTD.",
+   "s": "BRNX",
+   "people": 4,
+   "usd": 32926.1065
+  },
+  {
+   "t": "ESOA",
+   "n": "Energy Services of America CORP",
+   "s": "ESOA",
+   "people": 3,
+   "usd": 994391.75
+  },
+  {
+   "t": "XZO",
+   "n": "Exzeo Group, Inc.",
+   "s": "XZO",
+   "people": 3,
+   "usd": 453747.0
+  },
+  {
+   "t": "JUSH",
+   "n": "Jushi Holdings Inc.",
+   "s": "JUSH",
+   "people": 3,
+   "usd": 340908.0
+  },
+  {
+   "t": "CMCT",
+   "n": "Creative Media & Community Trust Corp",
+   "s": "CMCT",
+   "people": 3,
+   "usd": 128964.0585
+  },
+  {
+   "t": "AGIG",
+   "n": "ABUNDIA GLOBAL IMPACT GROUP, INC.",
+   "s": "AGIG",
+   "people": 3,
+   "usd": 46301.589965600004
+  },
+  {
+   "t": "DMRA",
+   "n": "Damora Therapeutics, Inc.",
+   "s": "DMRA",
+   "people": 2,
+   "usd": 9999990.0
+  },
+  {
+   "t": "GLNG",
+   "n": "GOLAR LNG LTD",
+   "s": "GLNG",
+   "people": 2,
+   "usd": 5197000.0
+  },
+  {
+   "t": "UTI",
+   "n": "UNIVERSAL TECHNICAL INSTITUTE INC",
+   "s": "UTI",
+   "people": 2,
+   "usd": 1692003.8775
+  }
+ ],
+ "sells": [
+  {
+   "t": "TTAN",
+   "n": "ServiceTitan, Inc.",
+   "s": "TTAN",
+   "people": 6,
+   "usd": 3642879.4194
+  },
+  {
+   "t": "ARWR",
+   "n": "ARROWHEAD PHARMACEUTICALS, INC.",
+   "s": "ARWR",
+   "people": 6,
+   "usd": 1170587.6099999999
+  },
+  {
+   "t": "CRWD",
+   "n": "CrowdStrike Holdings, Inc.",
+   "s": "CRWD",
+   "people": 5,
+   "usd": 58914565.72
+  },
+  {
+   "t": "BB",
+   "n": "BLACKBERRY Ltd",
+   "s": "BB",
+   "people": 5,
+   "usd": 2614850.16
+  },
+  {
+   "t": "AVGO",
+   "n": "Broadcom Inc.",
+   "s": "AVGO",
+   "people": 4,
+   "usd": 26205773.088
+  },
+  {
+   "t": "GRDN",
+   "n": "Guardian Pharmacy Services, Inc.",
+   "s": "GRDN",
+   "people": 4,
+   "usd": 25529776.169999998
+  },
+  {
+   "t": "CASY",
+   "n": "CASEYS GENERAL STORES INC",
+   "s": "CASY",
+   "people": 4,
+   "usd": 8019705.35
+  },
+  {
+   "t": "NAVN",
+   "n": "Navan, Inc.",
+   "s": "NAVN",
+   "people": 4,
+   "usd": 3456019.2800000003
+  },
+  {
+   "t": "TWST",
+   "n": "Twist Bioscience Corp",
+   "s": "TWST",
+   "people": 4,
+   "usd": 2119575.8139
+  },
+  {
+   "t": "UPWK",
+   "n": "UPWORK, INC",
+   "s": "UPWK",
+   "people": 4,
+   "usd": 321605.4901
+  }
+ ]
+}
