@@ -150,11 +150,6 @@
     "ticker": "HAWK"
   },
   {
-    "issuer_cik": "1108134",
-    "name": "Beacon Financial Corp",
-    "ticker": "BBT"
-  },
-  {
     "issuer_cik": "1537435",
     "name": "TECOGEN INC.",
     "ticker": "TGEN"
@@ -200,11 +195,6 @@
     "ticker": "XRN"
   },
   {
-    "issuer_cik": "1065696",
-    "name": "LKQ CORP",
-    "ticker": "LKQ"
-  },
-  {
     "issuer_cik": "1517228",
     "name": "Vistance Networks, Inc.",
     "ticker": "VISN"
@@ -213,11 +203,6 @@
     "issuer_cik": "1767042",
     "name": "Kodiak Gas Services, Inc.",
     "ticker": "KGS"
-  },
-  {
-    "issuer_cik": "1350653",
-    "name": "Alphatec Holdings, Inc.",
-    "ticker": "ATEC"
   },
   {
     "issuer_cik": "1866364",
@@ -238,11 +223,6 @@
     "issuer_cik": "1538849",
     "name": "CrossAmerica Partners LP",
     "ticker": "CAPL"
-  },
-  {
-    "issuer_cik": "1630472",
-    "name": "TPG RE Finance Trust, Inc.",
-    "ticker": "TRTX"
   },
   {
     "issuer_cik": "1826667",
@@ -310,14 +290,14 @@
     "ticker": "CCAP"
   },
   {
-    "issuer_cik": "1901637",
-    "name": "USCB FINANCIAL HOLDINGS, INC.",
-    "ticker": "USCB"
-  },
-  {
     "issuer_cik": "1795091",
     "name": "OS Therapies Inc",
     "ticker": "OSTX"
+  },
+  {
+    "issuer_cik": "1901637",
+    "name": "USCB FINANCIAL HOLDINGS, INC.",
+    "ticker": "USCB"
   },
   {
     "issuer_cik": "1630805",
@@ -330,6 +310,11 @@
     "ticker": "UMH"
   },
   {
+    "issuer_cik": "1108134",
+    "name": "Beacon Financial Corp",
+    "ticker": "BBT"
+  },
+  {
     "issuer_cik": "1533998",
     "name": "DarioHealth Corp.",
     "ticker": "DRIO"
@@ -340,19 +325,24 @@
     "ticker": "EML"
   },
   {
+    "issuer_cik": "838875",
+    "name": "WILLAMETTE VALLEY VINEYARDS INC",
+    "ticker": "WVVI"
+  },
+  {
     "issuer_cik": "820318",
     "name": "COHERENT CORP.",
     "ticker": "COHR"
   },
   {
-    "issuer_cik": "2044950",
-    "name": "Bambusa Therapeutics, Inc.",
-    "ticker": "BBTX"
-  },
-  {
     "issuer_cik": "910073",
     "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
     "ticker": "FLG"
+  },
+  {
+    "issuer_cik": "2044950",
+    "name": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX"
   },
   {
     "issuer_cik": "1999001",
@@ -403,11 +393,6 @@
     "issuer_cik": "1996862",
     "name": "Bunge Global SA",
     "ticker": "BG"
-  },
-  {
-    "issuer_cik": "12927",
-    "name": "BOEING CO",
-    "ticker": "BA"
   },
   {
     "issuer_cik": "2067627",
@@ -465,6 +450,11 @@
     "ticker": "BKD"
   },
   {
+    "issuer_cik": "1065696",
+    "name": "LKQ CORP",
+    "ticker": "LKQ"
+  },
+  {
     "issuer_cik": "1747777",
     "name": "Blue Owl Technology Finance Corp.",
     "ticker": "OTF"
@@ -480,9 +470,9 @@
     "ticker": "TH"
   },
   {
-    "issuer_cik": "1452477",
-    "name": "Seven Hills Realty Trust",
-    "ticker": "SEVN"
+    "issuer_cik": "1350653",
+    "name": "Alphatec Holdings, Inc.",
+    "ticker": "ATEC"
   },
   {
     "issuer_cik": "1830033",
@@ -540,6 +530,11 @@
     "ticker": "PED"
   },
   {
+    "issuer_cik": "1630472",
+    "name": "TPG RE Finance Trust, Inc.",
+    "ticker": "TRTX"
+  },
+  {
     "issuer_cik": "2084261",
     "name": "URSB Bancorp, Inc.",
     "ticker": "URSB"
@@ -575,11 +570,6 @@
     "ticker": "EQBK"
   },
   {
-    "issuer_cik": "1004702",
-    "name": "OCEANFIRST FINANCIAL CORP",
-    "ticker": "OCFC"
-  },
-  {
     "issuer_cik": "1964333",
     "name": "Burke & Herbert Financial Services Corp.",
     "ticker": "BHRB"
@@ -588,6 +578,11 @@
     "issuer_cik": "1547546",
     "name": "Lument Finance Trust, Inc.",
     "ticker": "LFT"
+  },
+  {
+    "issuer_cik": "1702750",
+    "name": "BYLINE BANCORP, INC.",
+    "ticker": "BY"
   },
   {
     "issuer_cik": "1084991",
@@ -663,11 +658,6 @@
     "issuer_cik": "2036272",
     "name": "TCW Private Asset Income Fund",
     "ticker": "TPYTX"
-  },
-  {
-    "issuer_cik": "838875",
-    "name": "WILLAMETTE VALLEY VINEYARDS INC",
-    "ticker": "WVVI"
   },
   {
     "issuer_cik": "1449794",

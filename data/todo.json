@@ -1,6 +1,95 @@
 {
-  "companies": [],
+  "companies": [
+    {
+      "cik": "1702750",
+      "name": "BYLINE BANCORP, INC.",
+      "sic_description": "State Commercial Banks"
+    },
+    {
+      "cik": "891166",
+      "name": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+      "sic_description": "Fire, Marine & Casualty Insurance"
+    },
+    {
+      "cik": "1163165",
+      "name": "CONOCOPHILLIPS",
+      "sic_description": "Petroleum Refining"
+    },
+    {
+      "cik": "1476840",
+      "name": "Expensify, Inc.",
+      "sic_description": "Services-Prepackaged Software"
+    }
+  ],
   "industries": [],
-  "names": [],
-  "titles": []
+  "names": [
+    {
+      "n": "Aclaris Therapeutics, Inc.",
+      "t": "ACRS"
+    },
+    {
+      "n": "MIMEDX GROUP, INC.",
+      "t": "MDXG"
+    },
+    {
+      "n": "Select Water Solutions, Inc.",
+      "t": "WTTR"
+    },
+    {
+      "n": "SUN COMMUNITIES INC",
+      "t": "SUI"
+    },
+    {
+      "n": "STERLING INFRASTRUCTURE, INC.",
+      "t": "STRL"
+    },
+    {
+      "n": "GENUINE PARTS CO",
+      "t": "GPC"
+    },
+    {
+      "n": "Freenome, Inc.",
+      "t": "FRNM"
+    },
+    {
+      "n": "Vitesse Energy, Inc.",
+      "t": "VTS"
+    },
+    {
+      "n": "Stitch Fix, Inc.",
+      "t": "SFIX"
+    },
+    {
+      "n": "Versa Bancorp",
+      "t": "VRSA"
+    },
+    {
+      "n": "LOGPROSTYLE INC.",
+      "t": "LGPS"
+    },
+    {
+      "n": "AZUL SA",
+      "t": "AZUL"
+    },
+    {
+      "n": "FST Corp.",
+      "t": "KBSX"
+    },
+    {
+      "n": "VinFast Auto Ltd.",
+      "t": "VFS"
+    }
+  ],
+  "titles": [
+    "CCO & Secretary",
+    "CEO of Business Group",
+    "EVP & General Administration",
+    "EVP &Head-New Bus Ventures SEI",
+    "EVP and Chief People Officer",
+    "EVP;Pres DSW Designer ShoeWhse",
+    "Group Chief Operating Officer",
+    "Group Pres, Pres, Chuy's",
+    "Rep. Director, President & CEO",
+    "Sr. Vice President, Treasurer"
+  ]
 }

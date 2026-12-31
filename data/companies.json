@@ -719,6 +719,11 @@
     "sic_description": "State Commercial Banks",
     "summary": "브라질 은행"
   },
+  "1163165": {
+    "name": "CONOCOPHILLIPS",
+    "sic_description": "Petroleum Refining",
+    "summary": null
+  },
   "1163389": {
     "name": "NEW PEOPLES BANKSHARES INC",
     "sic_description": "State Commercial Banks",
@@ -1622,6 +1627,11 @@
   "1476150": {
     "name": "Terreno Realty Corp",
     "sic_description": "Real Estate",
+    "summary": null
+  },
+  "1476840": {
+    "name": "Expensify, Inc.",
+    "sic_description": "Services-Prepackaged Software",
     "summary": null
   },
   "1477333": {
@@ -5503,6 +5513,11 @@
     "name": "Match Group, Inc.",
     "sic_description": "Services-Computer Programming, Data Processing, Etc.",
     "summary": "온라인 데이팅 서비스 회사"
+  },
+  "891166": {
+    "name": "UNIVERSAL INSURANCE HOLDINGS, INC.",
+    "sic_description": "Fire, Marine & Casualty Insurance",
+    "summary": null
   },
   "89439": {
     "name": "MUELLER INDUSTRIES INC",
