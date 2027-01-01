@@ -155,6 +155,12 @@
     "n": "Accel Entertainment, Inc.",
     "t": "ACEL"
   },
+  "ACET": {
+    "cik": "1720580",
+    "last": "2026-12-29",
+    "n": "Adicet Bio, Inc.",
+    "t": "ACET"
+  },
   "ACFN": {
     "cik": "880984",
     "last": "2026-12-21",
@@ -289,7 +295,7 @@
   },
   "ADI": {
     "cik": "6281",
-    "last": "2026-12-15",
+    "last": "2026-12-29",
     "n": "ANALOG DEVICES INC",
     "t": "ADI"
   },
@@ -331,7 +337,7 @@
   },
   "ADPT": {
     "cik": "1478320",
-    "last": "2026-12-21",
+    "last": "2026-12-31",
     "n": "Adaptive Biotechnologies Corp",
     "t": "ADPT"
   },
@@ -493,7 +499,7 @@
   },
   "AGMB": {
     "cik": "2020932",
-    "last": "2026-12-11",
+    "last": "2026-12-28",
     "n": "AgomAb Therapeutics NV",
     "t": "AGMB"
   },
@@ -1868,7 +1874,7 @@
   },
   "AVLN": {
     "cik": "1540171",
-    "last": "2026-12-15",
+    "last": "2026-12-30",
     "n": "Avalyn Pharma Inc.",
     "t": "AVLN"
   },
@@ -2072,7 +2078,7 @@
   },
   "BB": {
     "cik": "1070235",
-    "last": "2026-12-21",
+    "last": "2026-12-30",
     "n": "BLACKBERRY Ltd",
     "t": "BB"
   },
@@ -2127,7 +2133,7 @@
   },
   "BBSI": {
     "cik": "902791",
-    "last": "2026-12-15",
+    "last": "2026-12-31",
     "n": "BARRETT BUSINESS SERVICES INC",
     "t": "BBSI"
   },
@@ -2139,7 +2145,7 @@
   },
   "BBTX": {
     "cik": "2044950",
-    "last": "2026-12-29",
+    "last": "2026-12-31",
     "n": "Bambusa Therapeutics, Inc.",
     "t": "BBTX"
   },
@@ -2289,7 +2295,7 @@
   },
   "BETA": {
     "cik": "1784570",
-    "last": "2026-12-28",
+    "last": "2026-12-31",
     "n": "BETA Technologies, Inc.",
     "t": "BETA"
   },
@@ -2584,7 +2590,7 @@
   },
   "BLND": {
     "cik": "1855747",
-    "last": "2026-12-28",
+    "last": "2026-12-29",
     "n": "Blend Labs, Inc.",
     "t": "BLND"
   },
@@ -2644,7 +2650,7 @@
   },
   "BMR": {
     "cik": "1899005",
-    "last": "2026-11-25",
+    "last": "2026-12-30",
     "n": "Beamr Imaging Ltd.",
     "t": "BMR"
   },
@@ -2788,7 +2794,7 @@
   },
   "BPRE": {
     "cik": "1551047",
-    "last": "2026-12-28",
+    "last": "2026-12-31",
     "n": "Bluerock Private Real Estate Fund",
     "t": "BPRE"
   },
@@ -5412,7 +5418,7 @@
   },
   "DORM": {
     "cik": "868780",
-    "last": "2026-12-24",
+    "last": "2026-12-30",
     "n": "Dorman Products, Inc.",
     "t": "DORM"
   },
@@ -5496,7 +5502,7 @@
   },
   "DSS": {
     "cik": "771999",
-    "last": "2026-09-03",
+    "last": "2026-12-29",
     "n": "DSS, INC.",
     "t": "DSS"
   },
@@ -6829,7 +6835,7 @@
   },
   "FKYS": {
     "cik": "737875",
-    "last": "2026-11-30",
+    "last": "2026-12-31",
     "n": "FIRST KEYSTONE CORP",
     "t": "FKYS"
   },
@@ -7844,7 +7850,7 @@
   },
   "GOOGL": {
     "cik": "1652044",
-    "last": "2026-12-01",
+    "last": "2026-12-31",
     "n": "Alphabet Inc.",
     "t": "GOOGL"
   },
@@ -10870,7 +10876,7 @@
   },
   "MCD": {
     "cik": "63908",
-    "last": "2026-11-13",
+    "last": "2026-12-29",
     "n": "MCDONALDS CORP",
     "t": "MCD"
   },
@@ -11128,7 +11134,7 @@
   },
   "MIND": {
     "cik": "926423",
-    "last": "2026-12-29",
+    "last": "2026-12-30",
     "n": "MIND TECHNOLOGY, INC",
     "t": "MIND"
   },
@@ -11621,13 +11627,13 @@
   },
   "MTZ": {
     "cik": "15615",
-    "last": "2026-11-02",
+    "last": "2026-12-29",
     "n": "MASTEC INC",
     "t": "MTZ"
   },
   "MU": {
     "cik": "723125",
-    "last": "2026-12-23",
+    "last": "2026-12-29",
     "n": "MICRON TECHNOLOGY INC",
     "t": "MU"
   },
@@ -11642,6 +11648,12 @@
     "last": "2026-11-03",
     "n": "Murphy USA Inc.",
     "t": "MUSA"
+  },
+  "MUX": {
+    "cik": "314203",
+    "last": "2026-12-29",
+    "n": "McEwen Inc.",
+    "t": "MUX"
   },
   "MWA": {
     "cik": "1350593",
@@ -11868,7 +11880,7 @@
   },
   "NEGG": {
     "cik": "1474627",
-    "last": "2026-12-23",
+    "last": "2026-12-30",
     "n": "Newegg Commerce, Inc.",
     "t": "NEGG"
   },
@@ -11904,7 +11916,7 @@
   },
   "NESR": {
     "cik": "1698514",
-    "last": "2026-09-09",
+    "last": "2026-12-30",
     "n": "National Energy Services Reunited Corp.",
     "t": "NESR"
   },
@@ -12090,7 +12102,7 @@
   },
   "NNI": {
     "cik": "1258602",
-    "last": "2026-12-17",
+    "last": "2026-12-29",
     "n": "NELNET INC",
     "t": "NNI"
   },
@@ -12102,7 +12114,7 @@
   },
   "NNUP": {
     "cik": "888981",
-    "last": "2026-09-11",
+    "last": "2026-12-30",
     "n": "NOCOPI TECHNOLOGIES INC/MD/",
     "t": "NNUP"
   },
@@ -12232,6 +12244,12 @@
     "last": "2026-08-28",
     "n": "NATURAL RESOURCE PARTNERS LP",
     "t": "NRP"
+  },
+  "NRSN": {
+    "cik": "1875091",
+    "last": "2026-12-30",
+    "n": "NeuroSense Therapeutics Ltd.",
+    "t": "NRSN"
   },
   "NRXP": {
     "cik": "1719406",
@@ -12565,7 +12583,7 @@
   },
   "NYAX": {
     "cik": "1901279",
-    "last": "2026-12-28",
+    "last": "2026-12-30",
     "n": "Nayax Ltd.",
     "t": "NYAX"
   },
@@ -12856,7 +12874,7 @@
   },
   "ONMD": {
     "cik": "1849380",
-    "last": "2026-12-16",
+    "last": "2026-12-24",
     "n": "OneMedNet Corp",
     "t": "ONMD"
   },
@@ -12874,7 +12892,7 @@
   },
   "OOMA": {
     "cik": "1327688",
-    "last": "2026-12-23",
+    "last": "2026-12-29",
     "n": "OOMA INC",
     "t": "OOMA"
   },
@@ -13084,7 +13102,7 @@
   },
   "OWLS": {
     "cik": "2025416",
-    "last": "2026-12-28",
+    "last": "2026-12-30",
     "n": "OBOOK HOLDINGS INC.",
     "t": "OWLS"
   },
@@ -13666,7 +13684,7 @@
   },
   "PLAB": {
     "cik": "810136",
-    "last": "2026-09-29",
+    "last": "2026-12-30",
     "n": "PHOTRONICS INC",
     "t": "PLAB"
   },
@@ -15070,7 +15088,7 @@
   },
   "RVMD": {
     "cik": "1628171",
-    "last": "2026-12-18",
+    "last": "2026-12-29",
     "n": "Revolution Medicines, Inc.",
     "t": "RVMD"
   },
@@ -15202,7 +15220,7 @@
   },
   "SAIL": {
     "cik": "2030781",
-    "last": "2026-12-21",
+    "last": "2026-12-30",
     "n": "SailPoint, Inc.",
     "t": "SAIL"
   },
@@ -15268,7 +15286,7 @@
   },
   "SBLK": {
     "cik": "1386716",
-    "last": "2026-12-21",
+    "last": "2026-12-30",
     "n": "Star Bulk Carriers Corp.",
     "t": "SBLK"
   },
@@ -15496,7 +15514,7 @@
   },
   "SFBC": {
     "cik": "1541119",
-    "last": "2026-09-30",
+    "last": "2026-12-31",
     "n": "Sound Financial Bancorp, Inc.",
     "t": "SFBC"
   },
@@ -15562,7 +15580,7 @@
   },
   "SGRY": {
     "cik": "1638833",
-    "last": "2026-08-18",
+    "last": "2026-12-29",
     "n": "Surgery Partners, Inc.",
     "t": "SGRY"
   },
@@ -16121,7 +16139,7 @@
   },
   "SPKLU": {
     "cik": "1884046",
-    "last": "2026-12-16",
+    "last": "2026-12-23",
     "n": "Spark I Acquisition Corp",
     "t": "SPKLU"
   },
@@ -16253,7 +16271,7 @@
   },
   "SSII": {
     "cik": "1676163",
-    "last": "2026-12-22",
+    "last": "2026-12-29",
     "n": "SS Innovations International, Inc.",
     "t": "SSII"
   },
@@ -16745,7 +16763,7 @@
   },
   "TEAM": {
     "cik": "1650372",
-    "last": "2026-12-29",
+    "last": "2026-12-31",
     "n": "Atlassian Corp",
     "t": "TEAM"
   },
@@ -16883,7 +16901,7 @@
   },
   "THM": {
     "cik": "1134115",
-    "last": "2026-12-28",
+    "last": "2026-12-29",
     "n": "INTERNATIONAL TOWER HILL MINES LTD",
     "t": "THM"
   },
@@ -17435,7 +17453,7 @@
   },
   "TTWO": {
     "cik": "946581",
-    "last": "2026-12-03",
+    "last": "2026-12-29",
     "n": "TAKE TWO INTERACTIVE SOFTWARE INC",
     "t": "TTWO"
   },
@@ -17797,6 +17815,12 @@
     "cik": "1522727",
     "last": "2026-11-30",
     "n": "USA Compression Partners, LP",
+    "t": "USAC"
+  },
+  "USAC-1463913": {
+    "cik": "1463913",
+    "last": "2026-12-21",
+    "n": "US Alliance Corp",
     "t": "USAC"
   },
   "USAR": {
@@ -18504,7 +18528,7 @@
   },
   "WDI": {
     "cik": "1819559",
-    "last": "2026-08-10",
+    "last": "2026-12-31",
     "n": "Western Asset Diversified Income Fund (WDI)",
     "t": "WDI"
   },
@@ -18666,7 +18690,7 @@
   },
   "WMT": {
     "cik": "104169",
-    "last": "2026-12-17",
+    "last": "2026-12-29",
     "n": "Walmart Inc.",
     "t": "WMT"
   },
@@ -19075,7 +19099,7 @@
   },
   "YQ": {
     "cik": "1821468",
-    "last": "2026-12-28",
+    "last": "2026-12-30",
     "n": "17 Education & Technology Group Inc.",
     "t": "YQ"
   },

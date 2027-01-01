@@ -465,6 +465,11 @@
     "ticker": "ORKA"
   },
   {
+    "issuer_cik": "104169",
+    "name": "Walmart Inc.",
+    "ticker": "WMT"
+  },
+  {
     "issuer_cik": "909832",
     "name": "COSTCO WHOLESALE CORP /NEW",
     "ticker": "COST"
@@ -795,11 +800,6 @@
     "ticker": "TTAN"
   },
   {
-    "issuer_cik": "104169",
-    "name": "Walmart Inc.",
-    "ticker": "WMT"
-  },
-  {
     "issuer_cik": "940944",
     "name": "DARDEN RESTAURANTS INC",
     "ticker": "DRI"
@@ -905,6 +905,11 @@
     "ticker": "EVER"
   },
   {
+    "issuer_cik": "1070235",
+    "name": "BLACKBERRY Ltd",
+    "ticker": "BB"
+  },
+  {
     "issuer_cik": "1787306",
     "name": "Arcutis Biotherapeutics, Inc.",
     "ticker": "ARQT"
@@ -935,14 +940,14 @@
     "ticker": "GWRE"
   },
   {
+    "issuer_cik": "946581",
+    "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
+    "ticker": "TTWO"
+  },
+  {
     "issuer_cik": "1590895",
     "name": "Caesars Entertainment, Inc.",
     "ticker": "CZR"
-  },
-  {
-    "issuer_cik": "1070235",
-    "name": "BLACKBERRY Ltd",
-    "ticker": "BB"
   },
   {
     "issuer_cik": "1793663",
@@ -1115,6 +1120,11 @@
     "ticker": "IDXX"
   },
   {
+    "issuer_cik": "1650372",
+    "name": "Atlassian Corp",
+    "ticker": "TEAM"
+  },
+  {
     "issuer_cik": "1710340",
     "name": "Eton Pharmaceuticals, Inc.",
     "ticker": "ETON"
@@ -1123,11 +1133,6 @@
     "issuer_cik": "1104506",
     "name": "INSMED Inc",
     "ticker": "INSM"
-  },
-  {
-    "issuer_cik": "1650372",
-    "name": "Atlassian Corp",
-    "ticker": "TEAM"
   },
   {
     "issuer_cik": "1262039",
@@ -1180,6 +1185,11 @@
     "ticker": "RDDT"
   },
   {
+    "issuer_cik": "1540171",
+    "name": "Avalyn Pharma Inc.",
+    "ticker": "AVLN"
+  },
+  {
     "issuer_cik": "1835963",
     "name": "Global-E Online Ltd.",
     "ticker": "GLBE"
@@ -1198,11 +1208,6 @@
     "issuer_cik": "1943896",
     "name": "Rubrik, Inc.",
     "ticker": "RBRK"
-  },
-  {
-    "issuer_cik": "1540171",
-    "name": "Avalyn Pharma Inc.",
-    "ticker": "AVLN"
   },
   {
     "issuer_cik": "896159",
@@ -1245,6 +1250,11 @@
     "ticker": "LASR"
   },
   {
+    "issuer_cik": "2030781",
+    "name": "SailPoint, Inc.",
+    "ticker": "SAIL"
+  },
+  {
     "issuer_cik": "73309",
     "name": "NUCOR CORP",
     "ticker": "NUE"
@@ -1258,11 +1268,6 @@
     "issuer_cik": "1565025",
     "name": "AMBEV S.A.",
     "ticker": "ABEV"
-  },
-  {
-    "issuer_cik": "2030781",
-    "name": "SailPoint, Inc.",
-    "ticker": "SAIL"
   },
   {
     "issuer_cik": "896878",
@@ -1643,11 +1648,6 @@
     "issuer_cik": "1434647",
     "name": "ZEVRA THERAPEUTICS, INC.",
     "ticker": "ZVRA"
-  },
-  {
-    "issuer_cik": "946581",
-    "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
-    "ticker": "TTWO"
   },
   {
     "issuer_cik": "1418819",
@@ -2533,6 +2533,11 @@
     "issuer_cik": "1001614",
     "name": "Riley Exploration Permian, Inc.",
     "ticker": "REPX"
+  },
+  {
+    "issuer_cik": "1386716",
+    "name": "Star Bulk Carriers Corp.",
+    "ticker": "SBLK"
   },
   {
     "issuer_cik": "1013857",
